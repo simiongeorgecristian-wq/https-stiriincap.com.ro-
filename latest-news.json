@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-27T12:56:29.605438+00:00",
+  "updatedAt": "2026-11-27T12:59:13.035681+00:00",
   "articles": [
+    {
+      "title": "Prețurile la gaz explodează în Rusia: firmele plătesc mai mult decât americanii, iar China cere reduceri masive",
+      "url": "https://www.digi24.ro/stiri/externe/rusia/preturile-la-gaz-explodeaza-in-rusia-firmele-platesc-mai-mult-decat-americanii-iar-china-cere-reduceri-masive-4055849",
+      "source": "Digi24",
+      "summary": "Rusia vinde gazul pe piața internă la un preț mai mare decât în SUA, a declarat Alexei Gromov, directorul departamentului de energie al Institutului de Energie și Finanțe, în cadrul forumului „Gazul Rusiei 2026”.",
+      "category": "Economie",
+      "published": "2026-11-27T12:58:36+00:00"
+    },
     {
       "title": "Incident cibernetic major în Marea Britanie. Aproape toate sistemele de pensii și beneficii sunt indisponibile",
       "url": "https://www.gandul.ro/international/atac-cibernetic-pensii-marea-britanie-21075832",
@@ -232,14 +240,6 @@
       "summary": "Scriitoarea româncă Doina Ruști va participa la cea de-a 40-a ediție a Târgului Internațional de Carte de la Guadalajara (Feria Internacional del Libro – FIL), unul dintre cele mai importante evenimente editoriale din lu",
       "category": "Actual",
       "published": "2026-11-27T12:12:59+00:00"
-    },
-    {
-      "title": "Curs valutar BNR, vineri, 27 noiembrie. Euro continuă să crească. Cât costă un dolar",
-      "url": "https://www.gandul.ro/actualitate/curs-valutar-bnr-vineri-27-noiembrie-euro-continua-sa-creasca-cat-costa-un-dolar-21075750",
-      "source": "Gândul",
-      "summary": "Banca Națională a României (BNR) a anunțat, vineri, 27 noiembrie, ultimul curs valutar înaintea minivacanței de 1 Decembrie. Moneda națională a pierdut teren în raport cu euro, dolarul american și lira sterlină, însă s-a",
-      "category": "Economie",
-      "published": "2026-11-27T12:11:24+00:00"
     }
   ],
   "errors": []
