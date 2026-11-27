@@ -17,6 +17,8 @@ FEEDS = [
     ("HotNews", "https://hotnews.ro/rss"),
     ("Libertatea", "https://www.libertatea.ro/rss"),
     ("Gândul", "https://www.gandul.ro/rss"),
+    ("DigiSport", "https://www.digisport.ro/rss"),
+    ("ProSport", "https://www.prosport.ro/feed"),
 ]
 
 
@@ -36,7 +38,14 @@ def strip_html(value):
 
 def infer_category(title):
     text = title.lower()
-    if any(word in text for word in ("fotbal", "sport", "tenis", "fcsb", "dinamo", "cfr", "craiova")):
+    if any(word in text for word in (
+        "fotbal", "sport", "tenis", "fcsb", "dinamo", "cfr",
+        "craiova", "handbal", "baschet", "rugby", "formula 1",
+        "liga 1", "superliga", "campionatul", "echipa", "jucător",
+        "jucator", "rapid", "u cluj", "fc voluntari", "petrolul",
+        "universitatea", "real madrid", "fc barcelona", "nba",
+        "atletism", "canotaj", "motogp", "box", "tenisman",
+    )):
         return "Sport"
     if any(word in text for word in ("economie", "bursa", "bnr", "fiscal", "buget", "preț", "pret", "carburan", "energie")):
         return "Economie"
