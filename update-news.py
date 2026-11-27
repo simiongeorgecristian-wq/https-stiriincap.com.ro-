@@ -36,8 +36,10 @@ def strip_html(value):
     return re.sub(r"\s+", " ", value).strip()
 
 
-def infer_category(title):
+def infer_category(title, source=""):
     text = title.lower()
+    if source in ("DigiSport", "ProSport"):
+        return "Sport"
     if any(word in text for word in (
         "fotbal", "sport", "tenis", "fcsb", "dinamo", "cfr",
         "craiova", "handbal", "baschet", "rugby", "formula 1",
@@ -108,7 +110,7 @@ def parse_feed(source, url):
             "url": link,
             "source": source,
             "summary": summary[:220],
-            "category": infer_category(title),
+            "category": infer_category(title, source),
             "published": published,
         })
     return news

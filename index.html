@@ -1137,7 +1137,13 @@
 
           var headingText = heading.textContent.trim();
           var category = headingText === 'Externe, pe scurt' ? 'Externe' : headingText;
+          var isSportsSection = headingText === 'Sport';
           var categoryArticles = articles.filter(function(article){
+            if(isSportsSection){
+              return article.category === 'Sport' ||
+                article.source === 'DigiSport' ||
+                article.source === 'ProSport';
+            }
             return article.category === category;
           }).slice(0, 9);
 
