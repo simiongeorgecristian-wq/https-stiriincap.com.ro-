@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5909933178560594"
+     crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StiriÎnCap — Direct la subiect</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EFECE3;
+    --paper-dim:#E4E0D3;
+    --ink:#191816;
+    --ink-soft:#4A4842;
+    --meta:#726F65;
+    --red:#C81E3A;
+    --red-dark:#93142A;
+    --yellow:#F2B705;
+    --line:#CFCABB;
+    --line-strong:#191816;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Source Serif 4', serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px;}
+
+  /* Skip link / focus */
+  a:focus-visible, button:focus-visible{outline:3px solid var(--red);outline-offset:2px;}
+
+  @media (prefers-reduced-motion: reduce){
+    .ticker__track{animation:none !important;}
+  }
+
+  /* ===== Top bar ===== */
+  .topbar{
+    background:var(--ink);
+    color:var(--paper);
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    letter-spacing:.04em;
+  }
+  .topbar .wrap{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-top:8px;
+    padding-bottom:8px;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+  .topbar__date{opacity:.75;text-transform:uppercase;}
+  .topbar__links{display:flex;gap:18px;}
+  .topbar__links a{opacity:.85;}
+  .topbar__links a:hover{opacity:1;color:var(--yellow);}
+
+  /* ===== Ticker (signature element) ===== */
+  .ticker{
+    background:var(--red);
+    color:#fff;
+    overflow:hidden;
+    position:relative;
+    border-bottom:3px solid var(--line-strong);
+  }
+  .ticker__label{
+    position:absolute;
+    left:0;top:0;bottom:0;
+    background:var(--red-dark);
+    display:flex;
+    align-items:center;
+    padding:0 16px;
+    font-family:'Space Mono', monospace;
+    font-weight:700;
+    font-size:12px;
+    letter-spacing:.12em;
+    z-index:2;
+    box-shadow:8px 0 12px -6px rgba(0,0,0,.35);
+  }
+  .ticker__viewport{
+    overflow:hidden;
+    padding-left:150px;
+  }
+  .ticker__track{
+    display:flex;
+    width:max-content;
+    animation:scroll-left 38s linear infinite;
+    white-space:nowrap;
+    padding:10px 0;
+  }
+  .ticker__track:hover{animation-play-state:paused;}
+  .ticker__item{
+    font-family:'Space Mono', monospace;
+    font-size:13px;
+    font-weight:700;
+    padding:0 28px;
+    border-right:1px solid rgba(255,255,255,.4);
+  }
+  @keyframes scroll-left{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+
+  /* ===== Header / masthead ===== */
+  .masthead{
+    padding:28px 0 18px;
+    border-bottom:5px solid var(--line-strong);
+  }
+  .masthead__row{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:20px;
+    flex-wrap:wrap;
+  }
+  .logo{
+    font-family:'Anton', sans-serif;
+    font-size:clamp(42px, 7vw, 74px);
+    line-height:.85;
+    letter-spacing:-.01em;
+    text-transform:uppercase;
+    display:flex;
+    align-items:baseline;
+  }
+  .logo span.hit{
+    color:var(--red);
+    display:inline-block;
+    transform:rotate(-3deg);
+    margin-left:2px;
+  }
+  .masthead__tag{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--meta);
+    max-width:220px;
+    text-align:right;
+  }
+  .nav{
+    display:flex;
+    gap:0;
+    margin-top:18px;
+    flex-wrap:wrap;
+    border-top:2px solid var(--line-strong);
+  }
+  .nav a{
+    font-family:'Space Mono', monospace;
+    font-size:13px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.06em;
+    padding:12px 18px;
+    border-right:1px solid var(--line);
+  }
+  .nav a:hover{background:var(--ink);color:var(--paper);}
+  .nav a.search-toggle{margin-left:auto;border-right:none;}
+
+  /* ===== Hero ===== */
+  .hero{
+    display:grid;
+    grid-template-columns:1.5fr 1fr;
+    gap:0;
+    border-bottom:3px solid var(--line-strong);
+  }
+  .hero__main{
+    padding:36px 32px 36px 0;
+    border-right:2px solid var(--line);
+  }
+  .eyebrow{
+    display:inline-block;
+    font-family:'Space Mono', monospace;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:#fff;
+    background:var(--red);
+    padding:4px 10px;
+    margin-bottom:14px;
+  }
+  .eyebrow.alt{background:var(--ink);}
+  .hero__title{
+    font-family:'Anton', sans-serif;
+    font-size:clamp(34px, 4.6vw, 58px);
+    line-height:.98;
+    text-transform:uppercase;
+    margin:0 0 16px;
+  }
+  .hero__dek{
+    font-size:18px;
+    line-height:1.5;
+    color:var(--ink-soft);
+    margin:0 0 16px;
+    max-width:60ch;
+  }
+  .byline{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    color:var(--meta);
+    text-transform:uppercase;
+    letter-spacing:.04em;
+  }
+  .hero__side{
+    padding:36px 0 36px 32px;
+    display:flex;
+    flex-direction:column;
+  }
+  .hero__side .story + .story{
+    margin-top:22px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+  }
+  .story__title{
+    font-family:'Anton', sans-serif;
+    font-size:20px;
+    line-height:1.08;
+    text-transform:uppercase;
+    margin:0 0 8px;
+  }
+  .story__title a:hover{color:var(--red);}
+  .story__meta{
+    font-family:'Space Mono', monospace;
+    font-size:11px;
+    color:var(--meta);
+    text-transform:uppercase;
+  }
+
+  /* ===== Section headers ===== */
+  .section{padding:40px 0;border-bottom:2px solid var(--line);}
+  .section__head{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    margin-bottom:24px;
+    border-bottom:4px solid var(--line-strong);
+    padding-bottom:10px;
+  }
+  .section__title{
+    font-family:'Anton', sans-serif;
+    font-size:26px;
+    text-transform:uppercase;
+    letter-spacing:.01em;
+    margin:0;
+  }
+  .section__title::before{
+    content:'';
+    display:inline-block;
+    width:14px;height:14px;
+    background:var(--yellow);
+    margin-right:10px;
+    vertical-align:middle;
+    transform:rotate(45deg);
+  }
+  .section__more{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+  }
+  .section__more:hover{color:var(--red);}
+
+  .grid3{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:0;
+  }
+  .grid3 .story{padding:0 24px;}
+  .grid3 .story:nth-child(3n+1){padding-left:0;}
+  .grid3 .story:nth-child(3n){padding-right:0;border-right:none;}
+  .grid3 .story:not(:nth-child(3n)){border-right:1px solid var(--line);}
+  .grid3 .story:nth-child(n+4){margin-top:24px;padding-top:24px;border-top:1px solid var(--line);}
+  .grid3 .story__title{font-size:19px;}
+  .grid3 .story__dek{
+    font-size:14.5px;
+    color:var(--ink-soft);
+    line-height:1.5;
+    margin:0 0 10px;
+  }
+
+  .tag{
+    display:inline-block;
+    font-family:'Space Mono', monospace;
+    font-size:10.5px;
+    font-weight:700;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    padding:2px 8px;
+    border:1px solid var(--line-strong);
+    margin-bottom:10px;
+  }
+  .tag.pol{background:var(--ink);color:var(--paper);}
+  .tag.eco{background:var(--yellow);}
+  .tag.sport{background:var(--red);color:#fff;}
+  .tag.life{background:transparent;}
+
+  /* ===== Opinion strip ===== */
+  .opinion{
+    background:var(--ink);
+    color:var(--paper);
+    padding:40px 0;
+  }
+  .opinion .section__title{color:var(--paper);}
+  .opinion .section__head{border-bottom-color:var(--paper-dim);}
+  .opinion .section__more{color:var(--yellow);}
+  .quote-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+  }
+  .quote-card{
+    border-left:3px solid var(--red);
+    padding-left:16px;
+  }
+  .quote-card p{
+    font-size:16px;
+    line-height:1.55;
+    margin:0 0 10px;
+  }
+  .quote-card .byline{color:var(--paper-dim);}
+
+  /* ===== Newsletter / hit banner ===== */
+  .banner{
+    background:var(--yellow);
+    border-bottom:3px solid var(--line-strong);
+    padding:30px 0;
+  }
+  .banner .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    flex-wrap:wrap;
+  }
+  .banner__title{
+    font-family:'Anton', sans-serif;
+    font-size:26px;
+    text-transform:uppercase;
+    margin:0;
+  }
+  .banner__form{display:flex;gap:0;}
+  .banner__form input{
+    font-family:'Space Mono', monospace;
+    font-size:13px;
+    padding:12px 14px;
+    border:2px solid var(--line-strong);
+    border-right:none;
+    background:var(--paper);
+    width:240px;
+    max-width:60vw;
+  }
+  .banner__form button{
+    font-family:'Space Mono', monospace;
+    font-weight:700;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.06em;
+    padding:12px 18px;
+    background:var(--ink);
+    color:var(--paper);
+    border:2px solid var(--line-strong);
+    cursor:pointer;
+  }
+  .banner__form button:hover{background:var(--red);border-color:var(--red);}
+
+  .latest-news{padding:40px 0;border-bottom:2px solid var(--line);}
+  .latest-news__grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+  }
+  .latest-news__grid .story{
+    padding:0 24px;
+    border-right:1px solid var(--line);
+  }
+  .latest-news__grid .story:nth-child(3n+1){padding-left:0;}
+  .latest-news__grid .story:nth-child(3n){padding-right:0;border-right:none;}
+  .latest-news__grid .story:nth-child(n+4){padding-top:24px;border-top:1px solid var(--line);}
+
+  /* ===== Footer ===== */
+  footer{padding:40px 0 60px;}
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.3fr repeat(4,1fr);
+    gap:24px;
+    margin-bottom:32px;
+  }
+  .footer-logo{
+    font-family:'Anton', sans-serif;
+    font-size:24px;
+    text-transform:uppercase;
+    margin-bottom:10px;
+  }
+  .footer-logo span{color:var(--red);}
+  footer p{font-size:13.5px;color:var(--ink-soft);line-height:1.5;max-width:32ch;}
+  .footer-col h4{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    margin:0 0 12px;
+  }
+  .footer-col a{
+    display:block;
+    font-size:14px;
+    padding:4px 0;
+    color:var(--ink-soft);
+  }
+  .footer-col a:hover{color:var(--red);}
+  .footer-bottom{
+    border-top:2px solid var(--line-strong);
+    padding-top:18px;
+    display:flex;
+    justify-content:space-between;
+    font-family:'Space Mono', monospace;
+    font-size:11px;
+    color:var(--meta);
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 860px){
+    .hero{grid-template-columns:1fr;}
+    .hero__main{border-right:none;padding:28px 0;border-bottom:2px solid var(--line);}
+    .hero__side{padding:28px 0;}
+    .grid3{grid-template-columns:1fr;}
+    .grid3 .story{padding:20px 0 !important;border-right:none !important;border-top:1px solid var(--line);}
+    .grid3 .story:first-child{border-top:none;}
+    .quote-grid{grid-template-columns:1fr;gap:22px;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .masthead__tag{text-align:left;}
+    .latest-news__grid{grid-template-columns:1fr;}
+    .latest-news__grid .story{
+      padding:20px 0 !important;
+      border-right:none !important;
+      border-top:1px solid var(--line);
+    }
+    .latest-news__grid .story:first-child{border-top:none;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap">
+      <span class="topbar__date" id="liveDate">[Data de azi]</span>
+      <nav class="topbar__links">
+        <a href="#">Ediție Video</a>
+        <a href="#">Newsletter</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="ticker" role="marquee" aria-label="Ultimele știri">
+    <div class="ticker__label">Chiar acum</div>
+    <div class="ticker__viewport">
+      <div class="ticker__track">
+        <span class="ticker__item">România a declarat Situație de Urgență în sistemul energetic național</span>
+        <span class="ticker__item">Fitch menține ratingul de credit al României, avertizează asupra unei perspective negative</span>
+        <span class="ticker__item">România cucerește 4 medalii la Europenele de canotaj</span>
+        <span class="ticker__item">FCSB, eliminată din Conference League de FK Auda</span>
+        <span class="ticker__item">Zelenski îi cere lui Trump acces extins la Starlink</span>
+        <span class="ticker__item">România a declarat Situație de Urgență în sistemul energetic național</span>
+        <span class="ticker__item">Fitch menține ratingul de credit al României, avertizează asupra unei perspective negative</span>
+        <span class="ticker__item">România cucerește 4 medalii la Europenele de canotaj</span>
+        <span class="ticker__item">FCSB, eliminată din Conference League de FK Auda</span>
+        <span class="ticker__item">Zelenski îi cere lui Trump acces extins la Starlink</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead__row">
+        <div class="logo">Stiri<span class="hit">ÎnCap</span></div>
+        <div class="masthead__tag">Direct la subiect. Fără ocolișuri.</div>
+      </div>
+      <nav class="nav">
+        <a href="#">Actual</a>
+        <a href="#">Politică</a>
+        <a href="#">Economie</a>
+        <a href="#">Sport</a>
+        <a href="#">Externe</a>
+        <a href="#">Life</a>
+        <a href="#">Opinii</a>
+        <a href="#" class="search-toggle">Caută ⌕</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero wrap">
+    <div class="hero__main">
+      <span class="eyebrow">Politică</span>
+      <h1 class="hero__title"><a href="politica-situatie-urgenta-sistem-energetic-national.html">România a declarat Situație de Urgență în sistemul energetic național, pe fondul secetei</a></h1>
+      <p class="hero__dek">Măsura vine la câteva zile după oprirea completă a centralei de la Cernavodă, determinată de nivelul extrem de scăzut al Dunării — fenomen care a afectat, în paralel, și centrala Paks, din Ungaria. Europa de Est evită, deocamdată, o criză majoră de energie, dar sistemul funcționează la limită, avertizează Asociația Energia Inteligentă.</p>
+      <span class="byline">Redacția · 2 august 2026</span>
+    </div>
+    <div class="hero__side">
+      <div class="story">
+        <span class="eyebrow alt">Politică</span>
+        <h3 class="story__title"><a href="politica-fitch-mentine-rating-romania-perspectiva-negativa.html">Fitch menține ratingul de credit al României, dar avertizează asupra unei perspective negative</a></h3>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="eyebrow alt">Economie</span>
+        <h3 class="story__title"><a href="economie-senat-acord-imprumut-safe-ue.html">Senatul adoptă acordul de împrumut SAFE cu UE, în valoare de peste 16,68 miliarde de euro</a></h3>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="eyebrow alt">Sport</span>
+        <h3 class="story__title"><a href="sport-romania-patru-medalii-europene-canotaj.html">România a cucerit patru medalii în prima zi a finalelor Europenelor de canotaj</a></h3>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="eyebrow alt">Externe</span>
+        <h3 class="story__title"><a href="externe-zelenski-starlink-atacuri-rusia.html">Zelenski îi cere lui Trump acces extins la Starlink pentru atacuri în Rusia</a></h3>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section__head">
+      <h2 class="section__title">Politică</h2>
+      <a class="section__more" href="#">Toate știrile →</a>
+    </div>
+    <div class="grid3">
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-situatie-urgenta-sistem-energetic-national.html">România a declarat Situație de Urgență în sistemul energetic național, pe fondul secetei</a></h3>
+        <p class="story__dek">Măsura vine după oprirea centralei de la Cernavodă. Europa de Est evită deocamdată o criză majoră, dar sistemul funcționează la limită.</p>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-fitch-mentine-rating-romania-perspectiva-negativa.html">Fitch menține ratingul de credit al României, dar avertizează asupra unei perspective negative</a></h3>
+        <p class="story__dek">Decizia evită o retrogradare la categoria „junk”, dar deficitele și haosul politic rămân motive de îngrijorare.</p>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-noua-drona-tulcea-ro-alert.html">O nouă dronă a fost reperată lângă Tulcea, a fost transmis un mesaj RO-Alert</a></h3>
+        <p class="story__dek">Autoritățile precizează că obiectul nu a ajuns, de această dată, în spațiul aerian al țării.</p>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-bolojan-apel-populatie-cernavoda.html">Apelul lui Ilie Bolojan către populație, după oprirea centralei de la Cernavodă</a></h3>
+        <p class="story__dek">Premierul interimar cere prudență la consumul de energie, în special în cele mai importante trei ore de seară.</p>
+        <span class="story__meta">31 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-militari-drone-inaintare-grad-exceptional.html">Militarii care au doborât drone în România și Estonia, înaintați în grad în mod excepțional</a></h3>
+        <p class="story__dek">Miruță: „Lor le datorăm respectul și recunoștința noastră”, într-un context de tensiune crescută la granița de est.</p>
+        <span class="story__meta">31 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-expulzare-diplomat-rus-reactie-moscova.html">România expulzează un diplomat rus, după incidentele cu dronele; Moscova amenință cu un „răspuns corespunzător”</a></h3>
+        <p class="story__dek">Zaharova catalogează acuzațiile ca fiind nefondate. Miruță respinge ferm teoria „punerii în scenă” invocată de ambasadorul rus.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-sanitas-greva-generala-sanatate.html">Federația Sanitas anunță declanșarea grevei generale în sănătate, începând de marți</a></h3>
+        <p class="story__dek">Decizia a fost menținută luni seară, după întâlnirea de la Cotroceni, în ciuda discuțiilor cu Ministerul Sănătății.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-sondaj-curs-aur-primul-loc.html">Sondaj CURS: AUR ajunge pe primul loc în intenția de vot, cu 34%</a></h3>
+        <p class="story__dek">PSD rămâne pe locul doi, cu 23%, iar PNL coboară la 21%, arată sondajul realizat la nivel național în perioada 14-24 iulie.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-parlament-sesiune-extraordinara-jaloane-pnrr.html">Parlamentarii revin luni la lucru, în plină vacanță, pentru o sesiune extraordinară dedicată jaloanelor din PNRR</a></h3>
+        <p class="story__dek">Printre proiectele aflate pe agendă se numără și legea salarizării unitare, încă fără o formă finală agreată de coaliție.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-drona-doborata-f16-sfantu-gheorghe.html">O dronă a fost doborâtă de un avion românesc F-16, lângă Sfântu Gheorghe, în Delta Dunării</a></h3>
+        <p class="story__dek">Președintele Nicușor Dan a confirmat incidentul. E prima dată când o dronă este efectiv doborâtă, nu doar semnalată survolând teritoriul românesc.</p>
+        <span class="story__meta">26 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-lege-salarizare-pericol-vot-parlament.html">Legea salarizării, în pericol să nu fie votată în Parlament săptămâna viitoare</a></h3>
+        <p class="story__dek">Divergențele dintre partenerii de coaliție continuă, în ciuda termenelor strânse impuse prin PNRR.</p>
+        <span class="story__meta">26 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-lege-salarizare-amanata-august.html">Legea salarizării bugetarilor, amânată — nu va fi dezbătută în sesiunea extraordinară de săptămâna viitoare</a></h3>
+        <p class="story__dek">Bolojan spune că proiectul nu e finalizat și ar urma să intre în dezbatere într-o nouă sesiune extraordinară, în august.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-declaratii-avere-ani-obligatoriu.html">Guvernul va susține publicarea obligatorie a declarațiilor de avere pe site-ul ANI</a></h3>
+        <p class="story__dek">Măsura face parte dintr-un pachet mai larg de reforme privind transparența instituțională a demnitarilor și funcționarilor publici.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-pasaport-roman-henley-index.html">Pașaportul românesc, pe cea mai bună poziție din istorie în Henley Passport Index</a></h3>
+        <p class="story__dek">România ocupă locul 11 în clasament, cel mai bun rezultat înregistrat vreodată, a anunțat ministrul interimar Cătălin Predoiu.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-strategie-biodiversitate-pnrr.html">Guvernul aprobă Strategia națională pentru conservarea biodiversității 2026-2030</a></h3>
+        <p class="story__dek">Documentul reprezintă unul dintre jaloanele asumate de România prin Planul Național de Redresare și Reziliență.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-stb-insolventa-primarie.html">Primăria București: insolvența STB nu înseamnă oprirea transportului</a></h3>
+        <p class="story__dek">Primarul general Ciprian Ciucu susține că decizia a evitat o criză mai mare și că liniile de transport public funcționează normal.</p>
+        <span class="story__meta">23 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-tva-locuinte-amanare-psd.html">PSD propune amânarea până la 1 octombrie a TVA de 21% la locuințe</a></h3>
+        <p class="story__dek">Amendamentul vine ca reacție la îngrijorările dezvoltatorilor imobiliari și ale cumpărătorilor, legate de majorarea bruscă a TVA-ului.</p>
+        <span class="story__meta">23 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-crese-vrancea-slobozia-bradului.html">220 de locuri noi în creșe pentru Vrancea, prin Programul „Sfânta Ana”</a></h3>
+        <p class="story__dek">Ministrul Dezvoltării, Cseke Attila, a inaugurat la Slobozia Bradului a treia creșă din județ, a 89-a la nivel național prin program.</p>
+        <span class="story__meta">22 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-suspendare-lege-salarizare.html">Curtea de Apel București suspendă procedura legii salarizării bugetarilor</a></h3>
+        <p class="story__dek">Decizia a venit după o contestație a Federației Sanitas. Ministerul Muncii spune că nu a fost citat în proces și ar putea ataca hotărârea.</p>
+        <span class="story__meta">21-22 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-avertizare-mae-grecia.html">MAE avertizează românii aflați în Grecia din cauza riscului de incendii</a></h3>
+        <p class="story__dek">Ministerul Afacerilor Externe atrage atenția că autoritățile elene au emis o alertă de risc ridicat de incendii de vegetație.</p>
+        <span class="story__meta">21 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Politică</span>
+        <h3 class="story__title"><a href="politica-vizita-presedinta-india-murmu.html">Președinta Indiei, Droupadi Murmu, în vizită de stat la București</a></h3>
+        <p class="story__dek">Nicușor Dan a primit-o la Palatul Cotroceni, într-o vizită ce a inclus și un forum economic bilateral.</p>
+        <span class="story__meta">23 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag pol">Actual</span>
+        <h3 class="story__title"><a href="cultura-festival-international-dans-muzica-ramnicu-sarat.html">Ansambluri din 8 țări, de pe 3 continente, la Festivalul Internațional de la Râmnicu Sărat</a></h3>
+        <p class="story__dek">Centrul Cultural „Florica Cristoforeanu” a organizat două seri de spectacol, cu artiști din Asia, America și Europa.</p>
+        <span class="story__meta">24-25 iulie 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section__head">
+      <h2 class="section__title">Economie</h2>
+      <a class="section__more" href="#">Toate știrile →</a>
+    </div>
+    <div class="grid3">
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-senat-acord-imprumut-safe-ue.html">Senatul adoptă acordul de împrumut SAFE cu UE, în valoare de peste 16,68 miliarde de euro</a></h3>
+        <p class="story__dek">Fondurile sunt destinate unor investiții strategice, în infrastructură, apărare și securitate energetică.</p>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-rabla-auto-buget-epuizat-10-zile.html">Bugetul programului Rabla Auto 2026 pentru mașini electrice s-a epuizat după doar 10 zile</a></h3>
+        <p class="story__dek">Cele 120 de milioane de lei alocate au fost consumate rapid, confirmând interesul tot mai mare pentru vehicule electrice.</p>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-dunarea-debit-scazut-seceta.html">Dunărea înregistrează un debit foarte scăzut, în ciuda precipitațiilor căzute în România în luna iulie</a></h3>
+        <p class="story__dek">Deficitul de precipitații acumulat în amonte a dus la oprirea centralei nucleare de la Cernavodă, un eveniment fără precedent.</p>
+        <span class="story__meta">31 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-fond-american-investitie-norofert.html">Un fond american investește până la 15 milioane de dolari în Norofert, producător român de fertilizatori</a></h3>
+        <p class="story__dek">Investiția susține planurile companiei de extindere pe piețele din Statele Unite și Brazilia.</p>
+        <span class="story__meta">31 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-kazahstan-reia-exporturi-titei-cpc.html">Kazahstanul a reluat exporturile de țiței prin conducta Caspian Pipeline Consortium</a></h3>
+        <p class="story__dek">Livrările fuseseră suspendate temporar, după atacurile cu drone asupra petrolierelor din Marea Neagră.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-nazare-disponibilitate-combustibil-piata.html">Nazare: „Problema nu mai este doar cât costă combustibilul, ci dacă există suficient produs disponibil”</a></h3>
+        <p class="story__dek">Declarația marchează o schimbare de ton în comunicarea oficială privind piața energetică, pe fondul tensiunilor din Iran.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-carburanti-scumpire-27-iulie.html">Carburanții continuă să se scumpească — benzina trece de 9 lei, motorina se apropie de 10 lei pe litru</a></h3>
+        <p class="story__dek">În București, benzina standard variază între 9,06 și 9,12 lei litrul, iar motorina, între 9,92 și 9,98 lei litrul.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-romani-firme-pfa-antreprenoriat.html">Tot mai mulți români își deschid firme și PFA-uri, arată datele din prima jumătate a anului</a></h3>
+        <p class="story__dek">Comerțul, serviciile profesionale și domeniul digital atrag cei mai mulți antreprenori noi din acest an.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-tensiune-piata-carburanti-preturi-pompa.html">Crește tensiunea pe piața carburanților — cum evoluează prețurile la pompă</a></h3>
+        <p class="story__dek">Prețurile au continuat să urce pentru a doua săptămână consecutivă, pe fondul tensiunilor din Orientul Mijlociu și al petrolului la 95$ pe baril.</p>
+        <span class="story__meta">26 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-neptun-deep-extractie-gaze-2027.html">Fostul ministru al Energiei: proiectul Neptun Deep avansează mai bine decât estimat inițial</a></h3>
+        <p class="story__dek">Bogdan Ivan spune că România se apropie de prima extracție de gaze din Marea Neagră, programată în continuare pentru 2027.</p>
+        <span class="story__meta">26 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-bvb-actiuni-crestere-saptamanala.html">Acțiunile BVB urcă spectaculos, peste 88 de lei, într-o săptămână bună pentru bursă</a></h3>
+        <p class="story__dek">Acțiunea operatorului bursier a urcat cu 15,49%, iar Romgaz și Electrica au avut, la rândul lor, creșteri importante.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-deficit-bugetar-redus-2-procente.html">Deficitul bugetar al României s-a redus la 2% din PIB în prima jumătate a anului</a></h3>
+        <p class="story__dek">Scăderea, de la 3,64% anul trecut, vine în contextul măsurilor de consolidare fiscală adoptate de Guvern.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-platforma-gaze-marea-neagra.html">Se fac ultimii pași pentru începerea extracției de gaze din Marea Neagră</a></h3>
+        <p class="story__dek">Platforma de producție a fost instalată în larg, cu o înălțime totală de 225 de metri, de trei ori mai mult decât Casa Poporului.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-aprovizionare-carburanti-bolojan.html">Bolojan: România nu va avea probleme de aprovizionare cu carburanți în următoarele două săptămâni</a></h3>
+        <p class="story__dek">Deși Kazahstanul a suspendat livrările de petrol prin conducta CPC, premierul interimar exclude un risc de penurie la pompă.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-omv-petrom-carburanti.html">Carburanții s-au scumpit din nou, joi, cu 15 bani pe litru</a></h3>
+        <p class="story__dek">Benzina standard a ajuns între 8,87 și 8,98 lei litrul, pe fondul creșterii cotațiilor internaționale la petrol, spre 95 de dolari pe baril.</p>
+        <span class="story__meta">23 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-euro-apreciere-bvb-tranzactii.html">Euro urcă la 5,2389 lei, tranzacții peste medie la Bursa de Valori</a></h3>
+        <p class="story__dek">BVB a înregistrat tranzacții de 253 de milioane de lei, peste media zilnică a anului, semnal al unui interes investițional susținut.</p>
+        <span class="story__meta">23 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-auto-pierderi-angajati.html">Industria auto românească a pierdut 18.100 de angajați în 16 luni</a></h3>
+        <p class="story__dek">Sectorul a atins cel mai redus nivel de ocupare din 2012, pe fondul presiunii pe costuri și al tranziției către vehicule electrice.</p>
+        <span class="story__meta">23 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-curs-bnr-leu-lira.html">Cursul BNR: leul câștigă teren în fața lirei sterline</a></h3>
+        <p class="story__dek">Banca Națională a anunțat un curs de circa 6,14 lei pentru o liră sterlină, cel mai scăzut nivel din ultimele săptămâni.</p>
+        <span class="story__meta">22 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag eco">Economie</span>
+        <h3 class="story__title"><a href="economie-rabla-auto-2026.html">A pornit sesiunea Rabla Auto 2026 pentru persoane fizice</a></h3>
+        <p class="story__dek">Românii pot obține până la 18.500 de lei pentru achiziția unei mașini electrice noi, printr-un program cu buget de 300 de milioane de lei.</p>
+        <span class="story__meta">20 iulie 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section__head">
+      <h2 class="section__title">Sport</h2>
+      <a class="section__more" href="#">Toate știrile →</a>
+    </div>
+    <div class="grid3">
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-romania-patru-medalii-europene-canotaj.html">România a cucerit patru medalii în prima zi a finalelor Campionatelor Europene de canotaj</a></h3>
+        <p class="story__dek">Performanța vine la doar câteva zile după cele trei medalii cucerite la Mondialele Under-23, de la Duisburg.</p>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-fcsb-eliminata-conference-league-fk-auda.html">FCSB, eliminată din Conference League, după un eșec usturător cu FK Auda</a></h3>
+        <p class="story__dek">Presa sportivă a scris că echipa bucureșteană „s-a făcut de râs”, chiar și în fața unui adversar mult mai slab cotat.</p>
+        <span class="story__meta">2 august 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-u-craiova-eliminata-champions-league-europa-league.html">U Craiova, eliminată din Champions League, dar calificată în Europa League, după o revenire aproape senzațională</a></h3>
+        <p class="story__dek">Suporterii bulgari ai adversarei au fost acuzați că au sfidat regulamentele UEFA pentru a introduce fani pe stadion.</p>
+        <span class="story__meta">31 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-dinamo-negocieri-transfer-fundas-nationala.html">Dinamo, în negocieri finale pentru un fundaș de națională, fost la FCSB</a></h3>
+        <p class="story__dek">O eventuală finalizare a mutării ar fi una dintre cele mai importante lovituri de imagine ale acestei perioade de mercato.</p>
+        <span class="story__meta">31 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-fcsb-infrangere-csikszereda-0-2.html">FCSB, învinsă surprinzător de nou-promovata Csikszereda Miercurea Ciuc, scor 0-2</a></h3>
+        <p class="story__dek">Rezultatul a atras critici dure la adresa echipei bucureștene, atât în presa română, cât și în cea din Ungaria.</p>
+        <span class="story__meta">26 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-cfr-cluj-fc-voluntari-superliga.html">CFR Cluj, meci pe teren propriu cu FC Voluntari, cu un parcurs de neînvins acasă din octombrie 2025</a></h3>
+        <p class="story__dek">Ardelenii nu au mai pierdut acasă în campionat de aproape un an, o serie pe care vor încerca să o mențină și azi.</p>
+        <span class="story__meta">27 iulie 2026, 18:30</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-romania-medalii-canotaj-mondiale-u23-duisburg.html">România a cucerit trei medalii la Campionatele Mondiale de canotaj Under-23, la Duisburg</a></h3>
+        <p class="story__dek">Bianca-Camelia Ifteni a devenit prima sportivă tricoloră care câștigă titlul mondial la simplu, la această categorie de vârstă.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-f1-marele-premiu-bahrain-mutat-sepang.html">Marele Premiu al Bahrainului din Formula 1 se mută pe circuitul Sepang, din Malaezia</a></h3>
+        <p class="story__dek">Cursa, programată inițial în Bahrain, se va desfășura în perioada 2-4 octombrie, pe un traseu tehnic cunoscut din calendarul asiatic.</p>
+        <span class="story__meta">27 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-craiova-castiga-cupa-romaniei-al-optulea-titlu.html">Universitatea Craiova câștigă Cupa României, al optulea titlu din istoria clubului</a></h3>
+        <p class="story__dek">Oltenii au învins-o în finală pe Universitatea Cluj și s-au calificat direct în Europa League pentru sezonul viitor.</p>
+        <span class="story__meta">26 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-mads-pedersen-tricou-verde-turul-frantei.html">Mads Pedersen și-a asigurat tricoul verde la Turul Franței 2026</a></h3>
+        <p class="story__dek">Danezul de la Lidl-Trek s-a impus în sprintul intermediar al etapei a 20-a, confirmând un sezon solid la puncte.</p>
+        <span class="story__meta">26 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-fc-arges-petrolul-ploiesti-1-0.html">FC Argeș a învins-o pe Petrolul Ploiești, scor 1-0, jucând în inferioritate numerică</a></h3>
+        <p class="story__dek">Piteștenii nu mai câștigaseră pe teren propriu în campionat din februarie 2026, într-o serie lungă de rezultate modeste acasă.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-fotbalist-roman-transfer-parma.html">Un internațional român a fost transferat la Parma, în Serie A</a></h3>
+        <p class="story__dek">Mutarea este una dintre cele mai importante ale acestei veri pentru un jucător provenit din fotbalul românesc.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-fcsb-fk-auda-rezultat.html">FCSB, învinsă 2-3 de FK Auda pe teren propriu, în Conference League</a></h3>
+        <p class="story__dek">Bucureștenii au condus la un moment dat, dar letonii au marcat golul decisiv în minutul 90+4. Returul, pe 30 iulie, în Letonia.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-u-cluj-brann-bergen-remontada.html">U Cluj, revenire spectaculoasă de la 0-2 la 2-2, cu norvegienii de la Brann Bergen</a></h3>
+        <p class="story__dek">Ardelenii au fost conduși cu 2-0, dar au egalat prin golurile lui Lukic și Pinho, în ultimele minute ale partidei.</p>
+        <span class="story__meta">24 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-fcsb-fk-auda-conference-league.html">FCSB joacă acasă cu FK Auda, în turul II preliminar al Conference League</a></h3>
+        <p class="story__dek">Partida se joacă joi, 23 iulie, de la ora 20:45, și marchează debutul bucureștenilor în cupele europene ale acestei veri.</p>
+        <span class="story__meta">23 iulie 2026, 20:45</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-craiova-levski-sofia.html">U. Craiova, învinsă 0-1 de Levski Sofia, în Champions League</a></h3>
+        <p class="story__dek">Gazdele au deschis scorul rapid, în minutul 8. Returul, programat la Craiova, va decide echipa calificată în turul următor.</p>
+        <span class="story__meta">23 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-mick-schumacher-indycar.html">Mick Schumacher, cea mai bună clasare din cariera sa în IndyCar</a></h3>
+        <p class="story__dek">Pilotul german a încheiat cursa pe cea mai bună poziție din cariera sa în seria americană de monopost.</p>
+        <span class="story__meta">21 iulie 2026</span>
+      </div>
+      <div class="story">
+        <span class="tag sport">Sport</span>
+        <h3 class="story__title"><a href="sport-transfer-luca-stancu-fcsb.html">Transfer controversat la FCSB: Luca Stancu, contract cu două echipe</a></h3>
+        <p class="story__dek">Fundașul anunțat de Gigi Becali la FCSB ar fi semnat deja un angajament și cu o altă formație din Liga 1, ceea ce ar putea complica mutarea.</p>
+        <span class="story__meta">21 iulie 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="opinion">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">Externe, pe scurt</h2>
+        <a class="section__more" href="#">Toate știrile externe →</a>
+      </div>
+      <div class="quote-grid">
+        <div class="quote-card">
+          <p><a href="externe-zelenski-starlink-atacuri-rusia.html">Volodimir Zelenski i-a cerut lui Trump acces extins la sistemul Starlink, necesar pentru coordonarea atacurilor ucrainene pe teritoriul rus.</a></p>
+          <span class="byline">Externe · Ucraina / SUA</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-tesla-investigatie-sua-suspensie.html">Peste 1,2 milioane de vehicule Tesla ar putea avea probleme la suspensie, potrivit unei noi investigații deschise de autoritățile americane.</a></p>
+          <span class="byline">Externe · SUA</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-cutremur-kumamoto-japonia-morti.html">Un cutremur cu magnitudinea 6,8 a lovit prefectura Kumamoto, din Japonia, provocând moartea a cel puțin 13 persoane.</a></p>
+          <span class="byline">Externe · Japonia</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-iran-lansatoare-rachete-china.html">Iranul urmează să primească un prim lot din până la 400 de lansatoare portabile de rachete antiaeriene fabricate în China.</a></p>
+          <span class="byline">Externe · Iran / China</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-sua-ofensiva-terestra-limitata-iran.html">Surse din Pakistan consideră că o ofensivă terestră limitată a SUA în Iran devine tot mai probabilă, la peste cinci luni de la începutul războiului.</a></p>
+          <span class="byline">Externe · SUA / Iran</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-iran-inceteaza-atacuri-pauza-bombardamente-sua.html">Iranul a transmis că va înceta atacurile atât timp cât SUA își mențin pauza actuală în bombardamente, un posibil semnal de dezescaladare.</a></p>
+          <span class="byline">Externe · Iran</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-sua-noi-atacuri-tinte-iran.html">Statele Unite au lansat noi atacuri asupra unor ținte din Iran, într-un moment de escaladare tot mai vizibilă a tensiunilor din regiunea Golfului Persic.</a></p>
+          <span class="byline">Externe · SUA / Iran</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-andy-burnham-contrazice-trump-interviu.html">Noul premier britanic Andy Burnham a declarat că ar fi dispus să-l contrazică pe Donald Trump pentru a apăra interesele Regatului Unit.</a></p>
+          <span class="byline">Externe · Marea Britanie</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-sua-neutralizeaza-petrolier-blocada-iran.html">Armata americană a anunțat că a neutralizat un petrolier care încerca să forțeze blocada impusă de SUA porturilor iraniene, trăgând asupra sălii motoarelor navei.</a></p>
+          <span class="byline">Externe · SUA / Iran</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-putin-vizita-neanuntata-fabrica-irkutsk.html">Vladimir Putin a efectuat o vizită neanunțată la o fabrică de aviație din Irkutsk, relatată de presa de stat abia după câteva ore.</a></p>
+          <span class="byline">Externe · Rusia</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-drona-rusa-spatiul-aerian-romania.html">Ucraina a acuzat Rusia de un gest provocator, după ce o dronă a intrat în spațiul aerian al României, avertizând că astfel de incidente se pot repeta oricând.</a></p>
+          <span class="byline">Externe · România</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-trump-zelenski-intalnire-washington.html">Donald Trump și Volodimir Zelenski urmează să se întâlnească marți la Washington, a declarat un oficial al Casei Albe.</a></p>
+          <span class="byline">Externe · SUA / Ucraina</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-trump-operatiuni-iran.html">Președintele american Donald Trump a declarat că ia serios în considerare reluarea unor operațiuni militare de amploare împotriva Iranului.</a></p>
+          <span class="byline">Externe · SUA / Iran</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-rusia-lege-tradatorilor.html">Parlamentul Rusiei a adoptat legea „trădătorilor”, care permite înghețarea conturilor bancare ale rușilor urmăriți penal aflați în străinătate.</a></p>
+          <span class="byline">Externe · Rusia</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-franta-interzice-retele-sociale-minori.html">Franța a devenit prima țară din Uniunea Europeană care interzice accesul minorilor sub 15 ani la rețelele sociale.</a></p>
+          <span class="byline">Externe · Franța</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-canicula-incendii-italia-japonia.html">Pompierii italieni se luptau miercuri seară cu zeci de incendii de vegetație, iar în Japonia peste 450 de persoane au ajuns la spital într-o singură zi, din cauza căldurii extreme.</a></p>
+          <span class="byline">Externe · Italia / Japonia</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-andy-burnham-premier.html">Laburistul Andy Burnham a preluat funcția de premier al Marii Britanii, la 56 de ani, promițând planuri noi în primul său discurs oficial.</a></p>
+          <span class="byline">Externe · Marea Britanie</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="extern-atac-petrolier-marea-neagra.html">Un petrolier a fost lovit de drone lângă coasta României, în Marea Neagră, în drum spre Ucraina. Trei membri ai echipajului au fost răniți.</a></p>
+          <span class="byline">Externe · Marea Neagră</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-marina-regala-britanica.html">Marina Regală britanică a intrat în alertă după ce o navă de război rusă a desfășurat un exercițiu cu muniție reală lângă coasta orașului Plymouth.</a></p>
+          <span class="byline">Externe · Marea Britanie</span>
+        </div>
+        <div class="quote-card">
+          <p><a href="externe-hamas-lider-nou.html">Mișcarea islamistă palestiniană Hamas l-a numit pe Khalil al-Hayya, fost negociator din timpul războiului, drept noul șef al biroului său politic.</a></p>
+          <span class="byline">Externe · Orientul Mijlociu</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="latest-news wrap" id="latest-news">
+    <div class="section__head">
+      <h2 class="section__title">Ultimele știri</h2>
+      <span class="section__more" id="latestNewsUpdated">Se actualizează</span>
+    </div>
+    <div class="latest-news__grid" id="latestNewsGrid" aria-live="polite"></div>
+  </section>
+
+  <section class="banner">
+    <div class="wrap">
+      <h3 class="banner__title">Primești știrile zilei într-un singur email</h3>
+      <form class="banner__form" onsubmit="return false;">
+        <input type="email" placeholder="adresa@email.ro" aria-label="Adresa de email">
+        <button type="submit">Abonează-te</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">Stiri<span>ÎnCap</span></div>
+          <p>Portal de știri locale și naționale. Actualizăm pe parcursul zilei, fără senzaționalism inutil.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Secțiuni</h4>
+          <a href="#">Actual</a>
+          <a href="#">Politică</a>
+          <a href="#">Economie</a>
+          <a href="#">Sport</a>
+        </div>
+        <div class="footer-col">
+          <h4>Mai mult</h4>
+          <a href="#">Externe</a>
+          <a href="#">Life</a>
+          <a href="#">Opinii</a>
+          <a href="#">Video</a>
+        </div>
+        <div class="footer-col">
+          <h4>Despre</h4>
+          <a href="#">Redacția</a>
+          <a href="#">Contact</a>
+          <a href="#">Publicitate</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="termeni.html">Termeni</a>
+          <a href="confidentialitate.html">Confidențialitate</a>
+          <a href="#">Cookie-uri</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 StiriÎnCap.com.ro · Toate drepturile rezervate</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var zile = ['Duminică','Luni','Marți','Miercuri','Joi','Vineri','Sâmbătă'];
+    var luni = ['Ianuarie','Februarie','Martie','Aprilie','Mai','Iunie','Iulie','August','Septembrie','Octombrie','Noiembrie','Decembrie'];
+    var azi = new Date();
+    var textData = zile[azi.getDay()] + ', ' + azi.getDate() + ' ' + luni[azi.getMonth()] + ' ' + azi.getFullYear();
+    var el = document.getElementById('liveDate');
+    if(el){ el.textContent = textData; }
+
+    function escapeHtml(value){
+      var div = document.createElement('div');
+      div.textContent = value || '';
+      return div.innerHTML;
+    }
+
+    function formatDate(value){
+      if(!value){ return ''; }
+      var date = new Date(value);
+      if(isNaN(date.getTime())){ return ''; }
+      return date.toLocaleDateTimeString
+        ? date.toLocaleDateString('ro-RO', {day:'numeric', month:'long', year:'numeric'}) + ' · ' + date.toLocaleTimeString('ro-RO', {hour:'2-digit', minute:'2-digit'})
+        : date.toLocaleString('ro-RO');
+    }
+
+    async function loadLatestNews(){
+      try{
+        var response = await fetch('latest-news.json?cache=' + Date.now(), {cache:'no-store'});
+        if(!response.ok){ throw new Error('Nu s-au putut încărca știrile'); }
+        var data = await response.json();
+        var articles = data.articles || [];
+        var grid = document.getElementById('latestNewsGrid');
+        if(!grid){ return; }
+        grid.innerHTML = articles.slice(0, 9).map(function(article){
+          var category = escapeHtml(article.category || 'Actual');
+          var tagClass = category === 'Politică' ? 'pol' : category === 'Economie' ? 'eco' : category === 'Sport' ? 'sport' : 'life';
+          return '<article class="story">' +
+            '<span class="tag ' + tagClass + '">' + category + '</span>' +
+            '<h3 class="story__title"><a href="' + escapeHtml(article.url) + '" target="_blank" rel="noopener noreferrer">' +
+            escapeHtml(article.title) + '</a></h3>' +
+            '<p class="story__dek">' + escapeHtml(article.summary) + '</p>' +
+            '<span class="story__meta">' + escapeHtml(article.source) + ' · ' + escapeHtml(formatDate(article.published)) + '</span>' +
+            '</article>';
+        }).join('');
+
+        var ticker = document.querySelector('.ticker__track');
+        if(ticker){
+          var tickerItems = articles.slice(0, 8).map(function(article){
+            return '<span class="ticker__item">' + escapeHtml(article.title) + '</span>';
+          }).join('');
+          ticker.innerHTML = tickerItems + tickerItems;
+        }
+
+        var updated = document.getElementById('latestNewsUpdated');
+        if(updated && data.updatedAt){
+          updated.textContent = 'Actualizat ' + formatDate(data.updatedAt);
+        }
+      }catch(error){
+        var grid = document.getElementById('latestNewsGrid');
+        if(grid){ grid.innerHTML = '<p>Știrile se actualizează periodic. Reîncarcă pagina pentru a verifica noutățile.</p>'; }
+      }
+    }
+
+    loadLatestNews();
+    setInterval(loadLatestNews, 15 * 60 * 1000);
+  </script>
+</body>
+</html>
