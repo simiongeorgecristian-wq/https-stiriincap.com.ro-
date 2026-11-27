@@ -1076,9 +1076,8 @@
       if(!value){ return ''; }
       var date = new Date(value);
       if(isNaN(date.getTime())){ return ''; }
-      return date.toLocaleDateTimeString
-        ? date.toLocaleDateString('ro-RO', {day:'numeric', month:'long', year:'numeric'}) + ' · ' + date.toLocaleTimeString('ro-RO', {hour:'2-digit', minute:'2-digit'})
-        : date.toLocaleString('ro-RO');
+      return date.toLocaleDateString('ro-RO', {day:'numeric', month:'long', year:'numeric'}) +
+        ' · ' + date.toLocaleTimeString('ro-RO', {hour:'2-digit', minute:'2-digit'});
     }
 
     async function loadLatestNews(){
@@ -1087,19 +1086,72 @@
         if(!response.ok){ throw new Error('Nu s-au putut încărca știrile'); }
         var data = await response.json();
         var articles = data.articles || [];
-        var grid = document.getElementById('latestNewsGrid');
-        if(!grid){ return; }
-        grid.innerHTML = articles.slice(0, 9).map(function(article){
-          var category = escapeHtml(article.category || 'Actual');
-          var tagClass = category === 'Politică' ? 'pol' : category === 'Economie' ? 'eco' : category === 'Sport' ? 'sport' : 'life';
-          return '<article class="story">' +
-            '<span class="tag ' + tagClass + '">' + category + '</span>' +
+        if(!articles.length){ return; }
+
+        var hero = articles[0];
+        var heroMain = document.querySelector('.hero__main');
+        if(heroMain){
+          var heroCategory = escapeHtml(hero.category || 'Actual');
+          heroMain.innerHTML =
+            '<span class="eyebrow">' + heroCategory + '</span>' +
+            '<h1 class="hero__title"><a href="' + escapeHtml(hero.url) + '" target="_blank" rel="noopener noreferrer">' +
+            escapeHtml(hero.title) + '</a></h1>' +
+            '<p class="hero__dek">' + escapeHtml(hero.summary) + '</p>' +
+            '<span class="byline">' + escapeHtml(hero.source) + ' · ' + escapeHtml(formatDate(hero.published)) + '</span>';
+        }
+
+        var heroSide = document.querySelector('.hero__side');
+        if(heroSide){
+          heroSide.innerHTML = articles.slice(1, 5).map(function(article){
+            return '<div class="story">' +
+              '<span class="eyebrow alt">' + escapeHtml(article.category || 'Actual') + '</span>' +
+              '<h3 class="story__title"><a href="' + escapeHtml(article.url) + '" target="_blank" rel="noopener noreferrer">' +
+              escapeHtml(article.title) + '</a></h3>' +
+              '<span class="story__meta">' + escapeHtml(article.source) + ' · ' + escapeHtml(formatDate(article.published)) + '</span>' +
+              '</div>';
+          }).join('');
+        }
+
+        function tagClass(category){
+          if(category === 'Politică'){ return 'pol'; }
+          if(category === 'Economie'){ return 'eco'; }
+          if(category === 'Sport'){ return 'sport'; }
+          return 'life';
+        }
+
+        function sectionCard(article){
+          var category = article.category || 'Actual';
+          return '<div class="story">' +
+            '<span class="tag ' + tagClass(category) + '">' + escapeHtml(category) + '</span>' +
             '<h3 class="story__title"><a href="' + escapeHtml(article.url) + '" target="_blank" rel="noopener noreferrer">' +
             escapeHtml(article.title) + '</a></h3>' +
             '<p class="story__dek">' + escapeHtml(article.summary) + '</p>' +
             '<span class="story__meta">' + escapeHtml(article.source) + ' · ' + escapeHtml(formatDate(article.published)) + '</span>' +
-            '</article>';
-        }).join('');
+            '</div>';
+        }
+
+        document.querySelectorAll('section.section.wrap').forEach(function(section){
+          var heading = section.querySelector('.section__title');
+          var grid = section.querySelector('.grid3');
+          if(!heading || !grid){ return; }
+
+          var headingText = heading.textContent.trim();
+          var category = headingText === 'Externe, pe scurt' ? 'Externe' : headingText;
+          var categoryArticles = articles.filter(function(article){
+            return article.category === category;
+          }).slice(0, 9);
+
+          if(categoryArticles.length){
+            grid.innerHTML = categoryArticles.map(sectionCard).join('');
+          }
+        });
+
+        var grid = document.getElementById('latestNewsGrid');
+        if(grid){
+          grid.innerHTML = articles.slice(0, 9).map(function(article){
+            return '<article class="story">' + sectionCard(article).replace(/^<div class="story">/, '').replace(/<\/div>$/, '') + '</article>';
+          }).join('');
+        }
 
         var ticker = document.querySelector('.ticker__track');
         if(ticker){
