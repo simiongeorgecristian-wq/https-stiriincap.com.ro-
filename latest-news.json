@@ -1,13 +1,149 @@
 {
-  "updatedAt": "2026-11-27T13:06:43.111697+00:00",
+  "updatedAt": "2026-11-27T13:31:07.733538+00:00",
   "articles": [
     {
-      "title": "Transferul lui Dennis Man, iminent. \"E cea mai bună variantă!\"",
+      "title": "U Cluj – Sepsi, Live Text Online, ora 17:30. Meciul care deschide etapa 17 a Superligii e unul special pentru Cristiano Bergodi",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/u-cluj-sepsi-live-20577888",
+      "source": "ProSport",
+      "summary": "U Cluj – Sepsi se joacă vineri, ora 17:30, în etapa 17 din Superliga. Meciul e în format Live Text Online pe www.prosport.ro și în direct la Digi Sport și Prima Sport. U Cluj are cinci victorii, o remiză și două înfrânge",
+      "category": "Sport",
+      "published": "2026-11-27T13:30:15+00:00"
+    },
+    {
+      "title": "Riscă Alexandru Nazare să fie demis dacă nu majorează pensiile și salariile? Florin Manole: „Va fi o mare problemă”",
+      "url": "https://www.digi24.ro/stiri/actualitate/politica/risca-alexandru-nazare-sa-fie-demis-daca-nu-majoreaza-pensiile-si-salariile-florin-manole-va-fi-o-mare-problema-4055845",
+      "source": "Digi24",
+      "summary": "Florin Manole, ministrul PSD al Muncii, a fost întrebat vineri, la Digi24, dacă Alexandru Nazare, ministrul Finanțelor (independent), riscă să fie revocat din funcție în cazul în care nu majorează pensiile de la 1 ianuar",
+      "category": "Actual",
+      "published": "2026-11-27T13:29:22+00:00"
+    },
+    {
+      "title": "Gândul prezintă Best Of „Subiectul Zilei cu Răzvan Dumitrescu”. Vineri, 27 noiembrie, de la ora 20.30",
+      "url": "https://www.gandul.ro/subiectul-zilei-cu-razvan-dumitrescu/subiectul-zilei-razvan-dumitrescu-invitati-analiza-21075884",
+      "source": "Gândul",
+      "summary": "Nu ratați dezvăluirile explozive făcute la emisiunea „Subiectul Zilei cu Răzvan Dumitrescu”! Petrișor Peiu, președintele Consiliului Național de Conducere al AUR, analizează felul în care economia bate ideologia. Cum a a",
+      "category": "Actual",
+      "published": "2026-11-27T13:29:01+00:00"
+    },
+    {
+      "title": "PNL îi cere lui George Simion să se dezică de AfD, după ce Alice Weidel i-a atacat din nou pe românii din Germania",
+      "url": "https://www.digi24.ro/stiri/actualitate/politica/pnl-ii-cere-lui-george-simion-sa-se-dezica-de-afd-dupa-ce-alice-weidel-i-a-atacat-din-nou-pe-romanii-din-germania-4055875",
+      "source": "Digi24",
+      "summary": "Purtătorul de cuvânt al PNL, Ionel Bogdan, i-a adresat vineri o scrisoare deschisă copreşedintei AfD, Alice Weidel, căreia îi solicită să prezinte scuze publice față de românii din Germania. Mai mult, acesta îi cere lide",
+      "category": "Actual",
+      "published": "2026-11-27T13:25:52+00:00"
+    },
+    {
+      "title": "Rugby Nations Championship: Italia - Fiji, 18:40, DGS 4, Irlanda - Australia, 22:10, DGS 2. Programul complet",
+      "url": "https://www.digisport.ro/rugby/rugby-nations-championship-italia-fiji-1840-dgs-4-irlanda-australia-2210-dgs-2-programul-complet-4628619",
+      "source": "DigiSport",
+      "summary": "Rugby Nations Championship: Italia - Fiji, 18:40, DGS 4, Irlanda - Australia, 22:10, DGS 2. Programul complet",
+      "category": "Sport",
+      "published": "2026-11-27T13:25:16+00:00"
+    },
+    {
+      "title": "Lupta pentru averea miliardarului care a murit înțepat de o albină în Anglia se întețește în țara sa natală",
+      "url": "https://hotnews.ro/lupta-pentru-averea-miliardarului-care-a-murit-intepat-de-o-albina-in-anglia-se-inteteste-in-tara-sa-natala-2415876",
+      "source": "HotNews",
+      "summary": "Curtea Supremă a Indiei a încheiat procedura de mediere într-o dispută familială extrem de tensionată privind averea miliardarului Sunjay Kapur, care a murit anul trecut în timp ce juca polo în Anglia după ce ar fi înghi",
+      "category": "Actual",
+      "published": "2026-11-27T13:23:29+00:00"
+    },
+    {
+      "title": "România U17 - Camerun U17, LIVE TEXT, de la 18:00, la Cupa Mondială. Ultima șansă pentru ”Tricolori”",
+      "url": "https://www.digisport.ro/fotbal/echipa-nationala/romania-u17-camerun-u17-live-text-de-la-1800-la-cupa-mondiala-ultima-sansa-pentru-tricolori-4628023",
+      "source": "DigiSport",
+      "summary": "România U17 - Camerun U17, LIVE TEXT, de la 18:00, la Cupa Mondială. Ultima șansă pentru ”Tricolori”",
+      "category": "Sport",
+      "published": "2026-11-27T13:20:35+00:00"
+    },
+    {
+      "title": "\"U\" Cluj - Sepsi, Live Video, 17:30, DGS 1. Gazdele, fără eșec în ultimele 6 meciuri! Meci special pentru Bergodi",
+      "url": "https://www.digisport.ro/fotbal/liga-1/u-cluj-sepsi-live-video-1730-dgs-1-gazdele-fara-esec-in-ultimele-6-meciuri-meci-special-pentru-bergodi-4628043",
+      "source": "DigiSport",
+      "summary": "\"U\" Cluj - Sepsi, Live Video, 17:30, DGS 1. Gazdele, fără eșec în ultimele 6 meciuri! Meci special pentru Bergodi",
+      "category": "Sport",
+      "published": "2026-11-27T13:19:52+00:00"
+    },
+    {
+      "title": "Cloud One, platforma cloud a Forțelor Aeriene SUA, compromisă de hackeri: ce riscuri aduce breșa fără precedent",
+      "url": "https://www.digi24.ro/stiri/externe/cloud-one-platforma-cloud-a-fortelor-aeriene-sua-compromisa-de-hackeri-ce-riscuri-aduce-bresa-fara-precedent-4055799",
+      "source": "Digi24",
+      "summary": "Hackerii au pătruns în platforma de cloud computing emblematică a Forțelor Aeriene ale SUA, au declarat pentru Reuters trei persoane familiarizate cu situația, într-un incident care ar putea pune în pericol o cantitate u",
+      "category": "Externe",
+      "published": "2026-11-27T13:18:06+00:00"
+    },
+    {
+      "title": "Petrolul - FC Argeș, Live Video, 20:30, DGS1. Ploieștenii sunt \"pe val\" și își doresc revanșa",
+      "url": "https://www.digisport.ro/fotbal/liga-1/petrolul-fc-arges-live-video-2030-dgs1-ploiestenii-sunt-pe-val-si-isi-doresc-revansa-4628061",
+      "source": "DigiSport",
+      "summary": "Petrolul - FC Argeș, Live Video, 20:30, DGS1. Ploieștenii sunt \"pe val\" și își doresc revanșa",
+      "category": "Sport",
+      "published": "2026-11-27T13:17:01+00:00"
+    },
+    {
+      "title": "Aritmetica incomodă a bugetului pe 2027: mai puțini bani europeni, obligații mari și tot mai puțin spațiu de manevră",
+      "url": "https://hotnews.ro/aritmetica-incomoda-a-bugetului-pe-2027-mai-putini-bani-europeni-obligatii-mari-si-tot-mai-putin-spatiu-de-manevra-2415881",
+      "source": "HotNews",
+      "summary": "România a făcut „jumătate din drum” spre finanțe publice sănătoase, a spus vineri într-o conferință de presă ministrul Finanțelor, Alexandru Nazare. Problema este că a doua jumătate e mai grea decât prima, iar fiecare tr",
+      "category": "Economie",
+      "published": "2026-11-27T13:16:04+00:00"
+    },
+    {
+      "title": "Nazare prezintă execuția bugetară la zece luni: Deficitul României a scăzut la 3,92% din PIB. „Suntem în direcția corectă”",
+      "url": "https://www.digi24.ro/stiri/economie/nazare-prezinta-executia-bugetara-la-zece-luni-deficitul-romaniei-a-scazut-la-392-din-pib-suntem-in-directia-corecta-4055851",
+      "source": "Digi24",
+      "summary": "Deficitul bugetar al României a ajuns la 3,92% din PIB după primele zece luni din 2026, față de 5,6% în perioada similară din 2025, a anunțat vineri ministrul Finanțelor, Alexandru Nazare. Deficitul este cu 27 de miliard",
+      "category": "Economie",
+      "published": "2026-11-27T13:14:30+00:00"
+    },
+    {
+      "title": "Tradiția la care Arnold Schwarzenegger nu renunță nici după divorț. „De Crăciun, familia este întotdeauna împreună”",
+      "url": "https://hotnews.ro/traditia-la-care-arnold-schwarzenegger-nu-renunta-nici-dupa-divort-de-craciun-familia-este-intotdeauna-impreuna-2415873",
+      "source": "HotNews",
+      "summary": "Deși s-au despărțit de ani buni, Arnold Schwarzenegger și fosta sa soție, Maria Shriver, continuă să își petreacă sărbătorile de iarnă alături de copiii lor, conform tradiției. Actorul a dezăvăluit pentru revista People ",
+      "category": "Actual",
+      "published": "2026-11-27T13:13:49+00:00"
+    },
+    {
+      "title": "[P] Rulaj, eligibilitate și valabilitate: 3 aspecte esențiale ale promoțiilor la pariuri sportive",
+      "url": "https://hotnews.ro/p-rulaj-eligibilitate-si-valabilitate-3-aspecte-esentiale-ale-promotiilor-la-pariuri-sportive-2415877",
+      "source": "HotNews",
+      "summary": "Promoțiile oferite de agențiile de pariuri sportive online sunt însoțite de termeni și condiții. Citind informațiile înainte de a accepta participarea la o campanie, utilizatorii vor afla tot ce trebuie să știe despre ce",
+      "category": "Sport",
+      "published": "2026-11-27T13:11:50+00:00"
+    },
+    {
+      "title": "Întrebat despre derapajul lui Gigi Becali, Laurențiu Reghecampf n-a stat la discuții: ”Vă rog. Nu e frumos ce faceți”",
+      "url": "https://www.digisport.ro/fotbal/liga-1/intrebat-despre-derapajul-lui-gigi-becali-laurentiu-reghecampf-n-a-stat-la-discutii-va-rog-nu-e-frumos-ce-faceti-4628597",
+      "source": "DigiSport",
+      "summary": "Întrebat despre derapajul lui Gigi Becali, Laurențiu Reghecampf n-a stat la discuții: ”Vă rog. Nu e frumos ce faceți”",
+      "category": "Sport",
+      "published": "2026-11-27T13:09:54+00:00"
+    },
+    {
+      "title": "Transferul lui Dennis Man este iminent. \"E cea mai bună variantă!\"",
       "url": "https://www.digisport.ro/fotbal/transferul-lui-dennis-man-iminent-e-cea-mai-buna-varianta-4628591",
       "source": "DigiSport",
       "summary": "Dennis Man (28 de ani) e gata să plece de la PSV, la doar un an și jumătate de la transferul de 9 milioane de euro de la Parma.",
       "category": "Sport",
-      "published": "2026-11-27T13:06:20+00:00"
+      "published": "2026-11-27T13:09:22+00:00"
+    },
+    {
+      "title": "Va reuși Moldova să intre în UE fără Transnistria? Scenariile discutate la cel mai înalt nivel la Chișinău",
+      "url": "https://www.digi24.ro/stiri/externe/va-reusi-moldova-sa-intre-in-ue-fara-transnistria-scenariile-discutate-la-cel-mai-inalt-nivel-la-chisinau-4055709",
+      "source": "Digi24",
+      "summary": "Republica Moldova își propune să încheie discuțiile de aderare la Uniunea Europeană până la începutul anului 2028, un calendar pe care Chișinăul îl descrie drept realist. Ce se întâmplă cu regiunea transnistreană? Va int",
+      "category": "Actual",
+      "published": "2026-11-27T13:06:40+00:00"
+    },
+    {
+      "title": "Vortex polar. Orașele din România în care vor fi -16 grade Celsius săptămâna viitoare, potrivit meteorologilor Accuweather",
+      "url": "https://www.gandul.ro/actualitate/orase-romania-ger-16-grade-accuweather-21075828",
+      "source": "Gândul",
+      "summary": "Vremea rea pune stăpânire pe România. Temperaturile încep să scadă simțitor, iar zăpada își va face și ea apariția în curând. Află în ce orașe din România vor fi -16 grade Celsius săptămâna viitoare, potrivit meteorologi",
+      "category": "Actual",
+      "published": "2026-11-27T13:06:39+00:00"
     },
     {
       "title": "România, pe locul al 9-lea ca suprafaţă cultivată cu viţă de vie şi cu aproape 5 mil. de hectolitri de vin pe an. Vezi care zonă este considerată capitala turismului viticol",
@@ -34,12 +170,36 @@
       "published": "2026-11-27T13:00:56+00:00"
     },
     {
+      "title": "Două TIR-uri și un autocar s-au lovit pe o autostradă transsiberiană din Rusia: 5 morți și al treilea camion răsturnat",
+      "url": "https://www.libertatea.ro/stiri/accident-grav-rusia-autocar-tir-autostrada-siberia-morti-raniti-4bvnxns",
+      "source": "Libertatea",
+      "summary": "Cinci persoane au murit, iar alte câteva au fost rănite vineri, 27 noiembrie, într-un accident rutier grav produs în regiunea Krasnoiarsk, din sudul Rusiei, după ce un autocar de pasageri s-a ciocnit cu două camioane pe ",
+      "category": "Externe",
+      "published": "2026-11-27T13:00:10+00:00"
+    },
+    {
+      "title": "Ce spune Florin Dumitrescu despre rivalitatea cu „Chefi la cuțite”, după ce „MasterChef” a câștigat un nou trofeu la Gala Premiilor TVmania 2026",
+      "url": "https://www.libertatea.ro/entertainment/florin-dumitrescu-declaratii-despre-chefi-la-cutite-la-gala-tvmania-2026-tth338k",
+      "source": "Libertatea",
+      "summary": "Florin Dumitrescu a vorbit despre concurența dintre MasterChef și „Chefi la cuțite”. Acesta a fost prezent la Gala Premiilor TVmania 2026, unde emisiunea de la PRO TV a ieșit câștigătoare la categoria cel mai bun show cu",
+      "category": "Actual",
+      "published": "2026-11-27T12:59:50+00:00"
+    },
+    {
       "title": "Prețurile la gaz explodează în Rusia: firmele plătesc mai mult decât americanii, iar China cere reduceri masive",
       "url": "https://www.digi24.ro/stiri/externe/rusia/preturile-la-gaz-explodeaza-in-rusia-firmele-platesc-mai-mult-decat-americanii-iar-china-cere-reduceri-masive-4055849",
       "source": "Digi24",
       "summary": "Rusia vinde gazul pe piața internă la un preț mai mare decât în SUA, a declarat Alexei Gromov, directorul departamentului de energie al Institutului de Energie și Finanțe, în cadrul forumului „Gazul Rusiei 2026”.",
       "category": "Economie",
       "published": "2026-11-27T12:58:36+00:00"
+    },
+    {
+      "title": "Cine este bărbatul alături de care Carmen Brumă începe un proiect nou, după plecarea de la Antena 1. „Ne-am unit forțele”",
+      "url": "https://www.libertatea.ro/entertainment/cine-este-barbatul-alaturi-de-care-carmen-bruma-incepe-un-proiect-nou-dupa-plecarea-de-la-antena-1-ne-am-unit-fortele-ljytqb4",
+      "source": "Libertatea",
+      "summary": "După ce a încheiat colaborarea cu emisiunea „MediCOOL”, Carmen Brumă a anunțat că începe un nou capitol profesional. Vedeta a dezvăluit pe rețelele de socializare cine este bărbatul alături de care pregătește o serie de ",
+      "category": "Actual",
+      "published": "2026-11-27T12:57:10+00:00"
     },
     {
       "title": "Incident cibernetic major în Marea Britanie. Aproape toate sistemele de pensii și beneficii sunt indisponibile",
@@ -80,169 +240,7 @@
       "summary": "În pauza competițională, FCSB pregătește o serie de schimbări importante. Laurențiu Reghecampf (51 de ani) a lăsat de înțeles că unii dintre jucători nu se vor mai regăsi în lot. Până atunci, însă, roș-albaștrii mai au p",
       "category": "Sport",
       "published": "2026-11-27T12:51:38+00:00"
-    },
-    {
-      "title": "Alexandru Nazare, anunț de ultimă oră: „România se află pe o direcție corectă”. Ministrul Finanțelor prezintă raportul privind starea finanțelor publice",
-      "url": "https://www.gandul.ro/actualitate/alexandru-nazare-anunt-de-ultima-ora-romania-se-afla-pe-o-directie-corecta-ministrul-finantelor-prezinta-raportul-privind-starea-finantelor-publice-21075809",
-      "source": "Gândul",
-      "summary": "Ministrul Finanțelor, Alexandru Nazare, organizează vineri, 27 noiembrie, la sediul ministerului, o conferință de presă în care prezintă execuția bugetară la finalul lunii octombrie și raportul privind starea finanțelor ",
-      "category": "Actual",
-      "published": "2026-11-27T12:51:35+00:00"
-    },
-    {
-      "title": "DECLARAȚII Două reveniri la FCSB! Laurențiu Reghecampf a făcut anunțul!",
-      "url": "https://www.prosport.ro/fotbal-intern/superliga/fcsb-doua-reveniri-laurentiu-reghecampf-anunt-20577886",
-      "source": "ProSport",
-      "summary": "Laurențiu Reghecampf (51 de ani), antrenorul echipei finanțate de către Gigi Becali (68 de ani), a anunțat două reveniri la FCSB. Tehnicianul roș-albaștrilor a dat vestea pe durata conferinței de presă premergătoare meci",
-      "category": "Sport",
-      "published": "2026-11-27T12:51:00+00:00"
-    },
-    {
-      "title": "Avioane de vânătoare NATO, ridicate de la sol după ce o dronă a intrat pentru scurt timp în spațiul aerian al Letoniei",
-      "url": "https://hotnews.ro/avioane-de-vanatoare-nato-ridicate-de-la-sol-dupa-ce-o-drona-a-intrat-pentru-scurt-timp-in-spatiul-aerian-al-letoniei-2415841",
-      "source": "HotNews",
-      "summary": "Armata letonă nu a precizat de unde provenea aparatul de zbor și a avertizat că astfel de incursiuni s-ar putea repeta. Drona neidentificată a fost detectată în cursul nopții de joi spre vineri în apropierea frontierei e",
-      "category": "Actual",
-      "published": "2026-11-27T12:50:14+00:00"
-    },
-    {
-      "title": "\"Los Blancos\" nu se mai opresc. Real Madrid și-a \"betonat\" viitorul și i-a prelungit contractul până în 2031",
-      "url": "https://www.digisport.ro/fotbal/la-liga/los-blancos-nu-se-mai-opresc-real-madrid-si-a-betonat-viitorul-si-i-a-prelungit-contractul-pana-in-2031-4628567",
-      "source": "DigiSport",
-      "summary": "\"Los Blancos\" nu se mai opresc. Real Madrid și-a \"betonat\" viitorul și i-a prelungit contractul până în 2031",
-      "category": "Sport",
-      "published": "2026-11-27T12:47:37+00:00"
-    },
-    {
-      "title": "Nu a mai jucat din martie, dar Mourinho l-a lăudat: \"Are o calitate incredibilă\"",
-      "url": "https://www.digisport.ro/fotbal/la-liga/nu-a-mai-jucat-din-martie-dar-mourinho-l-a-laudat-are-o-calitate-incredibila-4628409",
-      "source": "DigiSport",
-      "summary": "Nu a mai jucat din martie, dar Mourinho l-a lăudat: \"Are o calitate incredibilă\"",
-      "category": "Sport",
-      "published": "2026-11-27T12:47:08+00:00"
-    },
-    {
-      "title": "Alertă alimentară în magazinele Auchan. Două produse au fost retrase de la raft. Care este motivul și ce trebuie să știe consumatorii",
-      "url": "https://www.gandul.ro/actualitate/alerta-alimentara-auchan-produse-retrase-mucegai-21075785",
-      "source": "Gândul",
-      "summary": "Autoritatea Naţională Sanitară Veterinară şi pentru Siguranţa Alimentelor – ANSVSA anunță retragerea a două produse din magazinele Auchan, după apariția unor modificări care pot indica dezvoltarea mucegaiului. Consumator",
-      "category": "Actual",
-      "published": "2026-11-27T12:41:43+00:00"
-    },
-    {
-      "title": "Mesut Ozil a intervenit în scandalul zilei din Europa League",
-      "url": "https://www.digisport.ro/fotbal/conference-league/mesut-ozil-a-intervenit-in-scandalul-serii-din-europa-league-4627977",
-      "source": "DigiSport",
-      "summary": "Mesut Ozil a intervenit în scandalul zilei din Europa League",
-      "category": "Sport",
-      "published": "2026-11-27T12:41:28+00:00"
-    },
-    {
-      "title": "Manole dă asigurări că pensiile vor crește de la 1 ianuarie: La întrebarea „de unde bani?” să răspundă Nazare",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/manole-da-asigurari-ca-pensiile-vor-creste-de-la-1-ianuarie-la-intrebarea-de-unde-bani-sa-raspunda-nazare-4055689",
-      "source": "Digi24",
-      "summary": "Într-un interviu pentru Digi24, ministrul Muncii, Florin Manole, a dat asigurări că pensiile vor crește de la 1 ianuarie. Reacția vine după ce ministrul Finanțelor, Alexandru Nazare, a prezentat joi, în ședința de Guvern",
-      "category": "Actual",
-      "published": "2026-11-27T12:40:59+00:00"
-    },
-    {
-      "title": "Nicușor Dan, noi clarificări privind anularea alegerilor: Nu înseamnă că nu au existat încercări de manipulare din partea Rusiei",
-      "url": "https://www.digi24.ro/stiri/nicusor-dan-clarifica-declaratia-despre-anularea-alegerilor-nu-inseamna-ca-nu-au-existat-incercari-de-manipulare-din-partea-rusiei-4055779",
-      "source": "Digi24",
-      "summary": "Președintele Nicușor Dan a revenit cu o postare pe rețelele de socializare prin care încearcă să clarifice declarația făcută vineri despre anularea alegerilor din 2024. Șeful statului susține că, inițial, a vorbit strict",
-      "category": "Actual",
-      "published": "2026-11-27T12:39:59+00:00"
-    },
-    {
-      "title": "Mihai Rotaru, refuzat de Nicolae Stanciu! Finanțatorul Craiovei a spus totul",
-      "url": "https://www.digisport.ro/fotbal/liga-1/mihai-rotaru-refuzat-de-nicolae-stanciu-finantatorul-craiovei-a-spus-totul-4628413",
-      "source": "DigiSport",
-      "summary": "Mihai Rotaru, refuzat de Nicolae Stanciu! Finanțatorul Craiovei a spus totul",
-      "category": "Sport",
-      "published": "2026-11-27T12:30:48+00:00"
-    },
-    {
-      "title": "Un consilier local al Primăriei Municipiului Vaslui a înjurat în timpul unei şedinţe de consiliu. Ulterior, acesta a dat vina pe boţii ruşilor",
-      "url": "https://www.gandul.ro/actualitate/un-consilier-local-al-primariei-municipiului-vaslui-a-injurat-in-timpul-unei-sedinte-de-consiliu-ulterior-acesta-a-dat-vina-pe-botii-rusilor-21075783",
-      "source": "Gândul",
-      "summary": "Un consilier local social democrat şi-a şocat audienţa cu o înjurătură în şedinţa de consiliu din cadrul Primăriei Municipiului Vaslui. Primarul Lucian Branişte şi ceilalţi consilieri prezenţi la şedinţă s-au oprit şocaţ",
-      "category": "Actual",
-      "published": "2026-11-27T12:30:28+00:00"
-    },
-    {
-      "title": "Nicușor Dan vine cu clarificări după declarația controversată: „Alegerile nu s-au anulat pentru influența rusă”. Președintele susține, mai nou, că „ceea ce am vrut să transmit a fost că, doar din punct de vedere strict juridic, nu s-a fundamentat pe interferența rusă”",
-      "url": "https://www.gandul.ro/actualitate/nicusor-dan-clarificari-declaratii-bruxelles-alegeri-21075812",
-      "source": "Gândul",
-      "summary": "Președintele Nicușor Dan a ținut să clarifice declarațiile făcute vineri, 27 noiembrie, la Bruxelles, prin care le-a transmis românilor că alegerile prezidențiale din 2024 nu au fost anulate din cauza unor interferențe r",
-      "category": "Politică",
-      "published": "2026-11-27T12:30:23+00:00"
-    },
-    {
-      "title": "\"De un an de când vorbea cu impresarul lui\". Cine l-a adus, de fapt, pe Felip Ortiz la FC Botoșani",
-      "url": "https://www.digisport.ro/fotbal/liga-1/de-un-an-de-cand-vorbea-cu-impresarul-lui-cine-l-a-adus-de-fapt-pe-felip-ortiz-la-fc-botosani-4628557",
-      "source": "DigiSport",
-      "summary": "\"De un an de când vorbea cu impresarul lui\". Cine l-a adus, de fapt, pe Felip Ortiz la FC Botoșani",
-      "category": "Sport",
-      "published": "2026-11-27T12:30:22+00:00"
-    },
-    {
-      "title": "Va reuși Moldova să intre în UE fără Transnistria? Scenariile discutate la cel mai înalt nivel la Chișinău",
-      "url": "https://www.digi24.ro/stiri/externe/va-reusi-moldova-sa-intre-in-ue-fara-transnistria-scenariile-discutate-la-cel-mai-inalt-nivel-la-chisinau-4055709",
-      "source": "Digi24",
-      "summary": "Republica Moldova își propune să încheie discuțiile de aderare la Uniunea Europeană până la începutul anului 2028, un calendar pe care Chișinăul îl descrie drept realist. Ce se întâmplă cu regiunea transnistreană? Va int",
-      "category": "Actual",
-      "published": "2026-11-27T12:28:16+00:00"
-    },
-    {
-      "title": "A doua economie din UE a intrat în recesiune în mod neașteptat",
-      "url": "https://hotnews.ro/a-doua-economie-din-ue-a-intrat-in-recesiune-in-mod-neasteptat-2415817",
-      "source": "HotNews",
-      "summary": "Economia Franței s-a contractat mai mult decât se estimase inițial în trimestrul al treilea. Țara condusă de președintele Emmanuel Macron a intrat astfel, din punct de vedere tehnic, în recesiune, potrivit datelor finale",
-      "category": "Economie",
-      "published": "2026-11-27T12:28:13+00:00"
-    },
-    {
-      "title": "Ghid pentru divertismentul digital în 2026: Ce criterii definesc o platformă online de încredere",
-      "url": "https://www.gandul.ro/jocuri-de-noroc/ghid-pentru-divertismentul-digital-in-2026-ce-criterii-definesc-o-platforma-online-de-incredere-21075808",
-      "source": "Gândul",
-      "summary": "Era digitală și importanța alegerilor informate În peisajul digital din 2026, divertismentul online a devenit o componentă constantă a vieții cotidiene pentru mulți români. De la servicii de streaming video la platforme ",
-      "category": "Actual",
-      "published": "2026-11-27T12:28:00+00:00"
-    },
-    {
-      "title": "Alexandru Rogobete: Tarifele pentru gărzile medicilor vor fi actualizate din ianuarie. Măsura îi va include și pe rezidenți",
-      "url": "https://www.digi24.ro/stiri/economie/alexandru-rogobete-tarifele-pentru-garzile-medicilor-vor-fi-actualizate-din-ianuarie-masura-ii-va-include-si-pe-rezidenti-4055763",
-      "source": "Digi24",
-      "summary": "Proiectul prin care vor fi actualizate tarifele pentru gărzile efectuate de medici în spitalele publice a fost finalizat și ar urma să intre în vigoare din ianuarie, a anunțat ministrul Sănătății, Alexandru Rogobete. Noi",
-      "category": "Actual",
-      "published": "2026-11-27T12:25:33+00:00"
-    },
-    {
-      "title": "FCSB - Csikszereda, 28 noiembrie, 20:00, Live Video, Digi Sport 1. Elevii lui Reghecampf primesc vizita \"lanternei roșii\"",
-      "url": "https://www.digisport.ro/fotbal/liga-1/fcsb-csikszereda-28-noiembrie-2000-live-video-digi-sport-1-elevii-lui-reghecampf-primesc-vizita-lanternei-rosii-4628531",
-      "source": "DigiSport",
-      "summary": "FCSB - Csikszereda, 28 noiembrie, 20:00, Live Video, Digi Sport 1. Elevii lui Reghecampf primesc vizita \"lanternei roșii\"",
-      "category": "Sport",
-      "published": "2026-11-27T12:24:18+00:00"
-    },
-    {
-      "title": "Țeapă de 1 milion de euro pentru o livrare de 60.000 de kilograme de explozibil. Un afacerist bucureștean a fost arestat preventiv",
-      "url": "https://www.digi24.ro/stiri/teapa-de-1-milion-de-euro-pentru-o-livrare-de-60-000-de-kilograme-de-explozibil-un-afacerist-bucurestean-a-fost-arestat-preventiv-4055759",
-      "source": "Digi24",
-      "summary": "Un om de afaceri din București a fost arestat preventiv după ce ar fi înșelat o altă companie cu peste un milion de euro. Banii ar fi fost dați ca avans pentru o livrare de 60.000 de kilograme de explozibil care, în real",
-      "category": "Actual",
-      "published": "2026-11-27T12:23:32+00:00"
-    },
-    {
-      "title": "Fiul unui consilier local PNL a fost ridicat de procurori și dus la arestare. Ar fi intrat violent cu mașina într-un motociclist în mod intenționat. L-ar fi confundat cu un alt motociclist cu care a existat o șicană în trafic",
-      "url": "https://www.gandul.ro/justitie/fiul-unui-consilier-local-pnl-a-fost-ridicat-de-procurori-si-dus-la-arestare-ar-fi-intrat-violent-cu-masina-intr-un-motociclist-in-mod-intentionat-l-ar-fi-confundat-cu-un-alt-motociclist-cu-care-a-e-21075765",
-      "source": "Gândul",
-      "summary": "Fiul unui consilier local din județul Suceava, Gabriel Mazur, a fost reținut de anchetatorii PICCJ, care propun în momentul difuzării acestei știri, arestarea preventivă a acestuia, pentru fapta de omor, după ce a intrat",
-      "category": "Actual",
-      "published": "2026-11-27T12:23:11+00:00"
     }
   ],
-  "errors": [
-    "Libertatea: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
