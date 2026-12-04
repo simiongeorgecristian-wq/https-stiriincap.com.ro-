@@ -1,248 +1,246 @@
 {
-  "updatedAt": "2026-12-04T07:10:44.877149+00:00",
+  "updatedAt": "2026-12-04T15:57:27.553390+00:00",
   "articles": [
     {
-      "title": "Prognoză meteo Sărbători în București. Ninge sau nu de Crăciun și de Revelion în Capitală?",
-      "url": "https://www.gandul.ro/actualitate/prognoza-meteo-sarbatori-in-bucuresti-ninge-sau-nu-de-craciun-si-de-revelion-in-capitala-21081617",
+      "title": "Sarov, orașul fantomă unde a fost creată prima bombă atomică sovietică. Care este povestea centrului nuclear secret din Rusia în care cinci oameni și-au pierdut viața",
+      "url": "https://www.gandul.ro/international/sarov-oras-secret-bomba-atomica-sovietica-accident-rosatom-21082049",
       "source": "Gândul",
-      "summary": "Prognoză meteo de Sărbători în București. Ninge sau nu de Crăciun și de Revelion în Capitală, este întrebarea locuitorilor de aici. Meteorologii Accuweather au actualizat din nou prognoza meteo pentru Sărbătorile de Iarn",
-      "category": "Actual",
-      "published": "2026-12-04T07:09:19+00:00"
+      "summary": "Cel puțin cinci oameni au fost uciși, vineri, într-un incident grav petrecut la un centru de cercetare în domeniul armelor nucleare din Sarov, Rusia. Incidentul a atras atenția comunității internaționale din cauza import",
+      "category": "Externe",
+      "published": "2026-12-04T15:55:51+00:00"
     },
     {
-      "title": "SUA pregătesc reforma exporturilor de armanent: livrările militare către aliați, simplificate printr-o „licență generală”. Ce ar putea însemna pentru România",
-      "url": "https://www.gandul.ro/international/sua-pregatesc-reforma-exporturilor-de-armanent-livrarile-militare-catre-aliati-simplificate-printr-o-licenta-generala-ce-ar-putea-insemna-pentru-romania-21081610",
+      "title": "Fiii lui Tudor Chirilă au renunțat la fotbal! Ce drumuri au ales nepoții lui Ioan Chirilă",
+      "url": "https://www.prosport.ro/fotbal-intern/fiii-lui-tudor-chirila-au-renuntat-la-fotbal-ce-drumuri-au-ales-nepotii-lui-ioan-chirila-20581954",
+      "source": "ProSport",
+      "summary": "Fiii celebrului muzician Tudor Chirilă (52 de ani) au jucat fotbal la academia clubului patronat de către Nicolae Badea (78 de ani), ACS FC Dinamo. Între timp, gruparea a intrat în faliment, iar Petru (12 ani) și Ivan (1",
+      "category": "Sport",
+      "published": "2026-12-04T15:55:31+00:00"
+    },
+    {
+      "title": "Dominic Fritz despre decizia de indexare a impozitelor şi taxelor locale cu rata inflaţiei: PSD a minţit iar",
+      "url": "https://www.digi24.ro/stiri/actualitate/politica/fritz-despre-decizia-de-indexare-a-impozitelor-si-taxelor-locale-cu-rata-inflatiei-psd-a-mintit-iar-4065999",
+      "source": "Digi24",
+      "summary": "Preşedintele USR, Dominic Fritz, acuză PSD de „minciună”, după ce Guvernul a decis indexarea impozitelor şi taxelor locale cu rata inflaţiei.",
+      "category": "Actual",
+      "published": "2026-12-04T15:54:13+00:00"
+    },
+    {
+      "title": "Ciucu, după întâlnirea cu ELCEN și Termoenergetica: „Fuga de responsabilitate trebuie să se termine”",
+      "url": "https://www.digi24.ro/stiri/economie/ciucu-dupa-intalnirea-cu-elcen-si-termoenergetica-fuga-de-responsabilitate-trebuie-sa-se-termine-4065603",
+      "source": "Digi24",
+      "summary": "Primarul general al Capitalei, Ciprian Ciucu, a declarat vineri, după întâlnirea cu reprezentanții ELCEN și Termoenergetica, că CET Sud livrează în rețea sub 260 de gigacalorii, în condițiile în care necesarul optim ar f",
+      "category": "Actual",
+      "published": "2026-12-04T15:53:51+00:00"
+    },
+    {
+      "title": "(P) De ce se numește romanul „Război și pace” și ce a vrut, de fapt, să transmită Lev Tolstoi? Misterul din spatele unuia dintre cele mai cunoscute titluri din literatura universală",
+      "url": "https://www.gandul.ro/actualitate/p-de-ce-se-numeste-romanul-razboi-si-pace-si-ce-a-vrut-de-fapt-sa-transmita-lev-tolstoi-misterul-din-spatele-unuia-dintre-cele-mai-cunoscute-titluri-din-literatura-universala-21082031",
       "source": "Gândul",
-      "summary": "Administrația Trump pregătește un mecanism prin care exporturile de echipamente militare către aliații de încredere ai SUA să fie aprobate mai rapid. Noile reguli ar putea elimina necesitatea obținerii unor licențe indiv",
-      "category": "Externe",
-      "published": "2026-12-04T07:09:05+00:00"
+      "summary": "Un roman cu sute de personaje, familii aristocratice, povești de dragoste, confruntări militare și reflecții filosofice despre destinul omenirii poartă un titlu surprinzător de simplu: „Război și pace”. Alegerea lui Lev ",
+      "category": "Actual",
+      "published": "2026-12-04T15:53:41+00:00"
     },
     {
-      "title": "Accident în Tulcea: o ambulanță care transporta două paciente la spital s-a răsturnat",
-      "url": "https://www.digi24.ro/stiri/actualitate/accident-in-tulcea-o-ambulanta-care-transporta-doua-paciente-la-spital-s-a-rasturnat-4064931",
-      "source": "Digi24",
-      "summary": "O ambulanță privată care transporta două paciente la Galați pentru dializă s-a răsturnat, vineri dimineață, în afara părții carosabile, între localitățile Horia și Atmagea, din județul Tulcea. Cele două femei au fost pre",
-      "category": "Sport",
-      "published": "2026-12-04T07:08:46+00:00"
-    },
-    {
-      "title": "Decizia a fost luată: schimbare istorică în Statele Unite ale Americii, în 2027!",
-      "url": "https://www.digisport.ro/fotbal/decizia-a-fost-luata-schimbare-istorica-in-statele-unite-ale-americii-in-2027-4640351",
+      "title": "Popești Leordeni - Concordia 3-0, ACUM, DGS 1 | Liga 2, etapa 16: ce meciuri vor fi în direct la Digi Sport",
+      "url": "https://www.digisport.ro/fotbal/liga-2/popesti-leordeni-concordia-3-0-acum-dgs-1-liga-2-etapa-16-ce-meciuri-vor-fi-in-direct-la-digi-sport-4640605",
       "source": "DigiSport",
-      "summary": "Decizia a fost luată: schimbare istorică în Statele Unite ale Americii, în 2027!",
+      "summary": "Popești Leordeni - Concordia 3-0, ACUM, DGS 1 | Liga 2, etapa 16: ce meciuri vor fi în direct la Digi Sport",
       "category": "Sport",
-      "published": "2026-12-04T07:07:49+00:00"
+      "published": "2026-12-04T15:53:00+00:00"
     },
     {
-      "title": "E aproape gata noul stadion din capitala țării: a costat 270.000.000 de euro și are 52.000 de locuri",
-      "url": "https://www.prosport.ro/fotbal-extern/stadion-ankara-turcia-aproape-finalizat-20581722",
-      "source": "ProSport",
-      "summary": "Stadionul de 52.000 de locuri care urmează să găzduiască EURO 2032 e aproape gata și a costat 270.000.000 de euro. La Ankara, lucrările de finalizare a „bijuteriei” de pe amplasamentul vechii arene 19 Mai este aproape ga",
-      "category": "Sport",
-      "published": "2026-12-04T07:00:51+00:00"
-    },
-    {
-      "title": "„Acolo nu m-am simțit niciodată singură”. Cum învață sute de elevi și studenți să facă față presiunii, să își înțeleagă emoțiile și să capete încredere în ei",
-      "url": "https://hotnews.ro/acolo-nu-m-am-simtit-niciodata-singura-cum-invata-sute-de-elevi-si-studenti-sa-faca-fata-presiunii-sa-isi-inteleaga-emotiile-si-sa-capete-incredere-in-ei-2421492",
+      "title": "Ce se întâmplă cu prețul gazelor începând din aprilie: Ministerul Energiei a modificat, în doar opt zile, un proiect de ordonanță de urgență",
+      "url": "https://hotnews.ro/ce-se-intampla-cu-pretul-gazelor-incepand-din-aprilie-ministerul-energiei-a-modificat-in-doar-opt-zile-un-proiect-de-ordonanta-de-urgenta-2422477",
       "source": "HotNews",
-      "summary": "Într-o sală de clasă, elevii sunt obișnuiți să ridice mâna atunci când știu răspunsul. Mai greu este să găsească momentul în care să vorbească despre lucrurile pe care nu le înțeleg la ei înșiși. Notele arată cât de bine",
-      "category": "Actual",
-      "published": "2026-12-04T07:00:00+00:00"
-    },
-    {
-      "title": "SUA nu blochează transferul de rachete Patriot către Ucraina, susține șeful de cabinet al lui Mark Rutte. Care e cauza întârzierilor",
-      "url": "https://www.digi24.ro/stiri/externe/sua-nu-blocheaza-transferul-de-rachete-patriot-catre-ucraina-sustine-seful-de-cabinet-al-lui-mark-rutte-care-e-cauza-intarzierilor-4064951",
-      "source": "Digi24",
-      "summary": "Geoffrey van Leeuwen, șeful de cabinet al secretarului general al NATO Mark Rutte, a declarat că SUA nu blochează transferul de rachete pentru sistemele Patriot către Ucraina și a explicat întârzierile prin lipsa interce",
-      "category": "Externe",
-      "published": "2026-12-04T06:58:38+00:00"
-    },
-    {
-      "title": "Cursa internetului din spațiu: Eutelsat pornește reînnoirea constelației OneWeb cu 32 de sateliți lansați de la baza SpaceX",
-      "url": "https://www.digi24.ro/stiri/externe/mapamond/cursa-internetului-din-spatiu-eutelsat-porneste-reinnoirea-constelatiei-oneweb-cu-32-de-sateliti-lansare-de-la-baza-spacex-4064949",
-      "source": "Digi24",
-      "summary": "Operatorul european de sateliţi de comunicaţii Eutelsat a anunţat joi lansarea a 32 de sateliţi „începând de” duminică, primii desfăşuraţi în cadrul reînnoirii OneWeb, oferta sa de conexiune la internet, relatează AFP.",
-      "category": "Actual",
-      "published": "2026-12-04T06:58:03+00:00"
-    },
-    {
-      "title": "Cosmin Contra și-a ieșit din minți! Imagini neverosimile, după ce a primit gol în minutul 90+8",
-      "url": "https://www.digisport.ro/fotbal/cosmin-contra-si-a-iesit-din-minti-imagini-neverosimile-dupa-ce-a-primit-gol-in-minutul-908-4640323",
-      "source": "DigiSport",
-      "summary": "Cosmin Contra și-a ieșit din minți! Imagini neverosimile, după ce a primit gol în minutul 90+8",
-      "category": "Sport",
-      "published": "2026-12-04T06:54:33+00:00"
-    },
-    {
-      "title": "Umilință istorică în Europa: OUT din Cupă, după 0-1 cu locul 17 din liga a patra!",
-      "url": "https://www.digisport.ro/fotbal/umilinta-istorica-in-europa-out-din-cupa-dupa-0-1-cu-locul-17-din-liga-a-patra-4640303",
-      "source": "DigiSport",
-      "summary": "Umilință istorică în Europa: OUT din Cupă, după 0-1 cu locul 17 din liga a patra!",
-      "category": "Sport",
-      "published": "2026-12-04T06:53:21+00:00"
-    },
-    {
-      "title": "Sofia, fără căldură. Premierul bulgar exclude salvarea financiară a companiei de termoficare: „Tot vor exista probleme iarna aceasta”",
-      "url": "https://www.digi24.ro/stiri/externe/ue/sofia-fara-caldura-premierul-bulgar-exclude-salvarea-financiara-a-companiei-de-termoficare-tot-vor-exista-probleme-iarna-aceasta-4064939",
-      "source": "Digi24",
-      "summary": "Locuitorii capitalei bulgare Sofia se confruntă cu întreruperi ale furnizării căldurii și apei calde, după ce rețeaua de termoficare a fost afectată de sute de avarii. Premierul Rumen Radev exclude acordarea unui ajutor ",
-      "category": "Actual",
-      "published": "2026-12-04T06:52:38+00:00"
-    },
-    {
-      "title": "Lovitură de proporții pentru Universitatea Craiova! Mihai Rotaru a răbufnit, la TV: ”N-ai voie să dai așa ceva!”",
-      "url": "https://www.digisport.ro/fotbal/liga-1/lovitura-de-proportii-pentru-universitatea-craiova-mihai-rotaru-a-rabufnit-la-tv-n-ai-voie-sa-dai-asa-ceva-4640327",
-      "source": "DigiSport",
-      "summary": "Lovitură de proporții pentru Universitatea Craiova! Mihai Rotaru a răbufnit, la TV: ”N-ai voie să dai așa ceva!”",
-      "category": "Sport",
-      "published": "2026-12-04T06:51:15+00:00"
-    },
-    {
-      "title": "Ce urmează după episodul de ger din țară. Anunțul meteorologilor",
-      "url": "https://www.digi24.ro/meteo/ce-urmeaza-dupa-episodul-de-ger-din-tara-anuntul-meteorologilor-4064913",
-      "source": "Digi24",
-      "summary": "Temperaturile vor scădea din nou în România începând de vineri, iar în unele regiuni se vor înregistra din nou intervale cu ger. Meteorologii anunță și ninsori slabe în mai multe zone ale țării, însă acestea nu vor depun",
-      "category": "Actual",
-      "published": "2026-12-04T06:41:04+00:00"
-    },
-    {
-      "title": "A murit Mitsuo Tsukahara. Legenda gimnasticii avea 78 de ani",
-      "url": "https://hotnews.ro/a-murit-mitsuo-tsukahara-legenda-gimnasticii-avea-78-de-ani-2421847",
-      "source": "HotNews",
-      "summary": "Japonezul Mitsuo Tsukahara, cvintuplu campion olimpic, care a dat numele unei celebre figuri din gimnastică, a decedat la vârsta de 78 de ani, a anunțat vineri școala sa de gimnastică, potrivit France Presse. Fostul camp",
-      "category": "Actual",
-      "published": "2026-12-04T06:37:48+00:00"
-    },
-    {
-      "title": "Donald Trump, între susținere și noi anchete pentru Jensen Huang: ce ascunde poziția față de CEO-ul Nvidia",
-      "url": "https://www.digi24.ro/stiri/externe/sua/donald-trump-intre-sustinere-si-noi-anchete-pentru-jensen-huang-ce-ascunde-pozitia-fata-de-ceo-ul-nvidia-4064911",
-      "source": "Digi24",
-      "summary": "Preşedintele Donald Trump a continuat joi să îşi exprime sprijinul pentru Jensen Huang, dar s-a arătat într-o oarecare măsură deschis ideii de a le permite membrilor partidului său să desfăşoare noi investigaţii în privi",
-      "category": "Externe",
-      "published": "2026-12-04T06:34:55+00:00"
-    },
-    {
-      "title": "Farul - FCSB, Live Video, vineri, 20:00, DGS 1. Alibec, OUT din lot! Elevii lui Reghecampf sunt în revenire de formă",
-      "url": "https://www.digisport.ro/fotbal/liga-1/farul-fcsb-live-video-vineri-2000-dgs-1-alibec-out-din-lot-elevii-lui-reghecampf-sunt-in-revenire-de-forma-4639017",
-      "source": "DigiSport",
-      "summary": "Farul - FCSB, Live Video, vineri, 20:00, DGS 1. Alibec, OUT din lot! Elevii lui Reghecampf sunt în revenire de formă",
-      "category": "Sport",
-      "published": "2026-12-04T06:33:44+00:00"
-    },
-    {
-      "title": "Avertismentul șefului Armatei poloneze: NATO nu are suficiente sisteme de apărare aeriană pentru a face față amenințărilor rusești",
-      "url": "https://www.digi24.ro/stiri/externe/ue/avertismentul-sefului-armatei-poloneze-nato-nu-are-suficiente-sisteme-de-aparare-aeriana-pentru-a-face-fata-amenintarilor-rusesti-4064899",
-      "source": "Digi24",
-      "summary": "Șeful Armatei poloneze i-a avertizat pe omologii săi din NATO că Alianța nu dispune de suficiente sisteme de apărare aeriană și le-a solicitat ajutorul în urma recentei incursiuni a trei rachete de croazieră rusești, pot",
-      "category": "Actual",
-      "published": "2026-12-04T06:31:37+00:00"
-    },
-    {
-      "title": "EXCLUSIV Moștenirea lui Gică Hagi a ajuns o rușine, locul 246 în lume! Unde sunt azi cei mai valoroși fotbaliști români în topul mondial pe posturile lor",
-      "url": "https://www.prosport.ro/fotbal-intern/mostenire-gica-hagi-rusine-cei-mai-valorosi-fotbalisti-romani-top-mondial-pe-posturi-20581161",
-      "source": "ProSport",
-      "summary": "Care sunt cei mai valoroși fotbaliști români azi pe fiecare post în parte și unde se află ei la nivel mondial raportat la poziția din teren pe care joacă? Răspunsul ne oferă un calificativ incontestabil pentru fotbalul n",
-      "category": "Sport",
-      "published": "2026-12-04T06:30:21+00:00"
-    },
-    {
-      "title": "Cum va fi vremea de Crăciun și de Revelion. Primele estimări meteo ale ANM, până pe 4 ianuarie 2027",
-      "url": "https://hotnews.ro/cum-va-fi-vremea-de-craciun-si-de-revelion-primele-estimari-meteo-ale-anm-pana-pe-4-ianuarie-2027-2421846",
-      "source": "HotNews",
-      "summary": "Temperaturile vor fi mai scăzute decât cele normale pentru această perioadă în următoarele 2 săptămâni, urmând să crească din 21 decembrie și chiar să ajungă ușor peste mediile obișnuite, potrivit prognozei emise de ANM ",
-      "category": "Actual",
-      "published": "2026-12-04T06:29:37+00:00"
-    },
-    {
-      "title": "Premierul Luca Niculescu promite schimbări mari în fiscalizare, sedus de performanța grecilor. Dar grecii au scos Fiscul de sub influența politică și au pus tehnologia să urmărească banii",
-      "url": "https://hotnews.ro/premierul-luca-niculescu-promite-schimbari-mari-in-fiscalizare-sedus-de-performanta-grecilor-dar-grecii-au-scos-fiscul-de-sub-influenta-politica-si-au-pus-tehnologia-sa-urmareasca-banii-2421848",
-      "source": "HotNews",
-      "summary": "Premierul Luca Niculescu a declarat, joi seară, că România este una dintre ţările care au cea mai mică recuperare TVA, iar Grecia a reuşit să îmbunătăţească spectaculos colectarea fiscală. Vom învăţa din experienţa greac",
+      "summary": "Un proiect de ordonanță de urgență a fost pus de către Ministerul Economiei în procedură de dezbatere publică, referitor la gazele naturale destinate populației, pentru perioada 1 aprilie 2027-31 martie 2028. Mai exact, ",
       "category": "Economie",
-      "published": "2026-12-04T06:24:24+00:00"
+      "published": "2026-12-04T15:52:59+00:00"
     },
     {
-      "title": "Fotbalistul din Superliga dorit de Gigi Becali poate pleca pentru 1.500.000 de euro!",
-      "url": "https://www.prosport.ro/fotbal-intern/superliga/remus-gutea-transfer-superliga-20581725",
+      "title": "EXCLUSIV Cornel Țălnar, atac furibund împotriva vedetelor lui Dinamo: „Karamoko joacă pentru el, fițe! Cîrjan a cântat cu fanii și a uitat să fie fotbalist”",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/cornel-talnar-atac-furibund-vedete-dinamo-karamoko-cirjan-20581965",
       "source": "ProSport",
-      "summary": "Remus Guțea (20 de ani), fotbalistul celor de la FC Voluntari care s-a aflat și pe lista de transferuri a lui Gigi Becali, ar putea pleca de la formația ilfoveană în schimbul a 1,5 milioane de euro. Conducerea clubului a",
+      "summary": "Cornel Țălnar (69 de ani), fostul fotbalist și antrenor din „Ștefan cel Mare”, a pus tunurile pe vedetele lui Dinamo în urma celui de-al doilea eșec suferit în fața Universității Craiova în ultimele zile. Luni, 30 noiemb",
       "category": "Sport",
-      "published": "2026-12-04T06:23:56+00:00"
+      "published": "2026-12-04T15:50:40+00:00"
     },
     {
-      "title": "Mitsuo Tsukahara a murit la vârsta de 78 de ani. Sportivul japonez, medaliat olimpic, a dat numele unui element de gimnastică",
-      "url": "https://www.digi24.ro/stiri/sport/alte-sporturi/mitsuo-tsukahara-a-murit-la-varsta-de-78-de-ani-sportivul-japonez-medaliat-olimpic-a-dat-numele-unui-element-de-gimnastica-4064887",
-      "source": "Digi24",
-      "summary": "Gimnastul japonez Mitsuo Tsukahara, cvintuplu campion olimpic şi inventator al unui element de gimnastică ce îi poartă numele, a murit la vârsta de 78 de ani, a anunţat vineri şcoala sa de gimnastică, relatează AFP.",
-      "category": "Sport",
-      "published": "2026-12-04T06:20:49+00:00"
-    },
-    {
-      "title": "S-a terminat ”nebunia”: dorit de PSG, Karim Adeyemi a dat răspunsul pentru transferul de la Barcelona",
-      "url": "https://www.digisport.ro/fotbal/la-liga/s-a-terminat-nebunia-dorit-de-psg-karim-adeyemi-a-dat-raspunsul-pentru-transferul-de-la-barcelona-4640297",
-      "source": "DigiSport",
-      "summary": "S-a terminat ”nebunia”: dorit de PSG, Karim Adeyemi a dat răspunsul pentru transferul de la Barcelona",
-      "category": "Sport",
-      "published": "2026-12-04T06:20:27+00:00"
-    },
-    {
-      "title": "Schimbare la 180 de grade: după un an de ”coșmar”, românul de 1.000.000€ a marcat 6 goluri în 12 meciuri",
-      "url": "https://www.digisport.ro/fotbal/fotbal-international/schimbare-la-180-de-grade-dupa-un-an-de-cosmar-romanul-de-1-000-000e-a-marcat-6-goluri-in-12-meciuri-4639775",
-      "source": "DigiSport",
-      "summary": "Schimbare la 180 de grade: după un an de ”coșmar”, românul de 1.000.000€ a marcat 6 goluri în 12 meciuri",
-      "category": "Sport",
-      "published": "2026-12-04T06:19:36+00:00"
-    },
-    {
-      "title": "Europenii, chemați la Washington pentru negocierile privind Ucraina. Ce au discutat reprezentanții Franței, Germaniei și ai Marii Britanii cu emisarii lui Trump",
-      "url": "https://www.gandul.ro/international/europenii-chemati-la-washington-pentru-negocierile-privind-ucraina-ce-au-discutat-reprezentantii-frantei-germaniei-si-ai-marii-britanii-cu-emisarii-lui-trump-21081595",
+      "title": "Revin iernile de altădată în România. Șefa ANM a explicat pentru Gândul fenomenele meteo care aduc temperaturi de până la -14 grade",
+      "url": "https://www.gandul.ro/actualitate/elena-mateescu-anm-iarna-ger-ninsori-romania-21082032",
       "source": "Gândul",
-      "summary": "Înalți oficiali din Franța, Germania și Regatul Unit s-au întâlnit joi, la Washington, cu emisarii americani Steve Witkoff și Jared Kushner. Discuțiile privind încheierea războiului din Ucraina au fost descrise drept „fr",
-      "category": "Externe",
-      "published": "2026-12-04T06:19:01+00:00"
+      "summary": "România traversează un început de iarnă diferit de cele din ultimii ani, cu temperaturi negative, episoade de ger și posibilitatea apariției ninsorilor inclusiv în zonele joase de relief. Elena Mateescu, directorul gener",
+      "category": "Actual",
+      "published": "2026-12-04T15:48:58+00:00"
     },
     {
-      "title": "SUA simplifică agenda summitului G20 și nu îi invită pe șefii FMI și Băncii Mondiale. Care ar fi motivul deciziei",
-      "url": "https://www.digi24.ro/stiri/externe/sua/sua-simplifica-agenda-summitului-g20-si-nu-ii-invita-pe-sefii-fmi-si-bancii-mondiale-care-ar-fi-motivul-deciziei-4064877",
+      "title": "Nu se tem de FCSB și anunță că vor Cupa României. ”Mi-au promis că vor face un meci mare”",
+      "url": "https://www.digisport.ro/fotbal/cupa-romaniei/nu-se-tem-de-fcsb-si-anunta-ca-vor-cupa-romaniei-mi-au-promis-ca-vor-face-un-meci-mare-4640985",
+      "source": "DigiSport",
+      "summary": "Nu se tem de FCSB și anunță că vor Cupa României. ”Mi-au promis că vor face un meci mare”",
+      "category": "Sport",
+      "published": "2026-12-04T15:48:18+00:00"
+    },
+    {
+      "title": "SC Popești Leordeni – Concordia Chiajna se joacă ACUM. Neicuțescu reușește dubla în 3 minute. Echipa lui Scarlatache e groggy",
+      "url": "https://www.prosport.ro/fotbal-intern/liga-2/sc-popesti-leordeni-concordia-chiajna-se-joaca-acum-meciul-de-la-clinceni-e-derby-ul-rundei-in-liga-2-si-aduce-fata-in-fata-unele-dintre-cele-mai-bune-echipe-din-acest-sezon-20581955",
+      "source": "ProSport",
+      "summary": "SC Popești Leordeni – Concordia Chiajna se joacă ACUM. Meciul de la Clinceni e derby-ul rundei în Liga 2 și aduce față în față unele dintre cele mai bune echipe din acest sezon The post SC Popești Leordeni – Concordia Ch",
+      "category": "Sport",
+      "published": "2026-12-04T15:47:15+00:00"
+    },
+    {
+      "title": "S-a întâmplat și la Craiova! Mihai Rotaru: ”Au fost dați jos din autocar și lăsați acolo”",
+      "url": "https://www.digisport.ro/fotbal/liga-1/s-a-intamplat-si-la-craiova-mihai-rotaru-au-fost-dati-jos-din-autocar-si-lasati-acolo-4641303",
+      "source": "DigiSport",
+      "summary": "S-a întâmplat și la Craiova! Mihai Rotaru: ”Au fost dați jos din autocar și lăsați acolo”",
+      "category": "Sport",
+      "published": "2026-12-04T15:47:10+00:00"
+    },
+    {
+      "title": "Amendă uriașă după scandalul de rasism de la Farul - \"U\" Cluj",
+      "url": "https://www.digisport.ro/fotbal/liga-1/amenda-uriasa-dupa-scandalul-de-rasism-de-la-farul-u-cluj-4641315",
+      "source": "DigiSport",
+      "summary": "Amendă uriașă după scandalul de rasism de la Farul - \"U\" Cluj",
+      "category": "Sport",
+      "published": "2026-12-04T15:44:58+00:00"
+    },
+    {
+      "title": "Banane cultivate în Rusia, la Marea Neagră. Primele fructe au ajuns pe rafturile magazinelor din Moscova",
+      "url": "https://www.digi24.ro/stiri/externe/rusia/banane-cultivate-in-rusia-la-marea-neagra-primele-fructe-au-ajuns-pe-rafturile-magazinelor-din-moscova-4065975",
       "source": "Digi24",
-      "summary": "Statele Unite nu i-au invitat pe conducătorii Fondului Monetar Internațional și ai Băncii Mondiale la summitul G20 de la Miami, programat în perioada 14-15 decembrie. Decizia face parte dintr-un demers al administrației ",
+      "summary": "Primele banane cultivate în regim comercial în Rusia, produse în apropierea staţiunii Soci de la Marea Neagră, în cadrul unui experiment susţinut de Ministerul rus Agriculturii, au fost puse în vânzare la Moscova, a anun",
       "category": "Externe",
-      "published": "2026-12-04T06:18:16+00:00"
+      "published": "2026-12-04T15:44:50+00:00"
     },
     {
-      "title": "Cerut titular la Dinamo, Ianis Tarbă a reacționat, după eliminarea din Cupă: ”Sunt foarte fericit și foarte trist”",
-      "url": "https://www.digisport.ro/fotbal/cupa-romaniei/cerut-titular-la-dinamo-ianis-tarba-a-reactionat-dupa-eliminarea-din-cupa-sunt-foarte-fericit-si-foarte-trist-4640047",
+      "title": "Gata! Marius Croitoru a semnat și e noul antrenor al echipei",
+      "url": "https://www.digisport.ro/fotbal/gata-marius-croitoru-a-semnat-si-e-noul-antrenor-al-echipei-4641307",
       "source": "DigiSport",
-      "summary": "Cerut titular la Dinamo, Ianis Tarbă a reacționat, după eliminarea din Cupă: ”Sunt foarte fericit și foarte trist”",
+      "summary": "Gata! Marius Croitoru a semnat și e noul antrenor al echipei",
       "category": "Sport",
-      "published": "2026-12-04T06:13:10+00:00"
+      "published": "2026-12-04T15:43:58+00:00"
     },
     {
-      "title": "Întrebarea la care Răzvan Sava n-a vrut să răspundă după Craiova - Dinamo 3-0. Apoi a recunoscut: ”E foarte bună”",
-      "url": "https://www.digisport.ro/fotbal/cupa-romaniei/intrebarea-la-care-razvan-sava-n-a-vrut-sa-raspunda-dupa-craiova-dinamo-3-0-apoi-a-recunoscut-e-foarte-buna-4640101",
-      "source": "DigiSport",
-      "summary": "Întrebarea la care Răzvan Sava n-a vrut să răspundă după Craiova - Dinamo 3-0. Apoi a recunoscut: ”E foarte bună”",
-      "category": "Sport",
-      "published": "2026-12-04T06:12:48+00:00"
+      "title": "Ciprian Ciucu acuză ELCEN că livrează agent termic sub necesar și cere evaluarea conducerii: „Mint populația”",
+      "url": "https://www.digi24.ro/stiri/actualitate/ciprian-ciucu-acuza-elcen-ca-livreaza-agent-termic-sub-necesar-si-cere-evaluarea-conducerii-mint-populatia-4065973",
+      "source": "Digi24",
+      "summary": "Primarul general al Capitalei, Ciprian Ciucu, a acuzat ELCEN, după întâlnirea de vineri cu reprezentanții companiei și ai Termoenergetica, că CET Sud livrează sub 260 de gigacalorii, deși necesarul optim ar fi de aproxim",
+      "category": "Actual",
+      "published": "2026-12-04T15:43:32+00:00"
     },
     {
-      "title": "Lego va începe să vândă separat cărămizi inteligente",
-      "url": "https://hotnews.ro/lego-va-incepe-sa-vanda-separat-caramizi-inteligente-2421811",
+      "title": "Bloomberg: Europenii apelează la Roman Abramovici pentru a restabili contactele cu Putin. Discuția intermediată de oligarhul rus",
+      "url": "https://www.digi24.ro/stiri/externe/bloomberg-europenii-apeleaza-la-roman-abramovici-pentru-a-restabili-contactele-cu-putin-discutia-intermediata-de-oligarhul-rus-4065979",
+      "source": "Digi24",
+      "summary": "Norvegia şi Finlanda se numără printre ţările europene care au început să apeleze la miliardarul rus Roman Abramovici, fostul proprietar al clubului de fotbal Chelsea, ca intermediar pentru a stabili un canal de comunica",
+      "category": "Actual",
+      "published": "2026-12-04T15:42:33+00:00"
+    },
+    {
+      "title": "Probleme cu apa caldă și căldura în Sectorul 2. Primarul anunță un mecanism de compensare a facturilor",
+      "url": "https://www.digi24.ro/stiri/actualitate/social/probleme-cu-apa-calda-si-caldura-in-sectorul-2-primarul-anunta-un-mecanism-de-compensare-a-facturilor-4065949",
+      "source": "Digi24",
+      "summary": "Peste 80 de blocuri din Sectorul 2 al Capitalei au probleme cu furnizarea căldurii și a apei calde, cele mai afectate zone fiind Pantelimon, Tei și Mihai Bravu, a anunțat vineri primarul Rareș Hopincă. Edilul a precizat ",
+      "category": "Actual",
+      "published": "2026-12-04T15:34:40+00:00"
+    },
+    {
+      "title": "Va veni Putin la Mar-a-Lago? „Nu cred”, răspunde Trump",
+      "url": "https://hotnews.ro/va-veni-putin-la-mar-a-lago-nu-cred-raspunde-trump-2422459",
       "source": "HotNews",
-      "summary": "Lego a atras toate privirile la CES 2026 cu „Smart Brick”, o inovație care promite să transforme total jocul cu celebrele piese de construcție din universul Lego. „Smart Brick” de la Lego este o cărămidă de tip 2×4, dota",
-      "category": "Actual",
-      "published": "2026-12-04T06:09:14+00:00"
+      "summary": "Preşedintele american Donald Trump a declarat vineri că nu crede că omologul său rus Vladimir Putin va participa la summitul G20, pe care-l va găzdui pe 15 decembrie la una dintre proprietăţile sale din Florida, dar a co",
+      "category": "Externe",
+      "published": "2026-12-04T15:29:25+00:00"
     },
     {
-      "title": "TOP 5 produse de post din LIDL România",
-      "url": "https://www.gandul.ro/actualitate/top-5-produse-de-post-din-lidl-romania-21081598",
+      "title": "Andrei Muraru, ambasadorul României în SUA din 2021, ar urma să fie rechemat de președintele Nicușor Dan - Surse",
+      "url": "https://www.libertatea.ro/stiri/andrei-muraru-ambasadorul-romaniei-in-sua-din-2021-ar-urma-sa-fie-rechemat-de-presedintele-nicusor-dan-wl2zkq2",
+      "source": "Libertatea",
+      "summary": "Președintele Nicușor Dan intenționează să îl recheme din funcție pe ambasadorul României în SUA, Andrei Muraru, pentru că „i-a expirat mandatul”, au declarat vineri, 4 decembrie, surse diplomatice pentru Libertatea.",
+      "category": "Politică",
+      "published": "2026-12-04T15:29:25+00:00"
+    },
+    {
+      "title": "Ciprian Ciucu face acuzații grave la adresa ELCEN, în privința crizei agentului termic din Capitală: „De ce mințiți oamenii?”. Zeci de mii de apartamente au rămas fără căldură și apă caldă",
+      "url": "https://www.gandul.ro/politica/ciprian-ciucu-face-acuzatii-grave-la-adresa-elcen-in-privinta-crizei-de-apa-calda-si-caldura-din-capitala-de-ce-mintiti-oamenii-21082001",
       "source": "Gândul",
-      "summary": "Care sunt top 5 produse de post din LIDL România, În acest supermarket, produsele de post au locul lor binemeritat, așadar există o gamă variată de unde poți alege să te aprovizionezi, în Postul Crăciunului. De altfel, n",
+      "summary": "Primarul Ciprian Ciucu a vorbit vineri 4 decembrie în cadrul unei conferințe de presă despre problema încălzirii termice în Capitală, având în vedere că în mai multe zone din București, locuitorii s-au plâns că nu au apă",
       "category": "Actual",
-      "published": "2026-12-04T06:03:41+00:00"
+      "published": "2026-12-04T15:29:13+00:00"
+    },
+    {
+      "title": "El Niño din 2026 a devenit cel mai puternic înregistrat vreodată. ONU: „Am rămas fără superlative”",
+      "url": "https://www.libertatea.ro/stiri/fenomenul-el-nino-2026-cel-mai-intens-din-istorie-temperaturi-record-noiembrie-avertisment-onu-2027-rwy0xs9",
+      "source": "Libertatea",
+      "summary": "Fenomenul El Niño din 2026 este cel mai intens de când există înregistrări meteorologice, potrivit agenției de meteorologie și climă a Organizației Națiunilor Unite, iar efectele sale afectează deja milioane de oameni di",
+      "category": "Actual",
+      "published": "2026-12-04T15:27:51+00:00"
+    },
+    {
+      "title": "Anunțul făcut de Pro TV despre serialul „Băieți Buni”. Când se va difuza primul episod",
+      "url": "https://www.libertatea.ro/entertainment/anuntul-facut-de-pro-tv-despre-serialul-baieti-buni-cand-se-va-difuza-primul-episod-zsvwk24",
+      "source": "Libertatea",
+      "summary": "La două decenii de la lansare, producția polițistă „Băieți Buni” se întoarce la PRO TV și pe platforma VOYO cu un nou sezon, intitulat „ Băieți Buni: Pe viață” . Premiera este programată pentru data de 21 decembrie și re",
+      "category": "Actual",
+      "published": "2026-12-04T15:22:40+00:00"
+    },
+    {
+      "title": "CFR SA anulează 30 de trenuri operate de Transferoviar Călători, începând de sâmbătă. Ce rute sunt vizate",
+      "url": "https://www.digi24.ro/stiri/economie/transporturi/cfr-sa-anuleaza-30-de-trenuri-operate-de-transferoviar-calatori-incepand-de-sambata-ce-rute-sunt-vizate-4065929",
+      "source": "Digi24",
+      "summary": "Un număr de 30 de trenuri operate de Transferoviar Călători (TFC) vor fi anulate, începând cu data de 5 decembrie 2026, ora 00:00, ca urmare a neachitării de către operatorul feroviar a Tarifului de Utilizare a Infrastru",
+      "category": "Sport",
+      "published": "2026-12-04T15:21:34+00:00"
+    },
+    {
+      "title": "Drobeta-Turnu Severin primește 20 de milioane de lei pentru căldură. Banii vin din fondul de rezervă al guvernului",
+      "url": "https://www.digi24.ro/stiri/actualitate/social/drobeta-turnu-severin-primeste-20-de-milioane-de-lei-pentru-caldura-banii-vin-din-fondul-de-rezerva-al-guvernului-4065909",
+      "source": "Digi24",
+      "summary": "Guvernul a alocat din fondul de rezervă 20 de milioane de lei oraşului Drobeta -Turnu Severin, pentru asigurarea serviciului public de alimentare centralizată cu energie termică, a anunţat vineri purtătorul de cuvânt al ",
+      "category": "Politică",
+      "published": "2026-12-04T15:21:12+00:00"
+    },
+    {
+      "title": "Taxele locale ar putea crește în 2027: Guvernul a aprobat indexarea cu rata inflației de 7,3%. Primăriile decid dacă și cu cât cresc impozitele. Ce prevede ordonanța adoptată vineri",
+      "url": "https://www.libertatea.ro/stiri/taxele-locale-majorate-din-2027-impozite-locuinte-masini-guvern-1dqqer7",
+      "source": "Libertatea",
+      "summary": "Guvernul condus de Luca Niculescu a modificat vineri, 4 decembrie, Codul fiscal, deschizând posibilitatea ca autoritățile locale să majoreze taxele și impozitele stabilite în sume fixe cu rata inflației, de 7,3% , începâ",
+      "category": "Politică",
+      "published": "2026-12-04T15:18:30+00:00"
+    },
+    {
+      "title": "Bani pentru SRI din fondul de rezervă al Guvernului. Explicațiile oferite de purtătorul de cuvânt al Executivului",
+      "url": "https://www.digi24.ro/stiri/actualitate/bani-pentru-sri-din-fondul-de-rezerva-al-guvernului-explicatiile-oferite-de-purtatorul-de-cuvant-al-executivului-4065933",
+      "source": "Digi24",
+      "summary": "Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a declarat, vineri, după ce Guvernul a alocat din fondul de rezervă 16 milioane de lei pentru SRI, că această sumă acoperă cheltuielile de funcţionare şi întreţinere şi ",
+      "category": "Politică",
+      "published": "2026-12-04T15:17:46+00:00"
+    },
+    {
+      "title": "Valentin Crețu a început negocierile cu altă echipă din SuperLigă",
+      "url": "https://www.digisport.ro/fotbal/liga-1/valentin-cretu-a-inceput-negocierile-cu-alta-echipa-din-superliga-4641089",
+      "source": "DigiSport",
+      "summary": "Valentin Crețu a început negocierile cu altă echipă din SuperLigă",
+      "category": "Sport",
+      "published": "2026-12-04T15:16:27+00:00"
+    },
+    {
+      "title": "De ce să lipești folie de aluminiu pe perete timp de 48 de ore: poți depista fără costuri sursa igrasiei",
+      "url": "https://www.libertatea.ro/lifestyle/condens-sau-infiltratii-in-perete-test-folie-aluminiu-umezeala-zk7n2pw",
+      "source": "Libertatea",
+      "summary": "Un perete umed nu înseamnă întotdeauna că apa de ploaie sau infiltrațiile din exterior au pătruns în locuință. De multe ori, cauza este chiar aerul din interior: atunci când aerul cald și umed intră în contact cu o supra",
+      "category": "Actual",
+      "published": "2026-12-04T15:14:35+00:00"
+    },
+    {
+      "title": "Raluca Turcan acuză Guvernul că majorează taxele și impozitele locale „pe ascuns”: „Noaptea ca hoții”",
+      "url": "https://www.digi24.ro/stiri/actualitate/politica/raluca-turcan-acuza-guvernul-ca-majoreaza-taxele-si-impozitele-locale-pe-ascuns-noaptea-ca-hotii-4065931",
+      "source": "Digi24",
+      "summary": "Raluca Turcan critică decizia Executivului de a indexa impozitele locale cu rata inflației, măsură introdusă într-o ordonanță de urgență privind sănătatea. Deputata PNL acuză Guvernul Niculescu că își încalcă promisiunil",
+      "category": "Politică",
+      "published": "2026-12-04T15:12:25+00:00"
     }
   ],
-  "errors": [
-    "Libertatea: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
