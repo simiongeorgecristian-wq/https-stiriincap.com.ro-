@@ -1,246 +1,248 @@
 {
-  "updatedAt": "2026-12-20T10:07:53.524480+00:00",
+  "updatedAt": "2026-12-20T15:41:24.313869+00:00",
   "articles": [
     {
-      "title": "1.000.000 € ca să i-l ”fure” FCSB-ului",
-      "url": "https://www.digisport.ro/fotbal/fotbal-international/1-000-000-e-ca-sa-i-l-fure-fcsb-ului-4672383",
-      "source": "DigiSport",
-      "summary": "1.000.000 € ca să i-l ”fure” FCSB-ului",
+      "title": "Dinamo, transfer neașteptat: aduce atacantul fără gol marcat în acest sezon!",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/dinamo-transfer-atacant-alex-pop-20592653",
+      "source": "ProSport",
+      "summary": "Alexandru Pop, fotbalistul în vârstă de 26 de ani, care a fost vândut la începutul lunii septembrie de Dinamo București la Kiryat Shmona, în Israel, ar putea reveni în Superliga României, chiar la formația din „Ștefan ce",
       "category": "Sport",
-      "published": "2026-12-20T10:05:51+00:00"
+      "published": "2026-12-20T15:39:21+00:00"
     },
     {
-      "title": "Cum l-a pierdut Grădina Zoologică din București pe singurul său elefant. Ultimele imagini cu băbuța Gaya",
-      "url": "https://hotnews.ro/cum-l-a-pierdut-gradina-zoologica-din-bucuresti-pe-singurul-sau-elefant-ultimele-imagini-cu-babuta-gaya-2437772",
-      "source": "HotNews",
-      "summary": "Decenii la rând, unul dintre cele mai îndrăgite animale ale Grădinii Zoologice din București era Gaya, o femelă de elefant indian. Gaya fusese donată de grădina zoologică din Rostock, Germania, când era mică, și la matur",
-      "category": "Actual",
-      "published": "2026-12-20T10:05:00+00:00"
-    },
-    {
-      "title": "Ferma din Iași unde vacile ascultau Mozart, în centrul unui conflict de familie. Peste 300 de bovine și bunuri, disputate în instanță",
-      "url": "https://www.gandul.ro/diverse/ferma-vaci-mozart-iasi-conflict-familie-21095435",
-      "source": "Gândul",
-      "summary": "O fermă de bovine din județul Iași, cunoscută după ce proprietarii povesteau că animalele ascultă muzică simfonică și au fiecare câte un nume, se află în centrul unui conflict juridic care durează de peste cinci ani. Dis",
-      "category": "Actual",
-      "published": "2026-12-20T10:00:05+00:00"
-    },
-    {
-      "title": "Sylvester Stallone crede că mama lui l-ar fi vrut mort, după succesul filmului Rocky, premiat cu Oscar în 1976. Ce urmărea „Jackie” Stallone",
-      "url": "https://www.libertatea.ro/entertainment/sylvester-stallone-crede-ca-mama-lui-l-ar-fi-vrut-mort-dupa-succesul-filmului-rocky-premiat-cu-oscar-in-1976-ce-urmarea-jackie-stallone-dsbbq70",
-      "source": "Libertatea",
-      "summary": "Sylvester Stallone, ajuns la vârsta de 80 de ani, a dezvăluit detalii șocante despre relația sa cu mama sa, Jacqueline „Jackie” Stallone, într-un interviu recent acordat podcastului Modern Wisdom. Celebrul actor a vorbit",
-      "category": "Actual",
-      "published": "2026-12-20T09:57:03+00:00"
-    },
-    {
-      "title": "Un tablier de 75 de metri se montează peste Crișul Repede, la Oradea. Circulația trenurilor rămâne deschisă pe firul alăturat",
-      "url": "https://www.libertatea.ro/stiri/un-tablier-de-75-de-metri-se-monteaza-peste-crisul-repede-la-oradea-circulatia-trenurilor-ramane-deschisa-pe-firul-alaturat-dkdd9dd",
-      "source": "Libertatea",
-      "summary": "Continuă operațiunile de montare a tablierului central al podului feroviar care traversează râul Crișul Repede, situat la km 651+617, între stațiile Oradea Est și Oradea Centrală, pe Magistrala 300.",
-      "category": "Actual",
-      "published": "2026-12-20T09:55:48+00:00"
-    },
-    {
-      "title": "Ministrul Afacerilor Externe, Dan Neculăescu, chemat de vicepremierul Anita Orban în Ungaria. Care este motivul vizitei oficiale",
-      "url": "https://www.gandul.ro/actualitate/dan-neculaescu-vizita-oficiala-ungaria-21095433",
-      "source": "Gândul",
-      "summary": "Ministrul Afacerilor Externe, Dan Neculăescu, va efectua, în perioada 20-21 decembrie 2026, o vizită oficială la Budapesta, la invitația vicepremierului și ministrului de Externe al Ungariei, Anita Orban. Șeful diplomați",
-      "category": "Actual",
-      "published": "2026-12-20T09:55:05+00:00"
-    },
-    {
-      "title": "Gură de oxigen pentru pacienți. Rogobete a aprobat ordinul de ministru care susține producția de medicamente din țara noastră",
-      "url": "https://www.gandul.ro/politica/gura-de-oxigen-pentru-pacienti-rogobete-a-aprobat-ordinul-de-ministru-care-sustine-productia-de-medicamente-din-tara-noastra-21095431",
-      "source": "Gândul",
-      "summary": "Criza cronică de medicamente din România, semnalată de mulți bolnavi și cadre medicale, ar putea fi atenuată. Ministrul Sănătății, Alexandru Rogobete, a anunțat duminică faptul că a aprobat ordinul de ministru care vizea",
-      "category": "Actual",
-      "published": "2026-12-20T09:54:51+00:00"
-    },
-    {
-      "title": "Sumele pentru bugetele locale cresc în 2027 cu aproximativ 1,3 miliarde de lei față de 2026, spune Alexandru Nazare",
-      "url": "https://www.libertatea.ro/stiri/sumele-pentru-bugetele-locale-cresc-in-2027-cu-aproximativ-13-miliarde-de-lei-fata-de-2026-spune-alexandru-nazare-fqhr1mc",
-      "source": "Libertatea",
-      "summary": "Ministrul de Finanțe, Alexandru Nazare, a transmis duminică, 20 decembrie, pe Facebook, că regulile de repartizare a impozitului pe venit și cotele rămân neschimbate, iar proiectul bugetului ar urma să fie definitivat să",
-      "category": "Economie",
-      "published": "2026-12-20T09:54:08+00:00"
-    },
-    {
-      "title": "„Tatăl nostru care ești în supermarket”, un spectacol despre România tranziției, la Radio România Cultural",
-      "url": "https://www.libertatea.ro/entertainment/tatal-nostru-care-esti-in-supermarket-un-spectacol-despre-romania-tranzitiei-la-radio-romania-cultural-wgf54gj",
-      "source": "Libertatea",
-      "summary": "Radio România Cultural difuzează duminică, 20 decembrie, începând cu ora 19.30, spectacolul „Tatăl nostru care ești în supermarket”, de Petre Barbu. Regia artistică este semnată de Attila Vizauer.",
-      "category": "Actual",
-      "published": "2026-12-20T09:52:53+00:00"
-    },
-    {
-      "title": "Un fermier din Vaslui le oferă angajaților prime de Crăciun de 1.000 de euro: „Vreau să le fac o surpriză”",
-      "url": "https://www.libertatea.ro/stiri/fermier-vaslui-prima-craciun-1000-euro-angajati-titinel-ursu-st3b2ks",
-      "source": "Libertatea",
-      "summary": "Un fermier din județul Vaslui a decis să-și recompenseze angajații la finalul unui an cu rezultate bune în agricultură. Titinel Ursu a anunțat că fiecare salariat al celor două societăți pe care le administrează va primi",
-      "category": "Actual",
-      "published": "2026-12-20T09:52:43+00:00"
-    },
-    {
-      "title": "Serbia a decis să ceară ajutor internațional pentru ancheta de la fabrica de TNT. Prima echipă Eurojust vine luni, cine și-a mai oferit ajutorul",
-      "url": "https://hotnews.ro/serbia-a-decis-sa-ceara-ajutor-international-pentru-ancheta-de-la-fabrica-de-tnt-prima-echipa-eurojust-vine-luni-cine-si-a-mai-oferit-ajutorul-2437743",
-      "source": "HotNews",
-      "summary": "Serbia a decis să solicite sprijin internaţional în ancheta privind exploziile devastatoare de la uzina „Prva Iskra” din Barič, în urma cărora, potrivit celui mai recent bilanţ, 16 persoane au murit şi peste 1.700 au fos",
-      "category": "Actual",
-      "published": "2026-12-20T09:52:17+00:00"
-    },
-    {
-      "title": "A câștigat trei titluri cu Steaua și a spus ce vrea la Dinamo - Rapid",
-      "url": "https://www.digisport.ro/fotbal/liga-1/a-castigat-trei-titluri-cu-steaua-si-a-spus-ce-vrea-la-dinamo-rapid-4672333",
+      "title": "”Joc fantastic!” Nota primită de Andrei Rațiu, după spectacolul din Rayo - Malaga! ”Thriller” cu 5 goluri",
+      "url": "https://www.digisport.ro/fotbal/la-liga/joc-fantastic-nota-primita-de-andrei-ratiu-dupa-spectacolul-din-rayo-malaga-thriller-cu-5-goluri-4672951",
       "source": "DigiSport",
-      "summary": "A câștigat trei titluri cu Steaua și a spus ce vrea la Dinamo - Rapid",
+      "summary": "”Joc fantastic!” Nota primită de Andrei Rațiu, după spectacolul din Rayo - Malaga! ”Thriller” cu 5 goluri",
       "category": "Sport",
-      "published": "2026-12-20T09:48:26+00:00"
+      "published": "2026-12-20T15:39:07+00:00"
     },
     {
-      "title": "Andra, în lacrimi pe scena din Cluj-Napoca. Artista a început să plângă în timp ce interpreta o piesă celebră. „Mi s-a pus un nod în gât”",
-      "url": "https://www.libertatea.ro/entertainment/andra-in-lacrimi-pe-scena-de-la-cluj-napoca-artista-a-inceput-sa-planga-in-timp-ce-interpreta-o-piesa-celebra-63z8mdb",
-      "source": "Libertatea",
-      "summary": "Concertul susținut de Andra pe scena din Cluj-Napoca, în fața a aproximativ 10.000 de spectatori, a oferit unul dintre cele mai emoționante momente ale turneului său din această iarnă. În timp ce interpreta piesa „Rugă p",
-      "category": "Economie",
-      "published": "2026-12-20T09:48:18+00:00"
-    },
-    {
-      "title": "Istoric: peste 30.000 de spectatori au fost la un meci din liga a 6-a! Recordul precedent era tot al lor",
-      "url": "https://www.digisport.ro/fotbal/fotbal-international/istoric-peste-30-000-de-spectatori-au-fost-la-un-meci-din-liga-a-6-a-recordul-precedent-era-tot-al-lor-4672359",
-      "source": "DigiSport",
-      "summary": "Istoric: peste 30.000 de spectatori au fost la un meci din liga a 6-a! Recordul precedent era tot al lor",
-      "category": "Sport",
-      "published": "2026-12-20T09:47:57+00:00"
-    },
-    {
-      "title": "Cum și-a lăsat în urmă biroul de premier Netanyahu după ce a pierdut puterea: „Parcă ajunseserăm la locul unei organizații criminale”",
-      "url": "https://hotnews.ro/cum-si-a-lasat-in-urma-biroul-de-premier-netanyahu-dupa-ce-a-pierdut-puterea-parca-ajunseseram-la-locul-unei-organizatii-criminale-2437736",
-      "source": "HotNews",
-      "summary": "Premierul israelian Gadi Eisenkot și echipa sa au constatat că fișierele din computer fuseseră șterse, iar documentele lipseau atunci când au ajuns la biroul prim-ministrului din Ierusalim, după plecarea lui Benjamin Net",
-      "category": "Actual",
-      "published": "2026-12-20T09:46:28+00:00"
-    },
-    {
-      "title": "O instanță elvețiană a respins cererea Rusiei de a muta sau amâna Campionatul Mondial de Hochei pe Gheață pentru Juniori",
-      "url": "https://www.digi24.ro/stiri/externe/o-instanta-elvetiana-a-respins-cererea-rusiei-de-a-muta-sau-amana-campionatul-mondial-de-hochei-pe-gheata-pentru-juniori-4088331",
+      "title": "Rusia cheltuiește cel puțin șapte miliarde de euro anual pentru propagandă și dezinformare. Cum funcționează „Hidra” Kremlinului",
+      "url": "https://www.digi24.ro/stiri/externe/rusia/rusia-cheltuieste-cel-putin-sapte-miliarde-de-euro-anual-pentru-propaganda-si-dezinformare-cum-functioneaza-hidra-kremlinului-4088623",
       "source": "Digi24",
-      "summary": "O instanță elvețiană a respins încercarea Rusiei de a impune mutarea sau amânarea Campionatului Mondial de Hochei pe Gheață pentru Juniori din 2027, întrucât restricțiile canadiene de intrare au exclus echipa rusă de la ",
+      "summary": "Rusia cheltuiește cel puțin șapte miliarde de euro anual pentru propagandă și dezinformare, echivalentul a peste 19 milioane de euro pe zi, potrivit unui raport al Centrului European de Excelență pentru Contracararea Ame",
+      "category": "Externe",
+      "published": "2026-12-20T15:39:03+00:00"
+    },
+    {
+      "title": "Norvegia - Ungaria, ACUM, finala mică la EHF EURO 2026. Spectacol la Katowice! / Franța - Germania, 19:00, finala mare",
+      "url": "https://www.digisport.ro/handbal/franta-germania-live-text-1900-finala-ehf-euro-2026-tot-ce-trebuie-sa-stii-norvegia-ungaria-1615-finala-mica-4672483",
+      "source": "DigiSport",
+      "summary": "Norvegia - Ungaria, ACUM, finala mică la EHF EURO 2026. Spectacol la Katowice! / Franța - Germania, 19:00, finala mare",
       "category": "Sport",
-      "published": "2026-12-20T09:38:09+00:00"
+      "published": "2026-12-20T15:38:33+00:00"
     },
     {
-      "title": "Nazare: Suntem într-o etapă avansată a elaborării bugetului. Obiectivul este definitivarea proiectului în cursul săptămânii viitoare",
-      "url": "https://www.digi24.ro/stiri/economie/nazare-suntem-intr-o-etapa-avansata-a-elaborarii-bugetului-obiectivul-este-definitivarea-proiectului-in-cursul-saptamanii-viitoare-4088339",
+      "title": "Sondaj CURS: AUR conduce cu 33%, PSD se menține pe locul al doilea, iar PNL nu reușește să recupereze scorul din vară. 68% dintre români spun că România merge într-o direcție greșită",
+      "url": "https://www.gandul.ro/politica/sondaj-curs-aur-conduce-cu-33-la-suta-psd-pnl-directia-romaniei-21095637",
+      "source": "Gândul",
+      "summary": "AUR conduce clasamentul intenției de vot pentru alegerile parlamentare, cu 33%, urmat de PSD, cu 25%, și PNL, cu 16%, arată datele celui mai recent sondaj național realizat de Centrul de Sociologie Urbană și Regională (C",
+      "category": "Actual",
+      "published": "2026-12-20T15:37:06+00:00"
+    },
+    {
+      "title": "Barcelona a primit vestea, după ce și-a rupt nasul în meciul cu Real Sociedad. Mesajul postat",
+      "url": "https://www.digisport.ro/fotbal/la-liga/barcelona-a-primit-vestea-dupa-ce-si-a-rupt-nasul-in-meciul-cu-real-sociedad-mesajul-postat-4672969",
+      "source": "DigiSport",
+      "summary": "Barcelona a primit vestea, după ce și-a rupt nasul în meciul cu Real Sociedad. Mesajul postat",
+      "category": "Sport",
+      "published": "2026-12-20T15:35:17+00:00"
+    },
+    {
+      "title": "A doua zi după Botoșani - FCSB, a anunțat: ”Primul transfer, deja făcut: Cîmpanu”",
+      "url": "https://www.digisport.ro/fotbal/liga-1/a-doua-zi-dupa-botosani-fcsb-a-anuntat-primul-transfer-deja-facut-cimpanu-4672981",
+      "source": "DigiSport",
+      "summary": "A doua zi după Botoșani - FCSB, a anunțat: ”Primul transfer, deja făcut: Cîmpanu”",
+      "category": "Sport",
+      "published": "2026-12-20T15:34:23+00:00"
+    },
+    {
+      "title": "Ucraina anunță blocarea completă a transportului pe podul din Crimeea, după un atac cu peste 200 de drone",
+      "url": "https://www.digi24.ro/stiri/externe/podul-din-crimeea-a-fost-din-nou-tinta-unui-atac-asupra-lui-au-fost-lansate-peste-200-de-drone-traficul-feroviar-a-fost-suspendat-4088261",
       "source": "Digi24",
-      "summary": "Ministerul Finanţelor se află într-o etapă avansată a elaborării bugetului, toate datele fiind încărcate de ordonatorii principali de credite din administraţia centrală, şi lucrează în acest weekend la integrarea acestor",
-      "category": "Economie",
-      "published": "2026-12-20T09:34:29+00:00"
+      "summary": "Traficul feroviar pe Podul Crimeii a fost suspendat duminică, în urma unor informații apărute în cursul nopții privind explozii și focuri de armă în orașul Kerci, din Crimeea ocupată de Rusia. Compania de Transport de Pa",
+      "category": "Sport",
+      "published": "2026-12-20T15:31:56+00:00"
     },
     {
-      "title": "Anul 2027 începe cu proteste: CNSLR-Frăția acuză Guvernul pentru „Ordonanța-trenuleț”. Ce îi nemulțumește pe sindicaliști",
-      "url": "https://www.libertatea.ro/stiri/anul-2027-incepe-cu-proteste-cnslr-fratia-acuza-guvernul-pentru-ordonanta-trenulet-ce-ii-nemultumeste-pe-sindicalisti-vgz2zq9",
-      "source": "Libertatea",
-      "summary": "CNSLR-Frăția a transmis că amânarea majorării salariului minim până în iulie 2027 , înghețarea salariilor bugetarilor și blocarea unor drepturi negociate prin contractele colective de muncă, decise de Guvernul Luca Nicul",
+      "title": "BREAKING. Florin Tănase semnează cu FCSB. Acord cu Gigi Becali: „Vine luni”",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/lovitura-data-de-gigi-becali-florin-tanase-semneaza-cu-fcsb-20592618",
+      "source": "ProSport",
+      "summary": "Gigi Becali a anunțat revenirea lui Florin Tănase la FCSB, după ce fostul căpitan al roș-albaștrilor a petrecut mai bine de patru luni în Cipru, la Omonia Nicosia, unde nu a reușit să se adapteze. Patronul FCSB a dezvălu",
+      "category": "Sport",
+      "published": "2026-12-20T15:29:19+00:00"
+    },
+    {
+      "title": "UTA Arad - ”U” Cluj 0-1, ACUM, pe Digi Sport 1. GOOOL! Lukic a deschis scorul pe terenul ”Bătrânei Doamne”!",
+      "url": "https://www.digisport.ro/fotbal/liga-1/uta-arad-u-cluj-live-video-1700-la-digi-sport-1-oaspetii-au-trei-victorii-la-rand-4672191",
+      "source": "DigiSport",
+      "summary": "UTA Arad - ”U” Cluj 0-1, ACUM, pe Digi Sport 1. GOOOL! Lukic a deschis scorul pe terenul ”Bătrânei Doamne”!",
+      "category": "Sport",
+      "published": "2026-12-20T15:28:49+00:00"
+    },
+    {
+      "title": "Jafurile de criptomonede au atins un nou record în 2026. Infractorii cibernetici au furat miliarde de dolari cu ajutorul Inteligenței Artificiale",
+      "url": "https://www.gandul.ro/international/jafurile-de-criptomonede-au-atins-un-nou-record-in-2026-infractorii-cibernetici-au-furat-miliarde-de-dolari-21095632",
+      "source": "Gândul",
+      "summary": "Furturile de criptomonede s-au dublat în 2026 și au ajuns la cel puțin 9 miliarde de dolari, ceea ce marchează un record alimentat de jafuri majore, potrivit a două firme importante de informații de piață, transmite BBC,",
+      "category": "Actual",
+      "published": "2026-12-20T15:26:17+00:00"
+    },
+    {
+      "title": "„Ai Aflat! cu Ionuț Cristache” începe luni, 21 decembrie, de la ora 15.00, live pe Gândul. Invitat: Ion Cristoiu",
+      "url": "https://www.gandul.ro/ai-aflat/ai-aflat-cu-ionut-cristache-incepe-luni-21-decembrie-de-la-ora-15-00-live-pe-gandul-invitat-ion-cristoiu-21095648",
+      "source": "Gândul",
+      "summary": "Invitatul emisiunii este Ion Cristoiu, scriitor și publicist. Emisiunea poate fi urmărită pe Facebook și YouTube Gândul.",
+      "category": "Actual",
+      "published": "2026-12-20T15:24:39+00:00"
+    },
+    {
+      "title": "„Ai Aflat! cu Ionuț Cristache” începe luni, 21 decembrie, de la ora 15.00, live pe Gândul. Invitat: Ion Cristoiu",
+      "url": "https://www.prosport.ro/cross-promo/ai-aflat-cu-ionut-cristache-incepe-luni-21-decembrie-de-la-ora-15-00-live-pe-gandul-invitat-ion-cristoiu-20592663",
+      "source": "ProSport",
+      "summary": "Invitatul emisiunii este Ion Cristoiu, scriitor și publicist. Emisiunea poate fi urmărită pe Facebook și YouTube Gândul. The post „Ai Aflat! cu Ionuț Cristache” începe luni, 21 decembrie, de la ora 15.00, live pe Gândul.",
+      "category": "Sport",
+      "published": "2026-12-20T15:24:35+00:00"
+    },
+    {
+      "title": "Ce alimente ar trebui să eviți la masa de Crăciun pentru a avea un somn odihnitor. Avertismentul unui specialist",
+      "url": "https://www.gandul.ro/actualitate/ce-alimente-ar-trebui-sa-eviti-la-masa-de-craciun-pentru-a-avea-un-somn-odihnitor-21095640",
+      "source": "Gândul",
+      "summary": "Un medic specialist în somnologie explică de ce unele preparate tradiționale de Crăciun ne pot afecta sănătatea. Dr. Katherine Hall, psiholog specializat în probleme de somn și tratarea insomniei, a explicat că unele din",
+      "category": "Actual",
+      "published": "2026-12-20T15:23:10+00:00"
+    },
+    {
+      "title": "Bogdan Stelea, la Interviurile Digi Sport. ”Iordănescu era să nu mă ia la Mondialul din 98”",
+      "url": "https://www.digisport.ro/special/interviurile-digi-sport/bogdan-stelea-la-interviurile-digi-sport-iordanescu-era-sa-nu-ma-ia-la-mondialul-din-98-4670917",
+      "source": "DigiSport",
+      "summary": "Bogdan Stelea, la Interviurile Digi Sport. ”Iordănescu era să nu mă ia la Mondialul din 98”",
+      "category": "Sport",
+      "published": "2026-12-20T15:17:57+00:00"
+    },
+    {
+      "title": "Radu Naum a început să râdă când a văzut marele transfer de la FCSB",
+      "url": "https://www.digisport.ro/fotbal/liga-1/radu-naum-a-inceput-sa-rada-cand-a-vazut-marele-transfer-de-la-fcsb-4672815",
+      "source": "DigiSport",
+      "summary": "Radu Naum a început să râdă când a văzut marele transfer de la FCSB",
+      "category": "Sport",
+      "published": "2026-12-20T15:15:41+00:00"
+    },
+    {
+      "title": "Niculina Stelea (senator AUR): „Vorbim de persoane vulnerabile cărora regimul criminal comunist le-a răpit tinerețea, iar copiii lui Iliescu le răpesc acum o bătrânețe ceva mai liniștită”",
+      "url": "https://www.gandul.ro/comunicate-de-presa/comunicate-aur/comunicat-de-presa-niculina-stelea-senator-aur-vorbim-de-persoane-vulnerabile-carora-regimul-criminal-comunist-le-a-rapit-tineretea-iar-copiii-lui-iliescu-le-rapesc-acum-o-batranet-21095536",
+      "source": "Gândul",
+      "summary": "Senatorul AUR Niculina Stelea denunță eliminarea indemnizațiilor acordate copiilor deținuților politici și ai persoanelor persecutate de regimul comunist, prin „Ordonanța-trenuleț” adoptată de Guvernul Niculescu. Parlame",
+      "category": "Actual",
+      "published": "2026-12-20T15:15:39+00:00"
+    },
+    {
+      "title": "Celta Vigo - Atletico 0-0, ACUM, DGS 2. Radu e în poartă! / Deportivo la Coruna - Real Madrid, 22:00, DGS 2. Continuă etapa 17 din La Liga!",
+      "url": "https://www.digisport.ro/fotbal/la-liga/celta-vigo-atletico-1715-deportivo-la-coruna-real-madrid-2200-dgs-2-continua-etapa-17-din-la-liga-4672315",
+      "source": "DigiSport",
+      "summary": "Celta Vigo - Atletico 0-0, ACUM, DGS 2. Radu e în poartă! / Deportivo la Coruna - Real Madrid, 22:00, DGS 2. Continuă etapa 17 din La Liga!",
+      "category": "Sport",
+      "published": "2026-12-20T15:15:06+00:00"
+    },
+    {
+      "title": "Susținătorii Hezbollah au organzizat un protest de amploare în centrul Beirutului. Peste 150.000 de oameni au ieșit în stradă. Gruparea se opune planului de dezarmare anunțat de guvernul libanez",
+      "url": "https://www.gandul.ro/international/sustinatorii-hezbollah-protest-beirut-dezarmare-guvernul-libanez-21095626",
+      "source": "Gândul",
+      "summary": "Susținătorii Hezbollah s-au adunat, duminică, în centrul Beirutului pentru o demonstrație de forță fără precedent, parte a unei serii de proteste care durează de aproape trei săptămâni împotriva autorităților libaneze, c",
       "category": "Politică",
-      "published": "2026-12-20T09:29:38+00:00"
+      "published": "2026-12-20T15:14:21+00:00"
     },
     {
-      "title": "Volodimir Zelenski nu găsește ambasador al Ucrainei pentru SUA: de ce candidații cheie refuză postul de la Washington",
-      "url": "https://www.libertatea.ro/stiri/volodimir-zelenski-probleme-numire-ambasador-ucraina-sua-refuzuri-nenpvp3",
-      "source": "Libertatea",
-      "summary": "Președintele ucrainean Volodimir Zelenski întâmpină dificultăți majore în a convinge candidații de top să accepte funcția de ambasador al Ucrainei în Statele Unite, relatează Financial Times, citat de European Pravda . D",
-      "category": "Externe",
-      "published": "2026-12-20T09:28:58+00:00"
+      "title": "Accidentare gravă în minutul 2! A ieșit de pe teren în lacrimi, în UTA - \"U\" Cluj",
+      "url": "https://www.digisport.ro/fotbal/liga-1/accidentare-grava-in-minutul-2-a-iesit-de-pe-teren-in-lacrimi-in-uta-u-cluj-4672905",
+      "source": "DigiSport",
+      "summary": "Accidentare gravă în minutul 2! A ieșit de pe teren în lacrimi, în UTA - \"U\" Cluj",
+      "category": "Sport",
+      "published": "2026-12-20T15:13:07+00:00"
     },
     {
-      "title": "Reacția lui JD Vance, huiduit în timpul discursului la un eveniment republican important: „Iată provocarea mea pentru voi”",
-      "url": "https://hotnews.ro/reactia-lui-jd-vance-huiduit-in-timpul-discursului-la-un-eveniment-republican-important-iata-provocarea-mea-pentru-voi-2437733",
+      "title": "Gabi Balint a intervenit, după ce Gigi Becali l-a făcut ”praf” pe Denis Drăguș: ”Am vorbit cu el”",
+      "url": "https://www.digisport.ro/fotbal/liga-1/gabi-balint-a-intervenit-dupa-ce-gigi-becali-l-a-facut-praf-pe-denis-dragus-am-vorbit-cu-el-4672803",
+      "source": "DigiSport",
+      "summary": "Gabi Balint a intervenit, după ce Gigi Becali l-a făcut ”praf” pe Denis Drăguș: ”Am vorbit cu el”",
+      "category": "Sport",
+      "published": "2026-12-20T15:12:18+00:00"
+    },
+    {
+      "title": "Gata: Cristiano Ronaldo a dat răspunsul final, după ce a primit propunerea să fie coleg cu Leo Messi!",
+      "url": "https://www.digisport.ro/special/gata-cristiano-ronaldo-a-dat-raspunsul-final-dupa-ce-a-primit-propunerea-sa-fie-coleg-cu-leo-messi-4672867",
+      "source": "DigiSport",
+      "summary": "Gata: Cristiano Ronaldo a dat răspunsul final, după ce a primit propunerea să fie coleg cu Leo Messi!",
+      "category": "Sport",
+      "published": "2026-12-20T15:11:22+00:00"
+    },
+    {
+      "title": "Blocaj major la ONU: organizația nu a reușit să-și aleagă un nou secretar general. Cine este femeia propusă să preia interimatul după plecarea lui Guterres",
+      "url": "https://hotnews.ro/blocaj-major-la-onu-organizatia-nu-a-reusit-sa-si-aleaga-un-nou-secretar-general-cine-este-femeia-propusa-sa-preia-interimatul-dupa-plecarea-lui-guterres-2437962",
       "source": "HotNews",
-      "summary": "Vicepreședintele JD Vance s-a confruntat cu întreruperi repetate și câteva huiduieli în timp ce se adresa sâmbătă unei adunări importante a tinerilor conservatori, scoțând la iveală diviziunile din cadrul Partidului Repu",
+      "summary": "Consiliul de Securitate al Națiunilor Unite a decis vineri ca un înalt funcționar al ONU să conducă organizația mondială în calitate de interimar pentru o perioadă scurtă, au declarat diplomați din cadrul consiliului pen",
       "category": "Actual",
-      "published": "2026-12-20T09:28:04+00:00"
+      "published": "2026-12-20T15:10:38+00:00"
     },
     {
-      "title": "Investiție de peste 83.000.000 de euro într-o comună din România. „Bijuteria” va fi construită pe 90.000 mp, pe terenul unei foste unități militare",
-      "url": "https://www.prosport.ro/diverse/investitie-de-peste-83-000-000-de-euro-intr-o-comuna-din-romania-bijuteria-va-fi-construita-pe-90-000-mp-pe-terenul-unei-foste-unitati-militare-20592487",
-      "source": "ProSport",
-      "summary": "O investiție de peste 83.000.000 de euro va fi realizată într-o comună din România, pe terenul unei foste unități militare. Acel pământ – 90.000 de metri pătrați – va găzdui un complex sportiv de mari dimensiuni. Locația",
-      "category": "Sport",
-      "published": "2026-12-20T09:26:51+00:00"
-    },
-    {
-      "title": "La un pas să-i dea lacrimile! Hansi Flick a făcut anunțul în fața tuturor, după ultimul meci din 2026",
-      "url": "https://www.digisport.ro/fotbal/la-liga/la-un-pas-sa-i-dea-lacrimile-hansi-flick-a-facut-anuntul-in-fata-tuturor-dupa-ultimul-meci-din-2026-4671969",
+      "title": "La 41 de ani, Dayro Moreno a scris istorie",
+      "url": "https://www.digisport.ro/fotbal/fotbal-international/la-41-de-ani-dayro-moreno-a-scris-istorie-4672889",
       "source": "DigiSport",
-      "summary": "La un pas să-i dea lacrimile! Hansi Flick a făcut anunțul în fața tuturor, după ultimul meci din 2026",
+      "summary": "La 41 de ani, Dayro Moreno a scris istorie",
       "category": "Sport",
-      "published": "2026-12-20T09:25:36+00:00"
+      "published": "2026-12-20T15:05:56+00:00"
     },
     {
-      "title": "\"O să rămână pe locurile 6-7\". Valeriu Iftime i-a transmis un mesaj lui Gigi Becali, după Botoșani - FCSB 0-0",
-      "url": "https://www.digisport.ro/fotbal/liga-1/o-sa-ramana-pe-locurile-6-7-valeriu-iftime-i-a-transmis-un-mesaj-lui-gigi-becali-dupa-botosani-fcsb-0-0-4672339",
-      "source": "DigiSport",
-      "summary": "\"O să rămână pe locurile 6-7\". Valeriu Iftime i-a transmis un mesaj lui Gigi Becali, după Botoșani - FCSB 0-0",
-      "category": "Sport",
-      "published": "2026-12-20T09:25:15+00:00"
+      "title": "Cum a ajuns AI să ia joburile pentru începători și riscul apariției unei „clase sociale permanent defavorizate”. „Era angajărilor în masă se apropie treptat de sfârșit”",
+      "url": "https://hotnews.ro/cum-a-ajuns-ai-sa-ia-joburile-pentru-incepatori-si-riscul-aparitiei-unei-clase-sociale-permanent-defavorizate-era-angajarilor-in-masa-se-apropie-treptat-de-sfarsit-2437777",
+      "source": "HotNews",
+      "summary": "Timp de trei decenii, un loc de muncă în domeniul IT a reprezentat o cale către o viață mai bună în India. De-a lungul anilor, milioane de absolvenți, în mare parte din domeniul ingineriei sau al informaticii, au obținut",
+      "category": "Actual",
+      "published": "2026-12-20T15:05:38+00:00"
     },
     {
-      "title": "Rusia a primit lovitura de grație",
-      "url": "https://www.digisport.ro/hochei/rusia-a-primit-lovitura-de-gratie-4672335",
-      "source": "DigiSport",
-      "summary": "Rusia a primit lovitura de grație",
-      "category": "Sport",
-      "published": "2026-12-20T09:24:39+00:00"
-    },
-    {
-      "title": "Răzvan Dumitrescu explică motivele pentru care Nicușor Dan a fost reclamat de Rusia la ONU: „Posibil să avem parte de un 2027 foarte interesant”",
-      "url": "https://www.gandul.ro/actualitate/razvan-dumitrescu-nicusor-dan-reclamat-de-rusia-la-onu-21095408",
+      "title": "Daria Silișteanu, premiată la Gala Mari Sportivi ProSport 2026! Performanțe de senzație în natație la doar 17 ani",
+      "url": "https://www.gandul.ro/actualitate/daria-silisteanu-premiata-la-gala-mari-sportivi-prosport-2026-performante-de-senzatie-in-natatie-la-doar-17-ani-21095630",
       "source": "Gândul",
-      "summary": "Jurnalistul Răzvan Dumitrescu atrage atenția asupra implicațiilor avertismentului lansat de Rusia la adresa României și a celorlalte state europene care acordă sprijin militar Ucrainei. Într-o postare publicată duminică,",
-      "category": "Externe",
-      "published": "2026-12-20T09:18:56+00:00"
+      "summary": "Daria Silișteanu (17 ani) a fost premiat la Gala Mari Sportivi ProSport 2026 pentru rezultatele extraordinare obținute anul acesta în natație, potrivit ProSport. Tânăra sportivă care va face majoratul pe 10 martie 2027 a",
+      "category": "Sport",
+      "published": "2026-12-20T15:05:13+00:00"
     },
     {
-      "title": "Cod galben de ceață în șapte județe din România. Meteorologii ANM avertizează asupra riscului de formare a ghețușului",
-      "url": "https://www.gandul.ro/actualitate/cod-galben-de-ceata-in-sapte-judete-din-romania-meteorologii-anm-avertizeaza-asupra-riscului-de-formare-a-ghetusului-21095414",
-      "source": "Gândul",
-      "summary": "Administrația Națională de Meteorologie (ANM) a emis duminică mai multe atenționări de tip nowcasting – cod galben de ceață, care vizează șapte județe din România. Vizibilitatea va scădea local sub 200 de metri și izolat",
+      "title": "Familia Prințului William, în fotografii de Crăciun surprinse în mijlocul naturii. Cum arată felicitarea de anul acesta",
+      "url": "https://www.digi24.ro/stiri/externe/ue/familia-printului-william-in-fotografii-de-craciun-surprinse-in-mijlocul-naturii-cum-arata-felicitarea-de-anul-acesta-4088559",
+      "source": "Digi24",
+      "summary": "Prințul și Prințesa de Wales au publicat șase fotografii de familie realizate înaintea Crăciunului, printre care și o imagine în care William apare trăgând un brad prin Windsor Great Park, în timp ce Catherine și cei tre",
       "category": "Actual",
-      "published": "2026-12-20T09:18:00+00:00"
+      "published": "2026-12-20T15:04:11+00:00"
     },
     {
-      "title": "Cupa EDU la baschet masculin rămâne la Traian, pentru al treilea an la rând",
-      "url": "https://www.prosport.ro/alte-sporturi/traian-a-castigat-cupa-edu-la-baschet-20592491",
+      "title": "Ce animal va fi reintrodus în fauna României. Patru exemplare se aclimatizează în Neamț",
+      "url": "https://hotnews.ro/ce-animal-va-fi-reintrodus-in-fauna-romaniei-patru-exemplare-se-aclimatizeaza-in-neamt-2437970",
+      "source": "HotNews",
+      "summary": "Regia Națională a Pădurilor – Romsilva pregătește reintroducerea elanului în fauna României, printr-un proiect derulat în Parcul Natural Vânători Neamț, unde au fost deja aduse patru exemplare, urmând să fie continuate c",
+      "category": "Actual",
+      "published": "2026-12-20T15:01:52+00:00"
+    },
+    {
+      "title": "Sute de mașini electrice au luat foc într-un port din Spania. Un dezastru de milioane de euro",
+      "url": "https://www.digi24.ro/stiri/externe/sute-de-masini-electrice-au-luat-foc-intr-un-port-din-spania-un-dezastru-de-milioane-de-euro-4088567",
+      "source": "Digi24",
+      "summary": "Peste 300 de automobile electrice au fost avariate în portul Gijón, din nordul Spaniei, în urma unei furtuni puternice. Dintre acestea, 255 au fost afectate de un incendiu izbucnit în incinta terminalului portuar, iar al",
+      "category": "Actual",
+      "published": "2026-12-20T15:00:24+00:00"
+    },
+    {
+      "title": "Gigi Becali negociază cu rușii pentru primul transfer de titlu: „Îmi place”",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/mohammadjavad-hosseinnejad-fcsb-20592629",
       "source": "ProSport",
-      "summary": "Finala Cupa EDU 2026 a arătat ca o demonstrație, timp de trei sferturi. Liceul Teoretic „Traian” a deschis cu 20 – 8 în primele cinci minute, a intrat la pauză cu 56 – 37 și a ajuns la 81 – 55, cel mai mare avans al seri",
+      "summary": "Gigi Becali (68 de ani) continuă să pregătească întăriri pentru FCSB și a confirmat interesul pentru Mohammadjavad Hosseinnejad (23 de ani), mijlocașul ofensiv iranian legitimat la Dinamo Makhachkala, în Rusia. Patronul ",
       "category": "Sport",
-      "published": "2026-12-20T09:15:56+00:00"
-    },
-    {
-      "title": "O familie cu un copil de 2 ani trăiește cu 6.830 de euro pe lună și spune că „nu prea îi ajung banii”, în Elevția. De ce au renunțat la creșă",
-      "url": "https://www.libertatea.ro/stiri/o-familie-cu-un-copil-de-2-ani-traieste-cu-6830-de-euro-pe-luna-si-spune-ca-nu-prea-ii-ajung-banii-in-elevtia-de-ce-au-renuntat-la-cresa-zsz2sfh",
-      "source": "Libertatea",
-      "summary": "O familie din Elveția trăiește cu 6. 830 de euro pe lună, dar spune că banii abia îi ajung pentru cheltuielile curente. Katharina și soțul ei au renunțat la creșă pentru că era prea scumpă și își împart timpul între serv",
-      "category": "Actual",
-      "published": "2026-12-20T09:15:03+00:00"
-    },
-    {
-      "title": "Un loc de veci de la privat costă 8.900 de lei, în Craiova, dar e mai ieftin decât cele din cimitirele publice: cum s-a ajuns în această situație",
-      "url": "https://www.libertatea.ro/stiri/stiri-craiova-pret-loc-de-veci-cimitire-sineasca-ungureni-sfantul-lazar-7v5m3er",
-      "source": "Libertatea",
-      "summary": "Locurile de veci au devenit tot mai greu de găsit în cimitirele publice din Craiova, iar prețurile concesiunilor preluate de la actualii titulari ajung la zeci de mii de lei. Cimitirul privat Sfântul Lazăr are variante d",
-      "category": "Sport",
-      "published": "2026-12-20T09:13:08+00:00"
-    },
-    {
-      "title": "Șofer din Cluj filmat pe contrasens pe centura Oradea, prins de polițiști cu ajutorul Facebook-ului: a fost amendat și a rămas fără permis",
-      "url": "https://www.libertatea.ro/stiri/sofer-din-cluj-filmat-pe-contrasens-pe-centura-oradea-prins-de-politisti-cu-ajutorul-facebook-ului-a-fost-amendat-si-a-ramas-fara-permis-4n6vh6f",
-      "source": "Libertatea",
-      "summary": "Un șofer în vârstă de 47 de ani din Huedin, județul Cluj, a fost filmat circulând pe contrasens, sâmbătă dimineață, pe centura Oradiei, pe pasajul dintre magazinele Metro și Selgros.",
-      "category": "Actual",
-      "published": "2026-12-20T09:08:22+00:00"
+      "published": "2026-12-20T14:59:30+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    "Libertatea: HTTP Error 429: Too Many Requests"
+  ]
 }
