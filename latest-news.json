@@ -1,246 +1,248 @@
 {
-  "updatedAt": "2026-12-22T00:33:58.833387+00:00",
+  "updatedAt": "2026-12-22T07:03:29.119595+00:00",
   "articles": [
     {
-      "title": "Ioana și Ilie Năstase, scandal în fața blocului din Mamaia: „Ăla-i amantul tău! Te-am văzut, am auzit tot!”",
-      "url": "https://www.libertatea.ro/entertainment/ioana-si-ilie-nastase-scandal-in-fata-blocului-din-mamaia-4990171",
-      "source": "Libertatea",
-      "summary": "Un scandal de proporții ar fi avut loc între Ioana și Ilie Năs tase în fața blocului din Mamaia. Fostul mare jucător de tenis i-ar fi reproșat soției că are o relație extraconjugală.",
-      "category": "Actual",
-      "published": "2026-12-22T00:01:21+00:00"
-    },
-    {
-      "title": "EXTRA Cel mai bogat miliardar ucrainean a dat 194 de români afară, dar acum vrea să atragă 100.000.000 de euro într-o firmă ciudată",
-      "url": "https://www.prosport.ro/diverse/rinat-ahmetov-romani-afacere-100-milioane-euro-firma-20590742",
-      "source": "ProSport",
-      "summary": "Compania controlată de cel mai bogat ucrainean va intenționa să atragă fonduri de 100 de milioane de euro cu ajutorul unei firme londoneze al cărui capital social este de o singură liră. DTEK, compania lui Rinat Ahmetov,",
-      "category": "Sport",
-      "published": "2026-12-21T23:27:20+00:00"
-    },
-    {
-      "title": "Famalicao - FC Porto 3-4 / Rio Ave - Benfica 2-5. Spectacol total în Portugalia!",
-      "url": "https://www.digisport.ro/fotbal/portugalia/famalicao-fc-porto-3-4-rio-ave-benfica-2-5-spectacol-total-in-portugalia-4674215",
-      "source": "DigiSport",
-      "summary": "Famalicao - FC Porto 3-4 / Rio Ave - Benfica 2-5. Spectacol total în Portugalia!",
-      "category": "Sport",
-      "published": "2026-12-21T22:47:44+00:00"
-    },
-    {
-      "title": "O firmă din EAU, cu legături cu familia Trump, dorea o mină de aur din Venezuela. Dar ajutorul de la Casa Albă a declanșat o aprigă dispută",
-      "url": "https://hotnews.ro/o-firma-din-emiratele-arabe-unite-cu-legaturi-cu-familia-trump-dorea-o-mina-de-aur-din-venezuela-ajutorul-acordat-de-casa-alba-a-declansat-insa-o-disputa-2439339",
-      "source": "HotNews",
-      "summary": "În cadrul administrației Trump se desfășoară o dispută aprigă cu privire la soarta unui zăcământ de aur din Venezuela, care se află în centrul unui proces în valoare de 1,2 miliarde de dolari, intentat în această lună. D",
-      "category": "Externe",
-      "published": "2026-12-21T22:29:43+00:00"
-    },
-    {
-      "title": "Lovitură de teatru: Omonia Nicosia a făcut anunțul despre Florin Tănase și FCSB!",
-      "url": "https://www.digisport.ro/fotbal/liga-1/lovitura-de-teatru-omonia-nicosia-a-facut-anuntul-despre-florin-tanase-si-fcsb-4675351",
-      "source": "DigiSport",
-      "summary": "Lovitură de teatru: Omonia Nicosia a făcut anunțul despre Florin Tănase și FCSB!",
-      "category": "Sport",
-      "published": "2026-12-21T22:23:53+00:00"
-    },
-    {
-      "title": "România, pensie rușinoasă pentru Mihai Neșu. Cât primește de la stat în comparație cu cel mai bine plătit pensionar al țării",
-      "url": "https://www.prosport.ro/diverse/pensie-mihai-nesu-ion-tiriac-romania-cass-20593464",
-      "source": "ProSport",
-      "summary": "Diferențele dintre pensiile încasate în România sunt, în unele cazuri, de-a dreptul uriașe. În timp ce Mihai Neșu primește doar 500 de lei pe lună de la stat, cel mai mare venit din sistemul public de pensii ajunge la ap",
-      "category": "Sport",
-      "published": "2026-12-21T22:15:42+00:00"
-    },
-    {
-      "title": "Ilie Dumitrescu a văzut ce transfer a anunțat Gigi Becali la FCSB: \"100% va fi altceva, da!\"",
-      "url": "https://www.digisport.ro/fotbal/liga-1/ilie-dumitrescu-a-vazut-ce-transfer-a-anuntat-gigi-becali-la-fcsb-100-va-fi-altceva-da-4675145",
-      "source": "DigiSport",
-      "summary": "Ilie Dumitrescu a văzut ce transfer a anunțat Gigi Becali la FCSB: \"100% va fi altceva, da!\"",
-      "category": "Sport",
-      "published": "2026-12-21T22:15:21+00:00"
-    },
-    {
-      "title": "Numărul 10 de la Watford a spus-o pe față despre Edi Iordănescu: “Cred că vorbesc pentru tot vestiarul”",
-      "url": "https://www.digisport.ro/fotbal/numarul-10-de-la-watford-a-spus-o-pe-fata-despre-edi-iordanescu-cred-ca-vorbesc-pentru-tot-vestiarul-4675045",
-      "source": "DigiSport",
-      "summary": "Numărul 10 de la Watford a spus-o pe față despre Edi Iordănescu: “Cred că vorbesc pentru tot vestiarul”",
-      "category": "Sport",
-      "published": "2026-12-21T22:15:10+00:00"
-    },
-    {
-      "title": "Universitatea Craiova, aproape de o lovitură în mercato, de 5.000.000 de euro: \"E cel mai vandabil\"",
-      "url": "https://www.digisport.ro/fotbal/liga-1/universitatea-craiova-aproape-de-o-lovitura-in-mercato-de-5-000-000-de-euro-e-cel-mai-vandabil-4675439",
-      "source": "DigiSport",
-      "summary": "Universitatea Craiova, aproape de o lovitură în mercato, de 5.000.000 de euro: \"E cel mai vandabil\"",
-      "category": "Sport",
-      "published": "2026-12-21T22:13:52+00:00"
-    },
-    {
-      "title": "Grindeanu: Ponta a dorit să facă parte din echipa lui Veştea şi din echipa lui Niculescu",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/grindeanu-ponta-a-dorit-sa-faca-parte-din-echipa-lui-vestea-si-din-echipa-lui-niculescu-4090463",
-      "source": "Digi24",
-      "summary": "Preşedintele PSD, Sorin Grindeanu, a declarat, luni, că fostul premier Victor Ponta şi-a dorit să facă parte şi din echipa guvernamentală a lui Adrian Veştea şi din cea a lui Luca Niculescu.",
-      "category": "Sport",
-      "published": "2026-12-21T22:04:27+00:00"
-    },
-    {
-      "title": "Meciul serii s-a încheiat cu opt goluri: final nebun cu trei reușite",
-      "url": "https://www.digisport.ro/fotbal/meciul-serii-s-a-incheiat-cu-opt-goluri-final-nebun-cu-trei-reusite-4675393",
-      "source": "DigiSport",
-      "summary": "Meciul serii s-a încheiat cu opt goluri: final nebun cu trei reușite",
-      "category": "Sport",
-      "published": "2026-12-21T21:59:12+00:00"
-    },
-    {
-      "title": "După un sezon dezamăgitor în Grecia, Tavi Popescu a revenit în România",
-      "url": "https://www.prosport.ro/fotbal-extern/stranieri/tavi-popescu-a-revenit-in-romania-20593616",
-      "source": "ProSport",
-      "summary": "Octavian Popescu, fotbalist în vârstă de 23 de ani, a revenit în România pentru a petrece sărbătorile de iarnă alături de familie și de prieteni. Împrumutat de FCSB la Levadiakos, tânărul jucător a ajuns la București dup",
-      "category": "Sport",
-      "published": "2026-12-21T21:53:05+00:00"
-    },
-    {
-      "title": "Ponta a vrut să facă parte din două guverne, afirmă Grindeanu. „A venit și mi-a spus de fiecare dată”",
-      "url": "https://hotnews.ro/ponta-a-vrut-sa-faca-parte-din-doua-guverne-afirma-grindeanu-a-venit-si-mi-a-spus-de-fiecare-data-2439330",
-      "source": "HotNews",
-      "summary": "Liderul PSD, Sorin Grindeanu, a declarat luni că fostul premier Victor Ponta și-a dorit să facă parte și din echipa guvernamentală a lui Adrian Veștea și din cea a lui Luca Niculescu. „Victor Ponta și-a dorit să fie part",
-      "category": "Politică",
-      "published": "2026-12-21T21:52:10+00:00"
-    },
-    {
-      "title": "Coreea de Sud dezvoltă tancul viitorului, alimentat cu hidrogen și controlat de inteligența artificială. K3 ar putea opera fără echipaj",
-      "url": "https://www.digi24.ro/stiri/externe/coreea-de-sud-dezvolta-tancul-viitorului-alimentat-cu-hidrogen-si-controlat-de-inteligenta-artificiala-k3-ar-putea-opera-fara-echipaj-4090455",
-      "source": "Digi24",
-      "summary": "Un producător sud-coreean dezvoltă un tanc de luptă de nouă generație, K3, care ar urma să înlocuiască actualul K2 Black Panther până în 2040. Cu un design futurist, asemănător bombardierului strategic american B-21 Raid",
-      "category": "Sport",
-      "published": "2026-12-21T21:50:03+00:00"
-    },
-    {
-      "title": "Şumudică a plecat din sărăcia de la CFR Cluj şi negociază cu arabii plini de bani",
-      "url": "https://www.prosport.ro/fotbal-intern/superliga/sumudica-a-plecat-din-saracia-de-la-cfr-cluj-si-negociaza-cu-arabii-plini-de-bani-20593614",
-      "source": "ProSport",
-      "summary": "Nici bine nu a plecat de la CFR Cluj, că Marius Șumudică ar putea semna cu o echipă din Emiratele Arabe Unite. Marius Șumudică este liber de contract din această iarnă, după ce a decis s-o părăsească pe CFR Cluj. Tehnici",
-      "category": "Sport",
-      "published": "2026-12-21T21:45:15+00:00"
-    },
-    {
-      "title": "Surpriză de proporții: el e antrenorul sunat de CFR! A fost prima opțiune a lui Mihai Stoica la FCSB",
-      "url": "https://www.digisport.ro/fotbal/liga-1/surpriza-de-proportii-el-e-antrenorul-sunat-de-cfr-a-fost-prima-optiune-a-lui-mihai-stoica-la-fcsb-4675217",
-      "source": "DigiSport",
-      "summary": "Surpriză de proporții: el e antrenorul sunat de CFR! A fost prima opțiune a lui Mihai Stoica la FCSB",
-      "category": "Sport",
-      "published": "2026-12-21T21:44:18+00:00"
-    },
-    {
-      "title": "MERCATO Puştiul cu 14 goluri din Liga 2, transferul iernii pentru Dinamo: 400.000 de euro plus procente",
-      "url": "https://www.prosport.ro/fotbal-intern/superliga/rares-mihai-dorit-dinamo-transfer-iarna-20593611",
-      "source": "ProSport",
-      "summary": "Dinamo se pregătește să finalizeze mutarea puștiului care a impresionat în Liga 2. Rareș Mihai este un atacant de 20 de ani pe care Andrei Nicolescu vrea să îl aducă la Dinamo. Chindia Târgoviște e dispusă să porneacă ne",
-      "category": "Sport",
-      "published": "2026-12-21T21:42:21+00:00"
-    },
-    {
-      "title": "Bucureștenii stau în frig, dar primesc facturi de sute de lei la căldură. Termoenergetica și ELCEN își pasează responsabilitatea",
-      "url": "https://www.digi24.ro/stiri/bucurestenii-stau-in-frig-dar-primesc-facturi-de-sute-de-lei-la-caldura-termoenergetica-si-elcen-isi-paseaza-responsabilitatea-4090437",
-      "source": "Digi24",
-      "summary": "Mii de blocuri din București sunt în continuare fără căldură sau primesc agent termic la temperaturi mult sub cele necesare, însă locatarii au de achitat facturi de sute de lei. Mai multe asociații de proprietari au soli",
-      "category": "Actual",
-      "published": "2026-12-21T21:36:52+00:00"
-    },
-    {
-      "title": "De ce nu e nevoie de Articolul 5 pentru ca NATO să contracareze amenințările hibride ale Rusiei: analiza unui strateg britanic",
-      "url": "https://www.digi24.ro/stiri/externe/de-ce-nu-e-nevoie-de-articolul-5-pentru-ca-nato-sa-contracareze-amenintarile-hibride-ale-rusiei-analiza-unui-strateg-britanic-4090431",
-      "source": "Digi24",
-      "summary": "Chiar dacă un atac al Moscovei nu îndeplinește „pragul” prevăzut de clauza de apărare reciprocă, alianța poate totuși să riposteze, susține John Bew, expert în politică externă, într-un interviu pentru The Times.",
-      "category": "Actual",
-      "published": "2026-12-21T21:36:43+00:00"
-    },
-    {
-      "title": "PNL a decis să nu voteze o eventuală moțiune de cenzură pe buget depusă de AUR",
-      "url": "https://www.libertatea.ro/stiri/pnl-a-decis-sa-nu-voteze-o-eventuala-motiune-de-cenzura-pe-buget-v126cdn",
-      "source": "Libertatea",
-      "summary": "Proiectul bugetului pentru 2027 și decizia de angajare a răspunderii Guvernului în Parlament sunt considerate de Partidul Național Liberal responsabilitatea integrală a PSD și a Guvernului Niculescu. Deși îl consideră dr",
-      "category": "Economie",
-      "published": "2026-12-21T21:34:25+00:00"
-    },
-    {
-      "title": "Suporterelor unui club de fotbal din Iran li s-a interzis accesul la un meci, după ce o adolescentă a pătruns pe teren",
-      "url": "https://www.digi24.ro/stiri/externe/suporterelor-unui-club-de-fotbal-din-iran-li-s-a-interzis-accesul-la-un-meci-dupa-ce-o-adolescenta-a-patruns-pe-teren-4090433",
-      "source": "Digi24",
-      "summary": "Federația Iraniană de Fotbal a anunțat luni că le-a interzis suporterelor clubului Esteghlal FC accesul pe stadion pentru un meci, după ce o adolescentă a pătruns pe teren și a îmbrățișat unul dintre jucători. Imaginile ",
-      "category": "Sport",
-      "published": "2026-12-21T21:34:11+00:00"
-    },
-    {
-      "title": "Premierul Luca Niculescu a aprobat bugetul pe 2027, care va fi prezentat Parlamentului: „Adoptarea înainte de Crăciun este în sine un semnal de stabilitate”",
-      "url": "https://www.libertatea.ro/stiri/premierul-luca-niculescu-a-aprobat-bugetul-pe-2027-care-va-fi-prezentat-parlamentului-ywd3xrg",
-      "source": "Libertatea",
-      "summary": "Premierul Luca Niculescu a declarat luni seară, înaintea ședinței de Guvern în care urmează să fie aprobat proiectul bugetului de stat pentru anul 2027 și care va fi prezentat Parlamentului, că România trebuie să facă tr",
-      "category": "Economie",
-      "published": "2026-12-21T21:33:26+00:00"
-    },
-    {
-      "title": "Frații Tate au fost mutați din unitatea de detenție specială a închisorii federale din Miami",
-      "url": "https://hotnews.ro/fratii-tate-au-fost-mutati-din-unitatea-de-detentie-speciala-a-inchisorii-federale-din-miami-2439329",
-      "source": "HotNews",
-      "summary": "Anunțul a fost făcut luni de către avocatul lor, însă cei doi rămân în spatele gratiilor în timp ce contestă extrădarea în Marea Britanie, scrie Reuters. Frații Andrew și Tristan Tate sunt acuzați de viol și trafic de pe",
-      "category": "Actual",
-      "published": "2026-12-21T21:33:00+00:00"
-    },
-    {
-      "title": "Hipermarketurile Carrefour cumpărate de frații Pavăl, proprietarii Dedeman, își vor schimba numele în ZECE",
-      "url": "https://www.libertatea.ro/stiri/hipermarketurile-carrefour-cumparate-de-fratii-paval-proprietarii-dedeman-isi-vor-schimba-numele-in-zece-w3z8yhv",
-      "source": "Libertatea",
-      "summary": "Hipermarketurile Carrefour din România, achiziționate de frații Pavăl, proprietarii Dedeman, își vor schimba numele în ZECE, potrivit Ziarul Financiar .",
-      "category": "Actual",
-      "published": "2026-12-21T21:30:35+00:00"
-    },
-    {
-      "title": "Anca Alexandrescu susține că Daciana Sârbu, fosta soție a lui Victor Ponta, va fi trimisă ambasador în Emiratele Arabe Unite",
-      "url": "https://www.gandul.ro/actualitate/anca-alexandrescu-sustine-ca-daciana-sarbu-fosta-sotie-a-lui-victor-ponta-va-fi-trimisa-ambasador-in-emiratele-arabe-unite-21096692",
+      "title": "Războiul din umbră al Kremlinului și scenarii pentru securitatea Europei până în 2029. Măsurile actuale nu reușesc să oprească sabotajele Rusiei",
+      "url": "https://www.gandul.ro/international/razboi-neconventional-rusia-sabotaj-europa-21096135",
       "source": "Gândul",
-      "summary": "Daciana Sârbu, fost europarlamentar și fostă soție a lui Victor Ponta, ar urma să fie numită ambasador al României în Emiratele Arabe Unite, potrivit informațiilor jurnalistei Anca Alexandrescu, prezentate în emisiunea s",
+      "summary": "Un raport publicat de Institutul Internațional pentru Studii Strategice (IISS) – semnat de analiștii Charlie Edwards, Tom Field și Zoe Lambert – arată că războiul neconvențional al Rusiei împotriva Europei nu a oprit spr",
       "category": "Actual",
-      "published": "2026-12-21T21:24:40+00:00"
+      "published": "2026-12-22T07:00:33+00:00"
     },
     {
-      "title": "Premierul Groenlandei s-a temut că va fi răpit de militari americani când Donald Trump cerea anexarea teritoriului",
-      "url": "https://www.libertatea.ro/stiri/premierul-groenlandei-masuri-preventive-teama-capturarii-fortele-americane-trump-maduro-vd0wxzv",
-      "source": "Libertatea",
-      "summary": "Prim-ministrul Groenlandei, Jens-Frederik Nielsen, a dezvăluit că autoritățile de la Nuuk au luat măsuri preventive pentru eventualitatea în care ar fi fost capturat de forțele militare americane, în timpul disputei dipl",
-      "category": "Externe",
-      "published": "2026-12-21T21:22:30+00:00"
-    },
-    {
-      "title": "Un zbor a avut o întârziere de peste 20 de ore după ce un pasager a refuzat să activeze modul avion al telefonului",
-      "url": "https://www.digi24.ro/stiri/externe/un-zbor-a-avut-o-intarziere-de-peste-20-de-ore-dupa-ce-un-pasager-a-refuzat-sa-activeze-modul-avion-al-telefonului-4090427",
-      "source": "Digi24",
-      "summary": "Pasagerii unui avion al companiei United Airlines, care trebuia să decoleze din Tel Aviv cu destinația Newark, în apropiere de New York, au fost nevoiți să aștepte peste 20 de ore după ce un călător a refuzat să își pună",
+      "title": "Cătălin Ranco Pițu, fostul procuror care a instrumentat Dosarul Revoluției, dezvăluiri despre evenimentele din decembrie 1989: „Statul român nu este încă dornic să își asume trecutul”",
+      "url": "https://www.gandul.ro/actualitate/catalin-ranco-pitu-dezvaluiri-dosarul-revolutiei-decembrie-1989-21095674",
+      "source": "Gândul",
+      "summary": "Cătălin Ranco Pițu este general în rezervă și fost procuror militar, care a condus Secția Parchetelor Militare din cadrul Parchetului General. Născut în 1973, la Timișoara, acesta a devenit cunoscut în special pentru act",
       "category": "Actual",
-      "published": "2026-12-21T21:21:29+00:00"
+      "published": "2026-12-22T07:00:04+00:00"
     },
     {
-      "title": "Sorin Grindeanu ia în calcul schimbarea preşedintelui Senatului. Pe cine și-ar dori președintele PSD în această funcție",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/grindeanu-ia-in-calcul-schimbarea-presedintelui-senatului-pe-cine-si-ar-dori-presedintele-psd-in-aceasta-functie-4090395",
-      "source": "Digi24",
-      "summary": "Preşedintele PSD, Sorin Grindeanu, a declarat luni că, dacă va găsi o majoritate parlamentară, ia în calcul schimbarea preşedintelui Senatului şi că îşi doreşte ca această funcţie să fie preluată de un social-democrat.",
-      "category": "Politică",
-      "published": "2026-12-21T21:19:34+00:00"
-    },
-    {
-      "title": "Cât a ajuns să coste Dacia Duster în Germania! Varianta de top nu e aşa ieftină",
-      "url": "https://www.prosport.ro/alte-sporturi/auto-moto/pret-dacia-duster-germania-varianta-top-20593610",
-      "source": "ProSport",
-      "summary": "Dacia Duster rămâne unul dintre cele mai accesibile SUV-uri de pe piața din Europa, dar prețul autoturismului românesc crește considerabil atunci când sunt alese motorizările electrificate, tracțiunea integrală și anumit",
+      "title": "Cristina Neagu a văzut România la EHF EURO 2026 și a pus punctul pe \"i\"",
+      "url": "https://www.digisport.ro/handbal/cristina-neagu-a-vazut-romania-la-ehf-euro-2026-si-a-pus-punctul-pe-i-4675605",
+      "source": "DigiSport",
+      "summary": "Naționala feminină de handbal a României a încheiat Campionatul European pe poziția a 8-a și a obținut unul dintre cele mai bune rezultate din ultimul deceniu.",
       "category": "Sport",
-      "published": "2026-12-21T21:17:28+00:00"
+      "published": "2026-12-22T06:59:05+00:00"
     },
     {
-      "title": "Bugetul pe 2027, pe repede înainte: Termen scurt pentru amendamente și angajarea răspunderii Guvernului miercuri, în Parlament",
-      "url": "https://hotnews.ro/bugetul-pe-2027-pe-repede-inainte-termen-scurt-pentru-amendamente-si-angajarea-raspunderii-guvernului-miercuri-in-parlament-2439318",
+      "title": "Cea mai puternică rachetă construită vreodată a decolat din nou. Ce încearcă în premieră compania SpaceX",
+      "url": "https://hotnews.ro/cea-mai-puternica-racheta-construita-vreodata-a-decolat-din-nou-ce-incearca-in-premiera-compania-spacex-2439442",
       "source": "HotNews",
-      "summary": "Parlamentul se va reuni miercuri în ședință comună pentru angajarea răspunderii Guvernului pe proiectul de buget, au decis luni seara Birourile permanente reunite. Proiectul pentru bugetul pe 2027 a fost făcut public lun",
-      "category": "Economie",
-      "published": "2026-12-21T21:15:15+00:00"
+      "summary": "Compania lui Elon Musk a recuperat deja prima treaptă a rachetei Starship la turnul de lansare și încearcă acum, în premieră, să readucă întreagă la sol și nava spațială aflată pe orbită. SpaceX a lansat cel de-al 16-lea",
+      "category": "Actual",
+      "published": "2026-12-22T06:57:10+00:00"
+    },
+    {
+      "title": "Ultimatumul lui Kushner adresat Europei: Fără un acord cu Rusia privind o nouă arhitectură de securitate, SUA nu vor proteja Ucraina",
+      "url": "https://www.digi24.ro/stiri/externe/ue/ultimatumul-lui-kushner-adresat-europei-fara-un-acord-cu-rusia-privind-o-noua-arhitectura-de-securitate-sua-nu-vor-proteja-ucraina-4090593",
+      "source": "Digi24",
+      "summary": "Principalul emisar al lui Donald Trump pentru pace a adresat un ultimatum Europei: să încheie un acord cu Rusia privind o nouă ordine de securitate pentru continent; în caz contrar, Statele Unite nu vor lua în considerar",
+      "category": "Externe",
+      "published": "2026-12-22T06:49:52+00:00"
+    },
+    {
+      "title": "ONU, obligată să numească un secretar general interimar, pe măsură ce disputa dintre Marea Britanie și Emiratele Arabe Unite crește",
+      "url": "https://www.digi24.ro/stiri/externe/mapamond/onu-obligata-sa-numeasca-secretar-general-interimar-pe-masura-ce-disputa-dintre-marea-britanie-si-emiratele-arabe-unite-se-adanceste-4090595",
+      "source": "Digi24",
+      "summary": "Consiliul de Securitate al ONU a fost obligat luni să numească un secretar general interimar pentru o perioadă inițială de două luni, în contextul în care decizia britanică de a o bloca pe Lana Nusseibeh, candidata din E",
+      "category": "Actual",
+      "published": "2026-12-22T06:45:33+00:00"
+    },
+    {
+      "title": "Îngrijorare pentru regimul comunist din Cuba. Armata SUA face exerciții militare în Caraibe",
+      "url": "https://hotnews.ro/ingrijorare-pentru-regimul-comunist-din-cuba-armata-sua-face-exercitii-militare-in-caraibe-2439426",
+      "source": "HotNews",
+      "summary": "Armata americană a desfăşurat o serie de exerciţii de antrenament maritime şi amfibii în regiunea Caraibelor, inclusiv în apropierea bazei navale americane de la Guantanamo Bay, în Cuba, a declarat luni un purtător de cu",
+      "category": "Externe",
+      "published": "2026-12-22T06:40:50+00:00"
+    },
+    {
+      "title": "După mai bine de un an de la explozia din Rahova, locuitorii revin în apartamente. În ce condiții își pot recupera bunurile",
+      "url": "https://www.digi24.ro/stiri/actualitate/dupa-mai-bine-de-un-an-de-la-explozia-din-rahova-locuitorii-revin-in-apartamente-in-ce-conditii-isi-pot-recupera-bunurile-4090577",
+      "source": "Digi24",
+      "summary": "La mai bine de un an de la explozia produsă într-un bloc din cartierul bucureștean Rahova, proprietarii se pot întoarce, începând de marți, în apartamente pentru a-și recupera bunurile rămase în locuințe. Este pentru pri",
+      "category": "Actual",
+      "published": "2026-12-22T06:39:46+00:00"
+    },
+    {
+      "title": "”De unde știi că n-am fost provocat?” Gabi Tamaș a spart tăcerea. Ce a cerut judecătorului",
+      "url": "https://www.digisport.ro/special/de-unde-stii-ca-n-am-fost-provocat-gabi-tamas-a-spart-tacerea-ce-a-cerut-judecatorului-4674681",
+      "source": "DigiSport",
+      "summary": "”De unde știi că n-am fost provocat?” Gabi Tamaș a spart tăcerea. Ce a cerut judecătorului",
+      "category": "Sport",
+      "published": "2026-12-22T06:36:40+00:00"
+    },
+    {
+      "title": "Noi taxe pregătite în Capitală pentru 2027. Ce se schimbă la impozitul auto și taxa turistică. Procedura de divorț ar urma să se scumpească",
+      "url": "https://www.gandul.ro/actualitate/noi-taxe-pregatite-in-capitala-pentru-2027-ce-se-schimba-la-impozitul-auto-si-taxa-turistica-procedura-de-divort-ar-urma-sa-se-scumpeasca-21096732",
+      "source": "Gândul",
+      "summary": "Consiliul General al Capitalei dezbate marți, 22 decembrie, proiectul taxelor locale pentru 2027. Majoritatea impozitelor și tarifelor, inclusiv cele pentru parcările de reședință, ar urma să rămână neschimbate. Sunt pro",
+      "category": "Actual",
+      "published": "2026-12-22T06:35:47+00:00"
+    },
+    {
+      "title": "Guvernul, acuzat de disidentul Radu Portocală că a tăiat banii copiilor foștilor deținuți politici. „E un frumos cadou pentru Crăciun, vă felicit!”",
+      "url": "https://www.gandul.ro/actualitate/guvernul-niculescu-psd-acuzat-ca-a-taiat-banii-copiilor-fostilor-detinuti-politici-sorin-grindeanu-printre-cei-suparati-e-si-mama-mea-21096747",
+      "source": "Gândul",
+      "summary": "Radu Portocală, cunoscut disident politic, acuză Guvernul că, în pragul sărbătorilor, a luat o decizie care lovește într-o singură categorie socială. Concret, premierului Luca Niculescu i se impută faptul că a tăiat bani",
+      "category": "Politică",
+      "published": "2026-12-22T06:35:40+00:00"
+    },
+    {
+      "title": "Digistoria – cele mai importante evenimente petrecute pe 22 decembrie",
+      "url": "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-22-decembrie-2-4090549",
+      "source": "Digi24",
+      "summary": "Zeci de mii de bucureșteni ies din case și merg spre Piața Universității și spre sediul Comitetului Central al PCR. Strigau „Haideți cu noi! Revelion fără dictator!”",
+      "category": "Actual",
+      "published": "2026-12-22T06:33:39+00:00"
+    },
+    {
+      "title": "Gennaro Gattuso a fost întrebat despre Cristi Chivu și a închis brutal discuția: „Ajunge! Nu-i răspund!”",
+      "url": "https://www.prosport.ro/fotbal-extern/campionate-externe/italia/gennaro-gattuso-raspuns-cristi-chivu-20593692",
+      "source": "ProSport",
+      "summary": "Gennaro Gattuso (48 de ani) a evitat să intre într-o polemică cu Cristi Chivu (46 de ani), după ce a fost întrebat despre declarațiile făcute de tehnicianul român înaintea duelului dintre Inter Milano și Lazio. Antrenoru",
+      "category": "Sport",
+      "published": "2026-12-22T06:32:19+00:00"
+    },
+    {
+      "title": "S-a terminat! Valentin Mihăilă schimbă echipa",
+      "url": "https://www.digisport.ro/fotbal/super-lig/s-a-terminat-valentin-mihaila-schimba-echipa-4675567",
+      "source": "DigiSport",
+      "summary": "S-a terminat! Valentin Mihăilă schimbă echipa",
+      "category": "Sport",
+      "published": "2026-12-22T06:32:18+00:00"
+    },
+    {
+      "title": "Maria Barbieri a trăit coșmarul vieții în propria casă, iar conaționalii au aflat totul despre bani",
+      "url": "https://www.digisport.ro/special/maria-barbieri-a-trait-cosmarul-vietii-in-propria-casa-iar-conationalii-au-aflat-totul-despre-bani-4674891",
+      "source": "DigiSport",
+      "summary": "Maria Barbieri a trăit coșmarul vieții în propria casă, iar conaționalii au aflat totul despre bani",
+      "category": "Sport",
+      "published": "2026-12-22T06:30:36+00:00"
+    },
+    {
+      "title": "Medalie de aur pentru România!",
+      "url": "https://www.digisport.ro/baschet/medalie-de-aur-pentru-romania-4675571",
+      "source": "DigiSport",
+      "summary": "Medalie de aur pentru România!",
+      "category": "Sport",
+      "published": "2026-12-22T06:29:09+00:00"
+    },
+    {
+      "title": "Marius Șumudică a acceptat oferta și se pregătește să revină",
+      "url": "https://www.digisport.ro/fotbal/super-lig/marius-sumudica-a-acceptat-oferta-si-se-pregateste-sa-revina-4675553",
+      "source": "DigiSport",
+      "summary": "Marius Șumudică a acceptat oferta și se pregătește să revină",
+      "category": "Sport",
+      "published": "2026-12-22T06:28:32+00:00"
+    },
+    {
+      "title": "Motivele pentru care românii au amânat cumpărarea unei locuințe în 2026",
+      "url": "https://hotnews.ro/motivele-pentru-care-romanii-au-amanat-cumpararea-unei-locuinte-in-2026-2439430",
+      "source": "HotNews",
+      "summary": "Lipsa de predictibilitate economică a fost principalul motiv invocat în 2026 de potențialii cumpărători pentru amânarea achiziției unei locuințe, potrivit unui studiu realizat în rândul brokerilor Imobiliare.ro Finance. ",
+      "category": "Actual",
+      "published": "2026-12-22T06:25:25+00:00"
+    },
+    {
+      "title": "Un român și-a făcut publică pensia de pe talon. Suma e șocantă: „Guvernanți, și restul? Că voi aveți câte 3”",
+      "url": "https://www.prosport.ro/fotbal-intern/dan-topolinschi-fost-fotbalist-dinamo-pensie-suma-socanta-20593645",
+      "source": "ProSport",
+      "summary": "Fostul fotbalist român Dan Topolinschi (60 de ani) și-a făcut public talonul de pensie, iar suma este una șocantă. Fostul jucător de la Dinamo, Politehnica Iași și Victoria București a răbufnit în spațiul online și le-a ",
+      "category": "Sport",
+      "published": "2026-12-22T06:25:22+00:00"
+    },
+    {
+      "title": "Protest al drumarilor în fața ministerelor. Angajații CNAIR cer salarii mai mari și amenință cu oprirea deszăpezirii",
+      "url": "https://www.digi24.ro/stiri/actualitate/social/protest-al-drumarilor-in-fata-ministerelor-angajatii-cnair-cer-salarii-mai-mari-si-ameninta-cu-oprirea-deszapezirii-4090567",
+      "source": "Digi24",
+      "summary": "Sute de angajați ai Companiei Naționale de Administrare a Infrastructurii Rutiere (CNAIR) protestează marți, între orele 11:00 și 13:00, nemulțumiți de nivelul salariilor și de lipsa unei majorări a veniturilor în bugetu",
+      "category": "Politică",
+      "published": "2026-12-22T06:25:18+00:00"
+    },
+    {
+      "title": "Novak Djokovic și-a dat afară antrenorul, la final de 2026. Nume-surpriză pe lista sârbului pentru 2027",
+      "url": "https://www.digisport.ro/tenis/novak-djokovic-si-a-dat-afara-antrenorul-la-final-de-2026-nume-surpriza-pe-lista-sarbului-pentru-2027-4675539",
+      "source": "DigiSport",
+      "summary": "Novak Djokovic (39 de ani) a decis să încheie colaborarea cu antrenorul Viktor Troicki, cel care se alăturase echipei sale în luna mai.",
+      "category": "Sport",
+      "published": "2026-12-22T06:24:04+00:00"
+    },
+    {
+      "title": "MERCATO Șoc pentru Gigi Becali! Iranienii anunță 72 de ore decisive pentru transferul lui Hosseinnejad: NU la FCSB!",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/gigi-becali-hosseinnejad-transfer-fcsb-20593667",
+      "source": "ProSport",
+      "summary": "Transferul lui Mohammad Javad Hosseinnejad la FCSB devine tot mai dificil de realizat, iar presa din Iran anunță că mijlocașul ofensiv în vârstă de 23 de ani a cerut conducerii celor de la Esteghlal 72 de ore înainte de ",
+      "category": "Sport",
+      "published": "2026-12-22T06:20:25+00:00"
+    },
+    {
+      "title": "David Matei și-a anunțat plecarea din România: ”Am de prins un avion”",
+      "url": "https://www.digisport.ro/fotbal/liga-1/david-matei-si-a-anuntat-plecarea-din-romania-am-de-prins-un-avion-4675537",
+      "source": "DigiSport",
+      "summary": "David Matei și-a anunțat plecarea din România: ”Am de prins un avion”",
+      "category": "Sport",
+      "published": "2026-12-22T06:14:07+00:00"
+    },
+    {
+      "title": "Grecia, lovită de furtuni înainte de Crăciun: străzi inundate în regiunea Atenei și copaci doborâți de furtună în Corfu. Feriboturi anulate spre două dintre insulele favorite ale turiștilor români",
+      "url": "https://www.gandul.ro/international/grecia-lovita-de-furtuni-inainte-de-craciun-strazi-inundate-in-regiunea-atenei-si-copaci-doborati-de-furtuna-in-corfu-feriboturi-anulate-spre-doua-dintre-insulele-favorite-ale-turistilor-romani-21096722",
+      "source": "Gândul",
+      "summary": "Ploile torențiale și vântul puternic au provocat inundații în regiunea Atenei și au perturbat transportul maritim în Grecia. În Corfu, pompierii au intervenit pentru îndepărtarea copacilor doborâți de furtună, iar mai mu",
+      "category": "Actual",
+      "published": "2026-12-22T06:09:51+00:00"
+    },
+    {
+      "title": "De la Cortina de Fier la „Cortina de Siliciu”. Răspunsul Chinei la blocajele impuse de SUA",
+      "url": "https://hotnews.ro/de-la-cortina-de-fier-la-cortina-de-siliciu-raspunsul-chinei-la-blocajele-impuse-de-sua-2439410",
+      "source": "HotNews",
+      "summary": "Cu referire clară la Cortina de Fier a Războiului Rece, Beijingul avertizează Washingtonul să nu ridice o nouă „cortină de siliciu” în sectorul inteligenței artificiale, într-un moment în care SUA își protejează lanțuril",
+      "category": "Externe",
+      "published": "2026-12-22T06:08:13+00:00"
+    },
+    {
+      "title": "DECLARAȚII NU pușcărie! Mihai Stoica l-a contrazis pe Gigi Becali: ce i-a strigat, de fapt, Crețu arbitrului Szabolcs Kovacs",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/puscarie-mihai-stoica-gigi-becali-valentin-cretu-fcsb-fc-botosani-arbitru-szabolcs-kovacs-20593677",
+      "source": "ProSport",
+      "summary": "Mihai Stoica (61 de ani), fost manager general la FCSB, a urmărit disputa verbală dintre fotbalistul Valentin Crețu (37) și arbitrul Szabolcs Kovacs (38) și l-a contrazis pe Gigi Becali (68). Aparent, experimentatul fund",
+      "category": "Sport",
+      "published": "2026-12-22T06:03:14+00:00"
+    },
+    {
+      "title": "Cod galben de vânt puternic în Dobrogea. ANM anunță vreme neobișnuit de caldă pentru această perioadă, care va fi temperatura maximă",
+      "url": "https://www.gandul.ro/stiri/cod-galben-vant-dobrogea-prognoza-meteo-anm-21096723",
+      "source": "Gândul",
+      "summary": "ANM a emis o atenționare meteorologică – cod galben -, valabilă de astăzi, ora 10:00, și până la ora 18:00. Meteorologii anunță intensificări ale vântului în Dobrogea. Vântul va avea intensificări cu viteze de 50…60 km/h",
+      "category": "Actual",
+      "published": "2026-12-22T06:02:09+00:00"
+    },
+    {
+      "title": "Cum va fi vremea de Crăciun, de Anul Nou și până la jumătatea lui ianuarie. Noua prognoză pe patru săptămâni a ANM",
+      "url": "https://hotnews.ro/cum-va-fi-vremea-de-craciun-de-anul-nou-si-pana-la-jumatatea-lui-ianuarie-noua-prognoza-pe-patru-saptamani-a-anm-2439409",
+      "source": "HotNews",
+      "summary": "Administrația Națională de Meteorologie (ANM) a publicat marți dimineață estimările meteo pentru următoarele patru săptămâni, valabile în intervalul 21 decembrie 2026 – 18 ianuarie 2027. Meteorologii anunță că temperatur",
+      "category": "Actual",
+      "published": "2026-12-22T06:02:08+00:00"
+    },
+    {
+      "title": "37 de ani de la fuga soților Ceaușescu de pe acoperișul Comitetului Central. Detaliul mai puțin cunoscut al zilei în care România și-a câștigat libertatea",
+      "url": "https://www.gandul.ro/actualitate/37-de-ani-de-la-fuga-sotilor-ceausescu-de-pe-acoperisul-comitetului-central-21096519",
+      "source": "Gândul",
+      "summary": "Marți, 22 decembrie 2026, se împlinesc 37 de ani de la unul dintre cele mai dramatice momente din istoria contemporană a României: fuga lui Nicolae și a Elenei Ceaușescu cu elicopterul de pe acoperișul sediului Comitetul",
+      "category": "Actual",
+      "published": "2026-12-22T06:00:30+00:00"
+    },
+    {
+      "title": "Echipa Etapei în Superliga la final de 2026! Cine sunt fotbaliștii care au furat ultima impresie după runda 20, ultima din an",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/echipa-etapei-20-superliga-ultima-din-2026-fotbalistii-care-au-furat-ultima-impresie-20593646",
+      "source": "ProSport",
+      "summary": "La final de 2026, avem cei 11 fotbaliști care au furat ultima impresie în Superliga reușind, prin evoluțiile lor din etapa 20 a sezonului regular, ultima din an, să prindă Echipa Etapei! Rubrica tradițională Echipa Etape",
+      "category": "Sport",
+      "published": "2026-12-22T06:00:16+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    "Libertatea: HTTP Error 429: Too Many Requests"
+  ]
 }
