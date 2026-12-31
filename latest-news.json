@@ -1,13 +1,157 @@
 {
-  "updatedAt": "2026-12-30T21:34:03.152145+00:00",
+  "updatedAt": "2026-12-31T01:57:31.869015+00:00",
   "articles": [
     {
-      "title": "Dundee United - Celtic 1-2, ACUM, DGS 1. Goool! Duran a ratat penalty, apoi a înscris imediat",
+      "title": "EXTRA Gigi Becali a dezvăluit cine e cel mai bun preot din lume: „Știe prea multe”",
+      "url": "https://www.prosport.ro/diverse/gigi-becali-cel-mai-bun-preot-din-lume-constantin-hurjui-20597506",
+      "source": "ProSport",
+      "summary": "Gigi Becali (68 de ani) este entuziasmat de faptul că părintele Costică este cel care slujește la biserica pe care a ridicat-o în Pipera și l-a numit cel mai bun preot din lume. Pe 10 mai, Constantin Hurjui a fost hiroto",
+      "category": "Sport",
+      "published": "2026-12-31T01:30:44+00:00"
+    },
+    {
+      "title": "Ioana și Ilie Năstase, scandal în fața blocului din Mamaia: „Ăla-i amantul tău! Te-am văzut, am auzit tot!”",
+      "url": "https://www.libertatea.ro/entertainment/ioana-si-ilie-nastase-scandal-in-fata-blocului-din-mamaia-4990171",
+      "source": "Libertatea",
+      "summary": "Un scandal de proporții ar fi avut loc între Ioana și Ilie Năs tase în fața blocului din Mamaia. Fostul mare jucător de tenis i-ar fi reproșat soției că are o relație extraconjugală.",
+      "category": "Actual",
+      "published": "2026-12-31T00:01:22+00:00"
+    },
+    {
+      "title": "FCSB i-a pus contractul pe masă, dar Denis Haruț a spus ”NU”. Ce a urmat: ”Acolo nu mai e la fel”",
+      "url": "https://www.digisport.ro/fotbal/liga-1/fcsb-i-a-pus-contractul-pe-masa-dar-denis-harut-a-spus-nu-ce-a-urmat-acolo-nu-mai-e-la-fel-4687229",
+      "source": "DigiSport",
+      "summary": "FCSB i-a pus contractul pe masă, dar Denis Haruț a spus ”NU”. Ce a urmat: ”Acolo nu mai e la fel”",
+      "category": "Sport",
+      "published": "2026-12-30T22:21:29+00:00"
+    },
+    {
+      "title": "Adio: Barcelona nu îi mai prelungește contractul și e gata să se retragă!",
+      "url": "https://www.digisport.ro/fotbal/la-liga/adio-barcelona-nu-ii-mai-prelungeste-contractul-si-jucatorul-e-gata-sa-se-retraga-4687345",
+      "source": "DigiSport",
+      "summary": "Adio: Barcelona nu îi mai prelungește contractul și e gata să se retragă!",
+      "category": "Sport",
+      "published": "2026-12-30T22:19:15+00:00"
+    },
+    {
+      "title": "Al cincilea transfer al iernii la FCSB: atacant islandez de 750.000 €!",
+      "url": "https://www.digisport.ro/fotbal/liga-1/al-cincilea-transfer-al-iernii-la-fcsb-atacant-islandez-de-750-000-e-4686973",
+      "source": "DigiSport",
+      "summary": "Al cincilea transfer al iernii la FCSB: atacant islandez de 750.000 €!",
+      "category": "Sport",
+      "published": "2026-12-30T22:16:14+00:00"
+    },
+    {
+      "title": "Zelenski, mesaj pentru Trump, în timp ce Kievul e în beznă: Cât își dorește Putin să încheie războiul se înțelege privind întunericul",
+      "url": "https://www.digi24.ro/stiri/externe/zelenski-mesaj-pentru-trump-in-timp-ce-kievul-e-in-bezna-cat-isi-doreste-putin-sa-incheie-razboiul-se-intelege-privind-intunericul-4101005",
+      "source": "Digi24",
+      "summary": "Volodimir Zelenski a respins iritat, miercuri, sugestia făcută mai devreme de Donald Trump care, după o nouă convorbire cu Vladimir Putin, a opta de anul acesta, a spus că are convingerea fermă că liderul de la Kremlin „",
+      "category": "Externe",
+      "published": "2026-12-30T22:13:07+00:00"
+    },
+    {
+      "title": "7.000.000 de euro pentru un jucător de la FCSB! Gigi Becali n-a stat pe gânduri",
+      "url": "https://www.digisport.ro/fotbal/liga-1/7-000-000-de-euro-pentru-un-jucator-de-la-fcsb-gigi-becali-n-a-stat-pe-ganduri-4687299",
+      "source": "DigiSport",
+      "summary": "7.000.000 de euro pentru un jucător de la FCSB! Gigi Becali n-a stat pe gânduri",
+      "category": "Sport",
+      "published": "2026-12-30T22:12:50+00:00"
+    },
+    {
+      "title": "Gigi Becali, strategie de transferuri halucinantă la FCSB: „Vreau doar din țări sărace. Norvegieni, suedezi, d-ăștia”",
+      "url": "https://www.prosport.ro/fotbal-intern/liga-1/gigi-becali-strategie-transfer-fcsb-tari-sarace-norvegia-suedia-20598253",
+      "source": "ProSport",
+      "summary": "Patronul de la FCSB, Gigi Becali, a dezvăluit faptul că, de acum înainte se va baza doar pe fotbaliști din țări sărace, cum ar fi Norvegia, Suedia și chiar Brazilia. Entuziasmat după ce a rezolvat transferul lui mijlocaș",
+      "category": "Sport",
+      "published": "2026-12-30T22:11:52+00:00"
+    },
+    {
+      "title": "Luca de Meo, CEO al Kering, discurs despre clienții de peste 100.000 de euro de la Gucci: „Mulgeți-i ca pe vaci până se epuizează”",
+      "url": "https://www.libertatea.ro/stiri/scandal-kering-luca-de-meo-scuze-declaratii-clienti-vip-gucci-l4ggxkx",
+      "source": "Libertatea",
+      "summary": "Directorul general al Kering, Luca de Meo, și-a presentat scuze public pe 30 decembrie, pe LinkedIn, după apariția unor înregistrări de la o ședință internă a Gucci din 4 decembrie în care își bătea joc de clienții impor",
+      "category": "Actual",
+      "published": "2026-12-30T22:09:11+00:00"
+    },
+    {
+      "title": "Surpriză: NU Hagi, Dobrin sau Balaci! Liță Dumitru: ”Cel mai mare fotbalist român! Era genial”",
+      "url": "https://www.digisport.ro/fotbal/surpriza-nu-hagi-dobrin-sau-balaci-lita-dumitru-cel-mai-mare-fotbalist-roman-era-genial-4687089",
+      "source": "DigiSport",
+      "summary": "Surpriză: NU Hagi, Dobrin sau Balaci! Liță Dumitru: ”Cel mai mare fotbalist român! Era genial”",
+      "category": "Sport",
+      "published": "2026-12-30T22:08:16+00:00"
+    },
+    {
+      "title": "Denis Drăguș a refuzat transferul, iar acum clubul vrea un alt jucător al FCSB-ului! E decis să plece",
+      "url": "https://www.digisport.ro/fotbal/liga-1/denis-dragus-a-refuzat-transferul-iar-acum-clubul-vrea-un-alt-jucator-de-la-fcsb-e-decis-sa-plece-4686747",
+      "source": "DigiSport",
+      "summary": "Denis Drăguș a refuzat transferul, iar acum clubul vrea un alt jucător al FCSB-ului! E decis să plece",
+      "category": "Sport",
+      "published": "2026-12-30T22:04:27+00:00"
+    },
+    {
+      "title": "Edi Iordănescu a primit oferta și a dat răspunsul pe loc! ”M-a surprins”",
+      "url": "https://www.digisport.ro/fotbal/edi-iordanescu-a-primit-oferta-si-a-dat-raspunsul-pe-loc-m-a-surprins-4687291",
+      "source": "DigiSport",
+      "summary": "Edi Iordănescu a primit oferta și a dat răspunsul pe loc! ”M-a surprins”",
+      "category": "Sport",
+      "published": "2026-12-30T21:59:27+00:00"
+    },
+    {
+      "title": "Cosmin Olăroiu a dat lovitura în Emirate. Echipa lui e invincibilă după 12 meciuri și e campion de iarnă",
+      "url": "https://www.prosport.ro/fotbal-extern/cosmin-olaroiu-a-dat-lovitura-in-emirate-echipa-lui-e-invincibila-dupa-12-meciuri-si-e-campion-de-iarna-20598250",
+      "source": "ProSport",
+      "summary": "Echipa pregătită de către Cosmin Olăroiu (57 de ani), Al-Jazira, defilează în prima ligă de fotbal din Emiratele Arabe Unite. Miercuri, 30 decembrie 2026, formația românului a trecut fără emoții de Bani Yas, scor 4-1, în",
+      "category": "Sport",
+      "published": "2026-12-30T21:58:48+00:00"
+    },
+    {
+      "title": "O nouă înfrângere în instanță pentru Jair Bolsonaro. Pedeapsa fostului lider brazilian, menținută integral în ciuda unei legi promovate de conservatori",
+      "url": "https://hotnews.ro/o-noua-infrangere-in-instanta-pentru-jair-bolsonaro-pedeapsa-fostului-lider-brazilian-mentinuta-integral-in-ciuda-unei-legi-promovate-de-conservatori-2446069",
+      "source": "HotNews",
+      "summary": "Cererea fostului președinte brazilian Jair Bolsonaro de reducere a pedepsei primite în dosarul de lovitură de stat a fost respinsă de un judecător al Curții Supreme. „Din cauza nerespectării cerințelor legale impuse, men",
+      "category": "Actual",
+      "published": "2026-12-30T21:57:38+00:00"
+    },
+    {
+      "title": "Finală în 3 seturi pentru cel mai mare premiu din istorie: Lorenzo Musetti l-a învins pe Novak Djokovic!",
+      "url": "https://www.digisport.ro/tenis/finala-in-3-seturi-pentru-cel-mai-mare-premiu-din-istorie-lorenzo-musetti-l-a-invins-pe-novak-djokovic-4687295",
+      "source": "DigiSport",
+      "summary": "Finală în 3 seturi pentru cel mai mare premiu din istorie: Lorenzo Musetti l-a învins pe Novak Djokovic!",
+      "category": "Sport",
+      "published": "2026-12-30T21:52:26+00:00"
+    },
+    {
+      "title": "Dundee United - Celtic 1-2. Eșec pentru Kevin Ciubotaru în Scoția",
       "url": "https://www.digisport.ro/fotbal/dundee-united-celtic-live-video-2145-dgs-1-elevii-lui-martin-oneill-nu-mai-accepta-pasi-gresiti-programul-din-premiership-4686395",
       "source": "DigiSport",
-      "summary": "Dundee United - Celtic 1-2, ACUM, DGS 1. Goool! Duran a ratat penalty, apoi a înscris imediat",
+      "summary": "Dundee United - Celtic 1-2. Eșec pentru Kevin Ciubotaru în Scoția",
       "category": "Sport",
-      "published": "2026-12-30T21:30:52+00:00"
+      "published": "2026-12-30T21:48:57+00:00"
+    },
+    {
+      "title": "Prezentatoarea TV a postat o fotografie și mii de oameni au spus același lucru",
+      "url": "https://www.digisport.ro/special/prezentatoarea-tv-a-postat-o-fotografie-si-milioane-de-oameni-au-spus-acelasi-lucru-4687213",
+      "source": "DigiSport",
+      "summary": "Prezentatoarea TV a postat o fotografie și mii de oameni au spus același lucru",
+      "category": "Sport",
+      "published": "2026-12-30T21:48:01+00:00"
+    },
+    {
+      "title": "Doar Barcelona este peste Inter! Ce performanță a egalat Cristi Chivu în 2026",
+      "url": "https://www.digisport.ro/fotbal/serie-a/doar-barcelona-este-peste-inter-ce-performanta-a-egalat-cristi-chivu-in-2026-4687339",
+      "source": "DigiSport",
+      "summary": "Doar Barcelona este peste Inter! Ce performanță a egalat Cristi Chivu în 2026",
+      "category": "Sport",
+      "published": "2026-12-30T21:44:04+00:00"
+    },
+    {
+      "title": "Armistițiul de Anul Nou între Rusia și Ucraina a intrat în vigoare. Încetarea focului se aplică și în Marea Neagră",
+      "url": "https://www.digi24.ro/stiri/externe/armistitiul-de-anul-nou-intre-rusia-si-ucraina-a-intrat-in-vigoare-incetarea-focului-se-aplica-si-in-marea-neagra-4100983",
+      "source": "Digi24",
+      "summary": "Un armistițiu de 48 de ore între Rusia și Ucraina a intrat în vigoare miercuri, la ora 21:01 GMT (23:01, ora României), cu ocazia Anului Nou. Este al doilea dintre cele trei armistiții negociate pentru sărbătorile de iar",
+      "category": "Externe",
+      "published": "2026-12-30T21:37:22+00:00"
     },
     {
       "title": "Zeci de firme financiare din Italia, lovite de un atac cibernetic. Unii clienți au aflat abia după câteva luni că le-au fost furate datele",
@@ -16,14 +160,6 @@
       "summary": "Zeci de firme financiare din Italia au fost afectate de un atac cibernetic care a vizat un furnizor comun de servicii IT, Xchanging Italy. Deși atacul a avut loc în urmă cu câteva luni, companiile în cauză și-au notifica",
       "category": "Actual",
       "published": "2026-12-30T21:30:45+00:00"
-    },
-    {
-      "title": "Denis Drăguș a refuzat transferul, iar acum clubul vrea un alt jucător de la FCSB! E decis să plece",
-      "url": "https://www.digisport.ro/fotbal/liga-1/denis-dragus-a-refuzat-transferul-iar-acum-clubul-vrea-un-alt-jucator-de-la-fcsb-e-decis-sa-plece-4686747",
-      "source": "DigiSport",
-      "summary": "Denis Drăguș a refuzat transferul, iar acum clubul vrea un alt jucător de la FCSB! E decis să plece",
-      "category": "Sport",
-      "published": "2026-12-30T21:26:39+00:00"
     },
     {
       "title": "„Nu fac pe nimeni mincinos, dar…”. Reacția lui Mihai Stoica despre ofertele primite de Gigi Becali pentru Ricardo Pădurariu și Tavi Popescu",
@@ -42,20 +178,12 @@
       "published": "2026-12-30T21:18:54+00:00"
     },
     {
-      "title": "Finală în 3 seturi pentru cel mai mare premiu din istorie: Lorenzo Musetti l-a învins pe Novak Djokovic!",
-      "url": "https://www.digisport.ro/tenis/finala-in-3-seturi-pentru-cel-mai-mare-premiu-din-istorie-lorenzo-musetti-l-a-invins-pe-novak-djokovic-4687295",
-      "source": "DigiSport",
-      "summary": "Finală în 3 seturi pentru cel mai mare premiu din istorie: Lorenzo Musetti l-a învins pe Novak Djokovic!",
-      "category": "Sport",
-      "published": "2026-12-30T21:15:50+00:00"
-    },
-    {
-      "title": "Surpriză: NU Hagi, Dobrin sau Balaci! Liță Dumitru: ”Cel mai mare fotbalist român! Era genial”",
-      "url": "https://www.digisport.ro/fotbal/surpriza-nu-hagi-dobrin-sau-balaci-lita-dumitru-cel-mai-mare-fotbalist-roman-era-genial-4687089",
-      "source": "DigiSport",
-      "summary": "Surpriză: NU Hagi, Dobrin sau Balaci! Liță Dumitru: ”Cel mai mare fotbalist român! Era genial”",
-      "category": "Sport",
-      "published": "2026-12-30T21:13:29+00:00"
+      "title": "O turmă de 950 de oi a mers pe jos peste 100 de kilometri în 12 zile, din Sibiu până în Cluj, fără acte. Autoritățile au impus restricții de urgență",
+      "url": "https://www.libertatea.ro/stiri/950-oi-sibiu-cluj-fara-acte-restrictii-ansvsa-2r7n568",
+      "source": "Libertatea",
+      "summary": "O turmă de 950 de oi a parcurs pe jos peste 100 de kilometri, în 12 zile, din localitatea Jina, județul Sibiu, până în comuna Ciurila, județul Cluj, fără documente sanitar-veterinare. Turma a fost depistată de autorități",
+      "category": "Actual",
+      "published": "2026-12-30T21:17:56+00:00"
     },
     {
       "title": "EXCLUSIV SCM Poli Timișoara caută antrenor și deja îi retrage pe Fenici și Sadoveac. Dedu ar fi plecat cu mulți bani de la club",
@@ -82,12 +210,12 @@
       "published": "2026-12-30T21:07:15+00:00"
     },
     {
-      "title": "Edi Iordănescu a primit oferta și a dat răspunsul pe loc! ”M-a surprins”",
-      "url": "https://www.digisport.ro/fotbal/edi-iordanescu-a-primit-oferta-si-a-dat-raspunsul-pe-loc-m-a-surprins-4687291",
-      "source": "DigiSport",
-      "summary": "Edi Iordănescu a primit oferta și a dat răspunsul pe loc! ”M-a surprins”",
-      "category": "Sport",
-      "published": "2026-12-30T21:04:56+00:00"
+      "title": "Zelenski îl contrazice pe Trump și avertizează că Putin nu vrea pace, ci cu totul altceva",
+      "url": "https://www.libertatea.ro/stiri/zelenski-reactioneaza-dupa-convorbirea-dintre-trump-si-putin-liderul-de-la-kremlin-nu-vrea-pacea-in-ucraina-ci-are-alt-obiectiv-ls2gdqw",
+      "source": "Libertatea",
+      "summary": "Președintele ucrainean Volodimir Zelenski a reacționat miercuri, într-un mesaj publicat pe contul său de X , în legătură cu aprecierea făcută mai devreme de omologul său american Donald Trump precum că liderul rus Vladim",
+      "category": "Externe",
+      "published": "2026-12-30T21:04:36+00:00"
     },
     {
       "title": "Un nou mesaj RO-Alert în nordul județului Tulcea, după o posibilă incursiune de drone",
@@ -112,137 +240,7 @@
       "summary": "Premierul Luca Niculescu a declarat miercuri seară că speră ca România să adere în următoarele luni la Organizația pentru Cooperare și Dezvoltare Economică (OCDE), ceea ce, în opinia sa, va duce la scăderea dobânzilor și",
       "category": "Actual",
       "published": "2026-12-30T20:51:53+00:00"
-    },
-    {
-      "title": "Kievul, lăsat în beznă de atacurile Rusiei. Cea mai mare parte a capitalei ucrainene a rămas fără curent, înaintea noului armistițiu",
-      "url": "https://hotnews.ro/kievul-lasat-in-bezna-de-atacurile-rusiei-cea-mai-mare-parte-a-capitalei-ucrainene-a-ramas-fara-curent-inaintea-noului-armistitiu-2446033",
-      "source": "HotNews",
-      "summary": "Cea mai mare parte a Kievului a rămas fără energie electrică după atacurile aeriene ale forțelor ruse, au anunțat oficialii, miercuri, cu câteva ore înainte de intrarea în vigoare a celui de-al doilea din cele trei armis",
-      "category": "Actual",
-      "published": "2026-12-30T20:44:08+00:00"
-    },
-    {
-      "title": "Dennis Politic nici n-a semnat și deja vrea să plece!",
-      "url": "https://www.digisport.ro/fotbal/liga-1/surpriza-uriasa-in-cazul-transferului-lui-dennis-politic-4687233",
-      "source": "DigiSport",
-      "summary": "Dennis Politic nici n-a semnat și deja vrea să plece!",
-      "category": "Sport",
-      "published": "2026-12-30T20:43:10+00:00"
-    },
-    {
-      "title": "Guvernul plafonează comisioanele pentru serviciile solicitate de clienţii cu credite şi modifică regulile de creditare",
-      "url": "https://www.digi24.ro/stiri/economie/finante-economie/guvernul-plafoneaza-comisioanele-pentru-serviciile-solicitate-de-clientii-cu-credite-si-modifica-regulile-de-creditare-4100931",
-      "source": "Digi24",
-      "summary": "Guvernul a aprobat, miercuri, o ordonanţă de urgenţă privind contractele de credit de consum, stabilind, între altele, că, pentru serviciile prestate la cererea consumatorilor, comisionul va fi stabilit în sumă fixă, apl",
-      "category": "Politică",
-      "published": "2026-12-30T20:42:12+00:00"
-    },
-    {
-      "title": "Noi reguli la interviurile de angajare. Ce s-ar putea schimba pentru românii care își caută un loc de muncă",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/noi-reguli-la-interviurile-de-angajare-ce-s-ar-putea-schimba-pentru-romanii-care-isi-cauta-un-loc-de-munca-4100769",
-      "source": "Digi24",
-      "summary": "Salariul nu va mai fi un secret la angajare. Camera Deputaților a adoptat legea transparenței salariale care obligă angajatorii să le spună candidaților salariul sau intervalul salarial al postului. De asemenea, nu mai a",
-      "category": "Actual",
-      "published": "2026-12-30T20:40:21+00:00"
-    },
-    {
-      "title": "Laura Gherasim susține că nu a întocmit nicio „listă neagră”: „Ce ați avut și ce aveți cu milioanele de cetățeni români pe care i-ați numit «pleava societății», «alienați mintal»”",
-      "url": "https://www.gandul.ro/actualitate/laura-gherasim-sustine-ca-nu-a-intocmit-nicio-lista-neagra-21102671",
-      "source": "Gândul",
-      "summary": "Deputata AUR Laura Gherasim respinge acuzațiile potrivit cărora ar fi întocmit o „listă neagră” a jurnaliștilor, politicienilor și persoanelor publice reclamate la Parchetul General. Într-un mesaj publicat pe Facebook, p",
-      "category": "Actual",
-      "published": "2026-12-30T20:38:04+00:00"
-    },
-    {
-      "title": "Luca Niculescu, avertisment pentru cei care amenință cu moțiunea de cenzură: „Să se gândească de două ori”",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-avertisment-pentru-cei-care-ameninta-cu-motiunea-de-cenzura-sa-se-gandeasca-de-doua-ori-4100919",
-      "source": "Digi24",
-      "summary": "Premierul Luca Niculescu îi îndeamnă pe parlamentarii care iau în calcul o eventuală moţiune de cenzură să „se gândească de două ori” înainte de a declanşa o nouă criză politică prin votul dat răsturnării Executivului. E",
-      "category": "Actual",
-      "published": "2026-12-30T20:34:49+00:00"
-    },
-    {
-      "title": "Fanul lui Dinamo care și-a dat pantalonii jos în fața rapidistului Rareș Pop, reținut 24 de ore! Cine e, de fapt, suporterul recalcitrant",
-      "url": "https://www.prosport.ro/fotbal-intern/superliga/fan-dinamo-retinut-24-ore-20598191",
-      "source": "ProSport",
-      "summary": "Fanul roș-albilor care și-a dat pantalonii jos în fața jucătorului Rareș Pop (21 de ani), la capătul derby-ului Dinamo – Rapid, scor final 1-2, a fost reținut de către oamenii legii pentru 24 de ore. Meciul a avut loc du",
-      "category": "Sport",
-      "published": "2026-12-30T20:33:27+00:00"
-    },
-    {
-      "title": "Cele mai frumase goluri în SuperLiga din 2026",
-      "url": "https://www.digisport.ro/fotbal/liga-1/cele-mai-frumase-goluri-in-superliga-din-2026-4686947",
-      "source": "DigiSport",
-      "summary": "Cele mai frumase goluri în SuperLiga din 2026",
-      "category": "Sport",
-      "published": "2026-12-30T20:32:22+00:00"
-    },
-    {
-      "title": "Donald Trump, sceptic privind apărarea Taiwanului în fața Chinei. Un analist american dezvăluie ce i-a spus liderul de la Casa Albă în privat",
-      "url": "https://www.gandul.ro/international/donald-trump-sua-china-atac-taiwan-21102662",
-      "source": "Gândul",
-      "summary": "Potrivit analistului de politică externă Josh Rogin, Donald Trump i-a spus într-o discuție privată că SUA nu ar putea face nimic în cazul unui atac al Chinei asupra Taiwanului deoarece distanța geografică este prea mare.",
-      "category": "Externe",
-      "published": "2026-12-30T20:28:08+00:00"
-    },
-    {
-      "title": "O singură problemă de rezolvat pentru Inter și se face transferul lui Gianluigi Donnarumma",
-      "url": "https://www.digisport.ro/fotbal/serie-a/o-singura-problema-de-rezolvat-pentru-inter-si-se-face-transferul-lui-gianluigi-donnarumma-4687009",
-      "source": "DigiSport",
-      "summary": "O singură problemă de rezolvat pentru Inter și se face transferul lui Gianluigi Donnarumma",
-      "category": "Sport",
-      "published": "2026-12-30T20:21:56+00:00"
-    },
-    {
-      "title": "EXCLUSIV El e islandezul de Champions League pentru FCSB care se potrivește căutărilor lui Gigi Becali",
-      "url": "https://www.prosport.ro/fotbal-intern/liga-1/arnor-sigurdsson-transfer-fcsb-gigi-becali-20598112",
-      "source": "ProSport",
-      "summary": "Gigi Becali a anunțat că a bătut palma cu un atacant de naționalitate islandeză, pentru a întări compartimentul ofensiv al FCSB în vederea celei de-a doua părți a sezonului. Dezamăgit de cum a mers echipa, finanțatorul „",
-      "category": "Sport",
-      "published": "2026-12-30T20:20:54+00:00"
-    },
-    {
-      "title": "FCSB i-a pus contractul pe masă, dar Denis Haruț a spus ”NU”. Ce a urmat: ”Acolo nu mai e la fel”",
-      "url": "https://www.digisport.ro/fotbal/liga-1/fcsb-i-a-pus-contractul-pe-masa-dar-denis-harut-a-spus-nu-ce-a-urmat-acolo-nu-mai-e-la-fel-4687229",
-      "source": "DigiSport",
-      "summary": "FCSB i-a pus contractul pe masă, dar Denis Haruț a spus ”NU”. Ce a urmat: ”Acolo nu mai e la fel”",
-      "category": "Sport",
-      "published": "2026-12-30T20:19:49+00:00"
-    },
-    {
-      "title": "Radioteleviziunile publice din țările baltice nu vor mai transmite Concertul de Anul Nou de la Viena în semn de solidaritate cu Ucraina",
-      "url": "https://hotnews.ro/radioteleviziunile-publice-din-tarile-baltice-nu-vor-mai-transmite-concertul-de-anul-nou-de-la-viena-in-semn-de-solidaritate-cu-ucraina-2446024",
-      "source": "HotNews",
-      "summary": "Radioteleviziunile publice din Letonia (LSM), Lituania (LRT) și Estonia (ERR) au anunțat miercuri că nu vor mai transmite în acest an tradiționalul Concert de Anul Nou al Filarmonicii de la Viena, în semn de solidaritate",
-      "category": "Externe",
-      "published": "2026-12-30T20:19:03+00:00"
-    },
-    {
-      "title": "Guvernul a aprobat concursuri pentru ocuparea a 20% din posturile vacante în instituţiile publice",
-      "url": "https://www.digi24.ro/stiri/actualitate/guvernul-introduce-posibilitatea-organizarii-concursurilor-pentru-ocuparea-a-20-din-posturile-vacante-in-institutiile-publice-4100887",
-      "source": "Digi24",
-      "summary": "Ordonanţa de urgenţă privind unele măsuri fiscal-bugetare, adoptată miercuri în şedinţa de Guvern, introduce posibilitatea organizării concursurilor/examenelor pentru ocuparea a 20% din posturile vacante sau temporar vac",
-      "category": "Politică",
-      "published": "2026-12-30T20:10:09+00:00"
-    },
-    {
-      "title": "Cu Real Madrid la pândă, Bayern Munchen e gata să îl facă pe Michael Olise cel mai scump din istorie!",
-      "url": "https://www.digisport.ro/fotbal/bundesliga/cu-real-madrid-la-panda-bayern-munchen-e-gata-sa-il-faca-pe-michael-olise-cel-mai-scump-din-istorie-4686751",
-      "source": "DigiSport",
-      "summary": "Cu Real Madrid la pândă, Bayern Munchen e gata să îl facă pe Michael Olise cel mai scump din istorie!",
-      "category": "Sport",
-      "published": "2026-12-30T20:01:07+00:00"
-    },
-    {
-      "title": "Oana Gheorghiu atacă AUR după reclamațiile la Parchet: „În loc să unească, nu face decât să dezbine/ România a mai avut liste cu «dușmani ai poporului»”",
-      "url": "https://www.gandul.ro/actualitate/oana-gheorghiu-atac-aur-plangere-penala-21102654",
-      "source": "Gândul",
-      "summary": "Fostul vicepremier Oana Gheorghiu critică dur AUR, după ce parlamentarii formațiunii au depus la Parchetul General o plângere penală împotriva a 15 persoane din spațiul public. Într-o postare publicată pe Facebook, aceas",
-      "category": "Actual",
-      "published": "2026-12-30T20:00:39+00:00"
     }
   ],
-  "errors": [
-    "Libertatea: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
